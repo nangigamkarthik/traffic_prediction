@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            50: '#e8f5f7', 100: '#d2ebef', 200: '#a6d7df', 300: '#7bc3d0',
+                            400: '#63b6c5', 500: '#4d9ca9', 600: '#397f8b', 700: '#2c626d',
+                            800: '#244e56', 900: '#1c3b42', 950: '#142a2f',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.6s ease-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        slideUp: { '0%': { opacity: '0', transform: 'translateY(16px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .noise { background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"); }
+        .input-field { transition: all 0.2s ease; }
+        .input-field:focus { box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15); }
+        .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .card-hover:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .glow-btn { position: relative; overflow: hidden; }
+        .glow-btn::before {
+            content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+            transition: left 0.5s ease;
+        }
+        .glow-btn:hover::before { left: 100%; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+        .float-icon { animation: float 4s ease-in-out infinite; }
+    </style>
+    <link rel="stylesheet" href="{{ url_for('static', filename='vibrant.css') }}">
+</head>
+<body class="vibrant-ui bg-gray-950 text-white min-h-screen noise">
+
+<!-- Ambient background -->
+<div class="fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-1/2 -left-1/4 w-[800px] h-[800px] rounded-full bg-brand-600/20 blur-[128px]"></div>
+    <div class="absolute -bottom-1/4 -right-1/4 w-[600px] h-[600px] rounded-full bg-purple-600/15 blur-[128px]"></div>
+    <div class="absolute top-1/3 right-1/4 w-[400px] h-[400px] rounded-full bg-cyan-500/10 blur-[100px]"></div>
+</div>
+
+<div class="container mx-auto px-4 py-8 md:py-12 max-w-6xl">
+
+    <!-- Header -->
+    <header class="text-center mb-12 animate-fade-in">
+        <div class="inline-flex items-center gap-2 bg-brand-500/10 border border-brand-500/20 rounded-full px-4 py-1.5 mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="text-sm font-medium text-brand-300">Model Active — 100 Segments Monitored</span>
+        </div>
+        <h1 class="text-5xl md:text-6xl font-black tracking-tight">
+            <span class="bg-gradient-to-r from-white via-white to-brand-300 bg-clip-text text-transparent">Traffic</span>
+            <span class="bg-gradient-to-r from-brand-400 to-purple-400 bg-clip-text text-transparent"> Intelligence</span>
+        </h1>
+        <p class="text-gray-400 mt-4 text-lg max-w-2xl mx-auto leading-relaxed">
+            Real-time traffic volume prediction for <span class="text-white font-semibold">Vijayawada</span> using sensor-trained machine learning across 100 road segments.
+        </p>
+    </header>
+
+    <!-- Main form card -->
+    <form action="/" method="POST" class="animate-slide-up">
+        <input type="hidden" name="weather_source" id="weather_source" value="">
+        <input type="hidden" name="weather_valid_at" id="weather_valid_at" value="">
+        <input type="hidden" name="traffic_source" id="traffic_source" value="">
+        <input type="hidden" name="traffic_fetched_at" id="traffic_fetched_at" value="">
+        <div class="bg-white/[0.03] border border-white/[0.06] rounded-3xl p-1 backdrop-blur-xl shadow-2xl shadow-black/20">
+            <div class="bg-gradient-to-b from-white/[0.05] to-transparent rounded-[22px] p-6 md:p-10">
+
+                <!-- Section 1: Segment & Time -->
+                <div class="mb-10">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-brand-500/10 border border-brand-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        </div>
+                        <div>
+                            <h2 class="text-lg font-bold text-white">Segment & Time</h2>
+                            <p class="text-sm text-gray-500">Select the road segment and prediction time window</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div>
+                            <label for="segment_id" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Segment</label>
+                            <select id="segment_id" name="segment_id" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none appearance-none cursor-pointer">
+                                {% for segment_id in segment_options %}
+                                <option value="{{ segment_id }}" {% if defaults.segment_id == segment_id %}selected{% endif %} class="bg-gray-900">Segment {{ segment_id }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div>
+                            <label for="weekday" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Day</label>
+                            <select id="weekday" name="weekday" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none appearance-none cursor-pointer">
+                                {% for option in weekday_options %}
+                                <option value="{{ option.value }}" {% if defaults.weekday == option.value|string %}selected{% endif %} class="bg-gray-900">{{ option.label }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div>
+                            <label for="hour" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Hour</label>
+                            <select id="hour" name="hour" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none appearance-none cursor-pointer">
+                                {% for h in range(0, 24) %}
+                                <option value="{{ h }}" {% if defaults.hour == h|string %}selected{% endif %} class="bg-gray-900">{{ "%02d:00"|format(h) }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div>
+                            <label for="minute" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Minute</label>
+                            <select id="minute" name="minute" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none appearance-none cursor-pointer">
+                                {% for minute in minute_options %}
+                                <option value="{{ minute }}" {% if defaults.minute == minute|string %}selected{% endif %} class="bg-gray-900">{{ "%02d"|format(minute) }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="border-t border-white/[0.06] my-8"></div>
+
+                <!-- Section 2: Traffic Context -->
+                <div class="mb-10">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+                        </div>
+                        <div>
+                            <h2 class="text-lg font-bold text-white">Traffic & Weather Context</h2>
+                            <p class="text-sm text-gray-500">Road, weather, and sensor conditions the model uses</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-3 mb-5 rounded-xl bg-white/[0.03] border border-white/[0.06] p-4">
+                        <button id="loadCurrentConditions" type="button" class="shrink-0 px-4 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 disabled:opacity-60 text-white text-sm font-semibold transition-colors">
+                            Load current conditions
+                        </button>
+                        <p id="currentConditionsStatus" role="status" aria-live="polite" class="text-xs text-gray-400 leading-relaxed">
+                            Loads current weather and, when configured, traffic speed near the selected segment. Manual inputs stay editable.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div>
+                            <label for="road_condition" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Road Condition</label>
+                            <select id="road_condition" name="road_condition" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none appearance-none cursor-pointer">
+                                {% for road_condition in road_condition_options %}
+                                <option value="{{ road_condition }}" {% if defaults.road_condition == road_condition %}selected{% endif %} class="bg-gray-900">{{ road_condition.replace("_", " ").title() }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div>
+                            <label for="avg_speed_kmh" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Avg Speed (km/h)</label>
+                            <input id="avg_speed_kmh" name="avg_speed_kmh" type="number" step="0.01" value="{{ defaults.avg_speed_kmh }}" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none placeholder-gray-600">
+                        </div>
+                        <div>
+                            <label for="occupancy" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Occupancy</label>
+                            <input id="occupancy" name="occupancy" type="number" step="0.001" min="0" value="{{ defaults.occupancy }}" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none placeholder-gray-600">
+                        </div>
+                        <div>
+                            <label for="weather_temp_c" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Temperature (°C)</label>
+                            <input id="weather_temp_c" name="weather_temp_c" type="number" step="0.01" value="{{ defaults.weather_temp_c }}" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none placeholder-gray-600">
+                        </div>
+                        <div>
+                            <label for="weather_rain_mm" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Rainfall (mm)</label>
+                            <input id="weather_rain_mm" name="weather_rain_mm" type="number" step="0.01" min="0" value="{{ defaults.weather_rain_mm }}" required class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none placeholder-gray-600">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="border-t border-white/[0.06] my-8"></div>
+
+                <!-- Section 3: Flags -->
+                <div class="mb-10">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"/></svg>
+                        </div>
+                        <div>
+                            <h2 class="text-lg font-bold text-white">Special Flags</h2>
+                            <p class="text-sm text-gray-500">Binary event and holiday indicators for the model</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <label class="card-hover flex items-center gap-4 bg-white/[0.04] border border-white/[0.08] rounded-xl p-5 cursor-pointer group">
+                            <input type="checkbox" name="event_flag" value="1" {% if defaults.event_flag == "1" %}checked{% endif %} class="w-5 h-5 rounded-md border-2 border-gray-600 bg-transparent text-brand-500 focus:ring-brand-500 focus:ring-offset-0 focus:ring-2 cursor-pointer">
+                            <div>
+                                <span class="block font-semibold text-white text-sm group-hover:text-brand-300 transition-colors">Special Event Active</span>
+                                <span class="block text-xs text-gray-500 mt-0.5">Nearby event likely increasing traffic demand</span>
+                            </div>
+                        </label>
+                        <label class="card-hover flex items-center gap-4 bg-white/[0.04] border border-white/[0.08] rounded-xl p-5 cursor-pointer group">
+                            <input type="checkbox" name="holiday" value="1" {% if defaults.holiday == "1" %}checked{% endif %} class="w-5 h-5 rounded-md border-2 border-gray-600 bg-transparent text-brand-500 focus:ring-brand-500 focus:ring-offset-0 focus:ring-2 cursor-pointer">
+                            <div>
+                                <span class="block font-semibold text-white text-sm group-hover:text-brand-300 transition-colors">Holiday</span>
+                                <span class="block text-xs text-gray-500 mt-0.5">Marks the selected time as a holiday period</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="border-t border-white/[0.06] my-8"></div>
+
+                <!-- Section 4: Comparison -->
+                <div class="mb-10">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+                        </div>
+                        <div>
+                            <h2 class="text-lg font-bold text-white">Scenario Comparison</h2>
+                            <p class="text-sm text-gray-500">Compare prediction against alternate conditions</p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                        <div>
+                            <label for="comparison_mode" class="block text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2">Comparison Mode</label>
+                            <select id="comparison_mode" name="comparison_mode" class="input-field block w-full bg-white/[0.06] border border-white/[0.08] rounded-xl px-4 py-3 text-white text-sm focus:border-brand-500 focus:outline-none appearance-none cursor-pointer">
+                                {% for option in comparison_options %}
+                                <option value="{{ option.value }}" {% if defaults.comparison_mode == option.value %}selected{% endif %} class="bg-gray-900">{{ option.label }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div class="bg-white/[0.03] border border-white/[0.06] rounded-xl p-4 text-xs text-gray-400 leading-relaxed">
+                            <p><span class="text-white font-semibold">Normal Baseline</span> → resets road, event, holiday, rain to calm</p>
+                            <p class="mt-1"><span class="text-white font-semibold">Rain Stress</span> → forces flooded road + heavy rain</p>
+                            <p class="mt-1"><span class="text-white font-semibold">Event Surge</span> → activates event + holiday flags</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="glow-btn w-full px-8 py-4 bg-gradient-to-r from-brand-600 to-purple-600 text-white font-bold text-base rounded-xl shadow-lg shadow-brand-600/25 hover:shadow-xl hover:shadow-brand-600/30 hover:from-brand-500 hover:to-purple-500 transform hover:scale-[1.01] transition-all duration-300">
+                    <span class="flex items-center justify-center gap-2">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        Predict Traffic Volume
+                    </span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Feature pills -->
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="card-hover bg-white/[0.03] border border-white/[0.06] rounded-2xl p-5 backdrop-blur-sm">
+                <div class="w-9 h-9 rounded-lg bg-brand-500/10 flex items-center justify-center mb-3">
+                    <svg class="w-5 h-5 text-brand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+                </div>
+                <h3 class="font-bold text-white text-sm">Network Heatmap</h3>
+                <p class="text-xs text-gray-500 mt-1 leading-relaxed">Scores all 100 segments to reveal congestion hotspot clusters across Vijayawada</p>
+            </div>
+            <div class="card-hover bg-white/[0.03] border border-white/[0.06] rounded-2xl p-5 backdrop-blur-sm">
+                <div class="w-9 h-9 rounded-lg bg-emerald-500/10 flex items-center justify-center mb-3">
+                    <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3 class="font-bold text-white text-sm">Multi-Horizon Forecast</h3>
+                <p class="text-xs text-gray-500 mt-1 leading-relaxed">Projects the selected segment forward to 15 min, 1 hr, 3 hr, and 24 hr</p>
+            </div>
+            <div class="card-hover bg-white/[0.03] border border-white/[0.06] rounded-2xl p-5 backdrop-blur-sm">
+                <div class="w-9 h-9 rounded-lg bg-amber-500/10 flex items-center justify-center mb-3">
+                    <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+                <h3 class="font-bold text-white text-sm">Confidence & Risk</h3>
+                <p class="text-xs text-gray-500 mt-1 leading-relaxed">Uncertainty bands and forecast risk labels so you can judge each prediction</p>
+            </div>
+        </div>
+    </form>
+
+    <!-- Footer -->
+    <footer class="text-center mt-12 pb-8">
+        <p class="text-xs text-gray-600">Built with HistGradientBoosting · R² 0.994 · 864K sensor records · 100 road segments</p>
+    </footer>
+</div>
+
+<script>
+(() => {
+    const loadButton = document.getElementById('loadCurrentConditions');
+    const status = document.getElementById('currentConditionsStatus');
+    const segmentSelect = document.getElementById('segment_id');
+    const weekdaySelect = document.getElementById('weekday');
+    const hourSelect = document.getElementById('hour');
+    const minuteSelect = document.getElementById('minute');
+
+    const setStatus = (message, isError = false) => {
+        status.textContent = message;
+        status.classList.toggle('text-amber-300', isError);
+        status.classList.toggle('text-gray-400', !isError);
+    };
+
+    loadButton.addEventListener('click', async () => {
+        loadButton.disabled = true;
+        loadButton.textContent = 'Loading…';
+        document.getElementById('weather_source').value = '';
+        document.getElementById('weather_valid_at').value = '';
+        document.getElementById('traffic_source').value = '';
+        document.getElementById('traffic_fetched_at').value = '';
+        setStatus('Requesting current conditions for the selected segment…');
+        try {
+            const response = await fetch(`/api/current-conditions?segment_id=${encodeURIComponent(segmentSelect.value)}`);
+            const data = await response.json();
+            if (!response.ok) throw new Error(data.error || 'Could not load current conditions.');
+
+            const updates = [];
+            if (data.weather && data.weather.available) {
+                document.getElementById('weather_temp_c').value = data.weather.temperature_c;
+                document.getElementById('weather_rain_mm').value = data.weather.rain_mm;
+                document.getElementById('weather_source').value = data.weather.provider;
+                document.getElementById('weather_valid_at').value = data.weather.valid_at;
+                updates.push(`Weather: ${data.weather.temperature_c.toFixed(1)} °C, ${data.weather.rain_mm.toFixed(1)} mm rain (${data.weather.provider}, valid ${data.weather.valid_at}).`);
+
+                const date = new Date(data.weather.valid_at);
+                const localParts = new Intl.DateTimeFormat('en-GB', {
+                    timeZone: 'Asia/Kolkata', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+                }).formatToParts(date).reduce((result, part) => {
+                    result[part.type] = part.value;
+                    return result;
+                }, {});
+                const weekdayValues = { Mon: '0', Tue: '1', Wed: '2', Thu: '3', Fri: '4', Sat: '5', Sun: '6' };
+                if (weekdayValues[localParts.weekday]) weekdaySelect.value = weekdayValues[localParts.weekday];
+                hourSelect.value = String(Number(localParts.hour));
+                const roundedMinute = Math.floor(Number(localParts.minute) / 15) * 15;
+                minuteSelect.value = String(roundedMinute);
+            } else {
+                updates.push(`Weather unavailable: ${data.weather?.message || 'provider returned no reading'}`);
+            }
+
+            if (data.traffic && data.traffic.available) {
+                document.getElementById('avg_speed_kmh').value = data.traffic.speed_kmh;
+                document.getElementById('traffic_source').value = data.traffic.provider;
+                document.getElementById('traffic_fetched_at').value = data.fetched_at;
+                let trafficLine = `Traffic: ${data.traffic.speed_kmh.toFixed(1)} km/h (${data.traffic.provider}`;
+                if (data.traffic.free_flow_speed_kmh != null) trafficLine += `; free flow ${data.traffic.free_flow_speed_kmh.toFixed(1)} km/h`;
+                if (data.traffic.confidence != null) trafficLine += `; confidence ${(data.traffic.confidence * 100).toFixed(0)}%`;
+                if (data.traffic.matched_distance_m != null) trafficLine += `; nearest road point ${data.traffic.matched_distance_m.toFixed(0)} m from catalog point`;
+                updates.push(`${trafficLine}).`);
+            } else {
+                updates.push(`Traffic unavailable: ${data.traffic?.message || 'provider returned no reading'}. Manual speed is unchanged.`);
+            }
+
+            updates.push(data.cached ? 'Cached for up to 1 minute.' : `Fetched ${new Date(data.fetched_at).toLocaleTimeString()}.`);
+            setStatus(updates.join(' '), !data.weather?.available || !data.traffic?.available);
+        } catch (error) {
+            setStatus(`${error.message} Manual values are unchanged.`, true);
+        } finally {
+            loadButton.disabled = false;
+            loadButton.textContent = 'Load current conditions';
+        }
+    });
+
+    segmentSelect.addEventListener('change', () => {
+        document.getElementById('weather_source').value = '';
+        document.getElementById('weather_valid_at').value = '';
+        document.getElementById('traffic_source').value = '';
+        document.getElementById('traffic_fetched_at').value = '';
+        setStatus('Segment changed. Load current conditions again to refresh weather and traffic near this point.');
+    });
+})();
+</script>
+
+</body>
+</html>

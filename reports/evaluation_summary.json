@@ -1,0 +1,1307 @@
+{
+  "data_audit": {
+    "processed_dataset": "processed\\traffic_training_rebuilt.csv",
+    "rows": 864100,
+    "exact_duplicate_rows": 0,
+    "unique_segments": 100,
+    "unique_timestamps": 8641,
+    "rows_per_timestamp_min": 100,
+    "rows_per_timestamp_max": 100,
+    "unique_coordinate_pairs": 100,
+    "start_timestamp": "2024-07-01T00:00:00+05:30",
+    "end_timestamp": "2024-07-31T00:00:00+05:30",
+    "source_file_exists": true,
+    "provenance_note": "The rebuild code labels traffic_volume.csv as real sensor data and derives traffic_volume from count_total. The repository does not document the upstream provider, collection method, or sensor validation, so that claim cannot be independently verified from these files.",
+    "source_columns": [
+      "ts",
+      "segment_id",
+      "count_total",
+      "count_car",
+      "count_two_wheeler",
+      "count_bus",
+      "avg_speed_kmh",
+      "occupancy",
+      "weather_temp_c",
+      "weather_rain_mm",
+      "event_flag",
+      "holiday",
+      "road_condition",
+      "lat",
+      "lon",
+      "weekday",
+      "hour",
+      "is_peak"
+    ]
+  },
+  "holdout": {
+    "strategy": "chronological 80/20 split by unique timestamp",
+    "split_timestamp": "2024-07-25T00:00:00+05:30",
+    "start_timestamp": "2024-07-25T00:00:00+05:30",
+    "end_timestamp": "2024-07-31T00:00:00+05:30",
+    "rows": 172900
+  },
+  "overall_metrics": {
+    "model": {
+      "mae": 9.093389837750667,
+      "rmse": 14.559943589809267,
+      "r2": 0.9944199050871074,
+      "wape_pct": 2.7512693142779376
+    },
+    "segment_hour": {
+      "mae": 53.68179561483838,
+      "rmse": 76.41452993786592,
+      "r2": 0.8462999201744638,
+      "wape_pct": 16.24180637206444
+    },
+    "segment_hour_weekday": {
+      "mae": 45.911448131546805,
+      "rmse": 66.68275473839546,
+      "r2": 0.8829559700290773,
+      "wape_pct": 13.890832865649253
+    }
+  },
+  "by_segment": [
+    {
+      "segment_id": "S001",
+      "rows": 1729,
+      "model_mae": 8.308556407021245,
+      "model_wape_pct": 2.1001570170082355,
+      "segment_hour_mae": 64.19072922691343,
+      "segment_hour_wape_pct": 16.22551545763769,
+      "segment_hour_weekday_mae": 54.909649926097295,
+      "segment_hour_weekday_wape_pct": 13.879533452563114
+    },
+    {
+      "segment_id": "S002",
+      "rows": 1729,
+      "model_mae": 8.88185057510476,
+      "model_wape_pct": 7.964442600383853,
+      "segment_hour_mae": 18.135611464558835,
+      "segment_hour_wape_pct": 16.262380830544263,
+      "segment_hour_weekday_mae": 15.588815789473685,
+      "segment_hour_weekday_wape_pct": 13.978644147788566
+    },
+    {
+      "segment_id": "S003",
+      "rows": 1729,
+      "model_mae": 9.10202347071946,
+      "model_wape_pct": 6.0825330481751125,
+      "segment_hour_mae": 24.774956220679904,
+      "segment_hour_wape_pct": 16.55615264717237,
+      "segment_hour_weekday_mae": 21.629462277488596,
+      "segment_hour_weekday_wape_pct": 14.454139735005771
+    },
+    {
+      "segment_id": "S004",
+      "rows": 1729,
+      "model_mae": 8.870375942816082,
+      "model_wape_pct": 1.6838226823382239,
+      "segment_hour_mae": 82.87671502474133,
+      "segment_hour_wape_pct": 15.732105774993524,
+      "segment_hour_weekday_mae": 72.37626919863762,
+      "segment_hour_weekday_wape_pct": 13.738854421202085
+    },
+    {
+      "segment_id": "S005",
+      "rows": 1729,
+      "model_mae": 5.629507699230205,
+      "model_wape_pct": 1.4995715184521206,
+      "segment_hour_mae": 62.00786421181158,
+      "segment_hour_wape_pct": 16.51747045390741,
+      "segment_hour_weekday_mae": 53.70241308399203,
+      "segment_hour_weekday_wape_pct": 14.305089083352163
+    },
+    {
+      "segment_id": "S006",
+      "rows": 1729,
+      "model_mae": 15.808445267231766,
+      "model_wape_pct": 21.506311858373245,
+      "segment_hour_mae": 11.973619947304156,
+      "segment_hour_wape_pct": 16.289293495175848,
+      "segment_hour_weekday_mae": 10.319793875714927,
+      "segment_hour_weekday_wape_pct": 14.039375893928108
+    },
+    {
+      "segment_id": "S007",
+      "rows": 1729,
+      "model_mae": 12.13393713514285,
+      "model_wape_pct": 10.145746393139628,
+      "segment_hour_mae": 19.815010282115548,
+      "segment_hour_wape_pct": 16.56824712875288,
+      "segment_hour_weekday_mae": 16.982881884197674,
+      "segment_hour_weekday_wape_pct": 14.200173505323374
+    },
+    {
+      "segment_id": "S008",
+      "rows": 1729,
+      "model_mae": 9.57525261553814,
+      "model_wape_pct": 2.3776140253601037,
+      "segment_hour_mae": 65.17872204549836,
+      "segment_hour_wape_pct": 16.184413081587948,
+      "segment_hour_weekday_mae": 55.73435592185592,
+      "segment_hour_weekday_wape_pct": 13.839299249314804
+    },
+    {
+      "segment_id": "S009",
+      "rows": 1729,
+      "model_mae": 13.034078345712471,
+      "model_wape_pct": 18.16021713988224,
+      "segment_hour_mae": 11.060722720262195,
+      "segment_hour_wape_pct": 15.410765609680757,
+      "segment_hour_weekday_mae": 9.436343262001158,
+      "segment_hour_weekday_wape_pct": 13.147538176397116
+    },
+    {
+      "segment_id": "S010",
+      "rows": 1729,
+      "model_mae": 7.751068329531559,
+      "model_wape_pct": 5.1302103295423045,
+      "segment_hour_mae": 23.585311435640385,
+      "segment_hour_wape_pct": 15.610442742659592,
+      "segment_hour_weekday_mae": 20.206903476640317,
+      "segment_hour_weekday_wape_pct": 13.374371188157175
+    },
+    {
+      "segment_id": "S011",
+      "rows": 1729,
+      "model_mae": 7.33100761486877,
+      "model_wape_pct": 2.0997679405400294,
+      "segment_hour_mae": 56.156137539361225,
+      "segment_hour_wape_pct": 16.084399780263755,
+      "segment_hour_weekday_mae": 47.54892439431913,
+      "segment_hour_weekday_wape_pct": 13.619097441374064
+    },
+    {
+      "segment_id": "S012",
+      "rows": 1729,
+      "model_mae": 8.501078690272061,
+      "model_wape_pct": 2.0261142876906613,
+      "segment_hour_mae": 71.61420177045177,
+      "segment_hour_wape_pct": 17.06825247656078,
+      "segment_hour_weekday_mae": 61.097643949617634,
+      "segment_hour_weekday_wape_pct": 14.561776671025672
+    },
+    {
+      "segment_id": "S013",
+      "rows": 1729,
+      "model_mae": 11.36236761761059,
+      "model_wape_pct": 2.8505705500093166,
+      "segment_hour_mae": 64.75824577469314,
+      "segment_hour_wape_pct": 16.246433356855686,
+      "segment_hour_weekday_mae": 56.40337622903412,
+      "segment_hour_weekday_wape_pct": 14.150378566381159
+    },
+    {
+      "segment_id": "S014",
+      "rows": 1729,
+      "model_mae": 9.241239897987418,
+      "model_wape_pct": 5.0764105656581195,
+      "segment_hour_mae": 29.340653315982262,
+      "segment_hour_wape_pct": 16.117447890190796,
+      "segment_hour_weekday_mae": 25.442508514876934,
+      "segment_hour_weekday_wape_pct": 13.97611364573449
+    },
+    {
+      "segment_id": "S015",
+      "rows": 1729,
+      "model_mae": 7.9479127027264065,
+      "model_wape_pct": 1.8545204721495443,
+      "segment_hour_mae": 69.16679720133668,
+      "segment_hour_wape_pct": 16.13898468699753,
+      "segment_hour_weekday_mae": 59.92655918642761,
+      "segment_hour_weekday_wape_pct": 13.982920421180294
+    },
+    {
+      "segment_id": "S016",
+      "rows": 1729,
+      "model_mae": 6.726944058781271,
+      "model_wape_pct": 3.559687174666268,
+      "segment_hour_mae": 30.501899781505042,
+      "segment_hour_wape_pct": 16.14064581278091,
+      "segment_hour_weekday_mae": 26.153492706124286,
+      "segment_hour_weekday_wape_pct": 13.839605583933626
+    },
+    {
+      "segment_id": "S017",
+      "rows": 1729,
+      "model_mae": 10.067737643611979,
+      "model_wape_pct": 4.330441346715338,
+      "segment_hour_mae": 37.99723065677013,
+      "segment_hour_wape_pct": 16.343769029496045,
+      "segment_hour_weekday_mae": 32.56408649829703,
+      "segment_hour_weekday_wape_pct": 14.00680784324132
+    },
+    {
+      "segment_id": "S018",
+      "rows": 1729,
+      "model_mae": 9.358833627730009,
+      "model_wape_pct": 2.1040877010566565,
+      "segment_hour_mae": 72.98889250369513,
+      "segment_hour_wape_pct": 16.409633629529647,
+      "segment_hour_weekday_mae": 61.98110661268556,
+      "segment_hour_weekday_wape_pct": 13.93482236239571
+    },
+    {
+      "segment_id": "S019",
+      "rows": 1729,
+      "model_mae": 6.37493047383039,
+      "model_wape_pct": 1.602130133980558,
+      "segment_hour_mae": 64.77550848274532,
+      "segment_hour_wape_pct": 16.279204065070193,
+      "segment_hour_weekday_mae": 56.26418610629137,
+      "segment_hour_weekday_wape_pct": 14.140161746833503
+    },
+    {
+      "segment_id": "S020",
+      "rows": 1729,
+      "model_mae": 13.48766820859329,
+      "model_wape_pct": 2.69663528317435,
+      "segment_hour_mae": 82.74704590000644,
+      "segment_hour_wape_pct": 16.543897736914843,
+      "segment_hour_weekday_mae": 71.47514218237902,
+      "segment_hour_weekday_wape_pct": 14.290267768902126
+    },
+    {
+      "segment_id": "S021",
+      "rows": 1729,
+      "model_mae": 8.1810272123903,
+      "model_wape_pct": 2.039715124787171,
+      "segment_hour_mae": 65.48757109118951,
+      "segment_hour_wape_pct": 16.327532689045622,
+      "segment_hour_weekday_mae": 55.55022572456783,
+      "segment_hour_weekday_wape_pct": 13.849927723518343
+    },
+    {
+      "segment_id": "S022",
+      "rows": 1729,
+      "model_mae": 5.3960712293113335,
+      "model_wape_pct": 1.5136453414256295,
+      "segment_hour_mae": 57.40711353704775,
+      "segment_hour_wape_pct": 16.103199212426677,
+      "segment_hour_weekday_mae": 49.72086466165413,
+      "segment_hour_weekday_wape_pct": 13.947138940264123
+    },
+    {
+      "segment_id": "S023",
+      "rows": 1729,
+      "model_mae": 11.14358958932571,
+      "model_wape_pct": 9.542313262054218,
+      "segment_hour_mae": 19.13517969603496,
+      "segment_hour_wape_pct": 16.385553104016783,
+      "segment_hour_weekday_mae": 16.266664256795835,
+      "segment_hour_weekday_wape_pct": 13.929228532939767
+    },
+    {
+      "segment_id": "S024",
+      "rows": 1729,
+      "model_mae": 8.453425929786567,
+      "model_wape_pct": 3.291707978082485,
+      "segment_hour_mae": 41.684634261936885,
+      "segment_hour_wape_pct": 16.231720050918167,
+      "segment_hour_weekday_mae": 34.719197834329414,
+      "segment_hour_weekday_wape_pct": 13.5194253138469
+    },
+    {
+      "segment_id": "S025",
+      "rows": 1729,
+      "model_mae": 10.516640991492785,
+      "model_wape_pct": 5.19929095185689,
+      "segment_hour_mae": 32.86759567187199,
+      "segment_hour_wape_pct": 16.24931315277293,
+      "segment_hour_weekday_mae": 28.762844611528823,
+      "segment_hour_weekday_wape_pct": 14.219977449012466
+    },
+    {
+      "segment_id": "S026",
+      "rows": 1729,
+      "model_mae": 8.136554619783245,
+      "model_wape_pct": 4.214442158973668,
+      "segment_hour_mae": 30.847270419638843,
+      "segment_hour_wape_pct": 15.977774748748697,
+      "segment_hour_weekday_mae": 25.852331148383783,
+      "segment_hour_weekday_wape_pct": 13.390576157946226
+    },
+    {
+      "segment_id": "S027",
+      "rows": 1729,
+      "model_mae": 10.016098248001281,
+      "model_wape_pct": 1.7855572285751922,
+      "segment_hour_mae": 93.82645516033674,
+      "segment_hour_wape_pct": 16.726324073004836,
+      "segment_hour_weekday_mae": 78.57710783368678,
+      "segment_hour_weekday_wape_pct": 14.007842117659889
+    },
+    {
+      "segment_id": "S028",
+      "rows": 1729,
+      "model_mae": 7.922887595627484,
+      "model_wape_pct": 2.9472060474868695,
+      "segment_hour_mae": 43.38125361480625,
+      "segment_hour_wape_pct": 16.1372342416771,
+      "segment_hour_weekday_mae": 36.774528468607414,
+      "segment_hour_weekday_wape_pct": 13.679622661310024
+    },
+    {
+      "segment_id": "S029",
+      "rows": 1729,
+      "model_mae": 9.936541771270257,
+      "model_wape_pct": 1.9045501956650877,
+      "segment_hour_mae": 84.58463466358204,
+      "segment_hour_wape_pct": 16.212449583270978,
+      "segment_hour_weekday_mae": 71.92958357432042,
+      "segment_hour_weekday_wape_pct": 13.786839085875185
+    },
+    {
+      "segment_id": "S030",
+      "rows": 1729,
+      "model_mae": 10.75604314150629,
+      "model_wape_pct": 2.7632378423980755,
+      "segment_hour_mae": 63.86531432748538,
+      "segment_hour_wape_pct": 16.40706076060251,
+      "segment_hour_weekday_mae": 53.93317026540711,
+      "segment_hour_weekday_wape_pct": 13.855483385222012
+    },
+    {
+      "segment_id": "S031",
+      "rows": 1729,
+      "model_mae": 8.03462914609689,
+      "model_wape_pct": 1.7176884186787977,
+      "segment_hour_mae": 74.27828987532935,
+      "segment_hour_wape_pct": 15.879632520450526,
+      "segment_hour_weekday_mae": 62.77910320673478,
+      "segment_hour_weekday_wape_pct": 13.421271418063396
+    },
+    {
+      "segment_id": "S032",
+      "rows": 1729,
+      "model_mae": 7.841289224969241,
+      "model_wape_pct": 2.438450385971708,
+      "segment_hour_mae": 53.25383370284686,
+      "segment_hour_wape_pct": 16.560648079868454,
+      "segment_hour_weekday_mae": 45.83343374461796,
+      "segment_hour_weekday_wape_pct": 14.253084027188242
+    },
+    {
+      "segment_id": "S033",
+      "rows": 1729,
+      "model_mae": 7.432624537274843,
+      "model_wape_pct": 2.0681166205517982,
+      "segment_hour_mae": 57.28078007518797,
+      "segment_hour_wape_pct": 15.938291073035002,
+      "segment_hour_weekday_mae": 51.21406882591093,
+      "segment_hour_weekday_wape_pct": 14.250237774526987
+    },
+    {
+      "segment_id": "S034",
+      "rows": 1729,
+      "model_mae": 5.451977220588918,
+      "model_wape_pct": 1.7021953751556549,
+      "segment_hour_mae": 52.40561941713257,
+      "segment_hour_wape_pct": 16.361881092814734,
+      "segment_hour_weekday_mae": 45.22788943512627,
+      "segment_hour_weekday_wape_pct": 14.120877822781367
+    },
+    {
+      "segment_id": "S035",
+      "rows": 1729,
+      "model_mae": 5.308980479994002,
+      "model_wape_pct": 3.179933295425994,
+      "segment_hour_mae": 26.17250859520596,
+      "segment_hour_wape_pct": 15.676612829967024,
+      "segment_hour_weekday_mae": 22.71697272026219,
+      "segment_hour_weekday_wape_pct": 13.606841877958342
+    },
+    {
+      "segment_id": "S036",
+      "rows": 1729,
+      "model_mae": 7.142865770930139,
+      "model_wape_pct": 1.6368302149133225,
+      "segment_hour_mae": 70.18969900713321,
+      "segment_hour_wape_pct": 16.08438738665903,
+      "segment_hour_weekday_mae": 62.51859616991196,
+      "segment_hour_weekday_wape_pct": 14.326508503260108
+    },
+    {
+      "segment_id": "S037",
+      "rows": 1729,
+      "model_mae": 9.270660042585888,
+      "model_wape_pct": 4.423334854868051,
+      "segment_hour_mae": 32.94167510121458,
+      "segment_hour_wape_pct": 15.717549665675975,
+      "segment_hour_weekday_mae": 28.115545273440013,
+      "segment_hour_weekday_wape_pct": 13.414845415573948
+    },
+    {
+      "segment_id": "S038",
+      "rows": 1729,
+      "model_mae": 13.307336632758537,
+      "model_wape_pct": 16.371646841451785,
+      "segment_hour_mae": 13.275737420474263,
+      "segment_hour_wape_pct": 16.332771207787218,
+      "segment_hour_weekday_mae": 11.573713932266564,
+      "segment_hour_weekday_wape_pct": 14.238818959205974
+    },
+    {
+      "segment_id": "S039",
+      "rows": 1729,
+      "model_mae": 7.133547422301241,
+      "model_wape_pct": 1.8062628771791451,
+      "segment_hour_mae": 63.10483741404794,
+      "segment_hour_wape_pct": 15.978575376828411,
+      "segment_hour_weekday_mae": 54.96748280958808,
+      "segment_hour_weekday_wape_pct": 13.918141672479797
+    },
+    {
+      "segment_id": "S040",
+      "rows": 1729,
+      "model_mae": 7.271819028883004,
+      "model_wape_pct": 4.6207864507154515,
+      "segment_hour_mae": 24.941723298631192,
+      "segment_hour_wape_pct": 15.848906115243638,
+      "segment_hour_weekday_mae": 21.90276974487501,
+      "segment_hour_weekday_wape_pct": 13.917841088766055
+    },
+    {
+      "segment_id": "S041",
+      "rows": 1729,
+      "model_mae": 9.302873934707875,
+      "model_wape_pct": 1.7078972663641816,
+      "segment_hour_mae": 88.60910489364436,
+      "segment_hour_wape_pct": 16.267580221443083,
+      "segment_hour_weekday_mae": 76.08428121586017,
+      "segment_hour_weekday_wape_pct": 13.968171213956335
+    },
+    {
+      "segment_id": "S042",
+      "rows": 1729,
+      "model_mae": 14.134331805915542,
+      "model_wape_pct": 2.5508866833426898,
+      "segment_hour_mae": 89.30708983998458,
+      "segment_hour_wape_pct": 16.117653761712404,
+      "segment_hour_weekday_mae": 75.82730463980464,
+      "segment_hour_weekday_wape_pct": 13.684896059854307
+    },
+    {
+      "segment_id": "S043",
+      "rows": 1729,
+      "model_mae": 9.031446731356265,
+      "model_wape_pct": 1.6927195169782812,
+      "segment_hour_mae": 83.95003333654648,
+      "segment_hour_wape_pct": 15.734340699411911,
+      "segment_hour_weekday_mae": 71.50847471242209,
+      "segment_hour_weekday_wape_pct": 13.402480729340184
+    },
+    {
+      "segment_id": "S044",
+      "rows": 1729,
+      "model_mae": 7.516944613204979,
+      "model_wape_pct": 2.9493666912276493,
+      "segment_hour_mae": 42.56634575220101,
+      "segment_hour_wape_pct": 16.701435062894983,
+      "segment_hour_weekday_mae": 35.626044277360066,
+      "segment_hour_weekday_wape_pct": 13.97832147748751
+    },
+    {
+      "segment_id": "S045",
+      "rows": 1729,
+      "model_mae": 17.414525467249565,
+      "model_wape_pct": 22.81937925006404,
+      "segment_hour_mae": 12.772638728230834,
+      "segment_hour_wape_pct": 16.73681477635971,
+      "segment_hour_weekday_mae": 10.721937054173898,
+      "segment_hour_weekday_wape_pct": 14.049647714756318
+    },
+    {
+      "segment_id": "S046",
+      "rows": 1729,
+      "model_mae": 9.920957518737929,
+      "model_wape_pct": 1.8489896185567833,
+      "segment_hour_mae": 86.68404986826037,
+      "segment_hour_wape_pct": 16.15548781437191,
+      "segment_hour_weekday_mae": 72.35441568665253,
+      "segment_hour_weekday_wape_pct": 13.484843898251208
+    },
+    {
+      "segment_id": "S047",
+      "rows": 1729,
+      "model_mae": 6.637467848533081,
+      "model_wape_pct": 2.3421974407089543,
+      "segment_hour_mae": 45.27311869417132,
+      "segment_hour_wape_pct": 15.9757584003719,
+      "segment_hour_weekday_mae": 38.49962245356982,
+      "segment_hour_weekday_wape_pct": 13.58555992085764
+    },
+    {
+      "segment_id": "S048",
+      "rows": 1729,
+      "model_mae": 9.562251733717428,
+      "model_wape_pct": 1.735486893689025,
+      "segment_hour_mae": 88.4860327903091,
+      "segment_hour_wape_pct": 16.05964311111251,
+      "segment_hour_weekday_mae": 74.29366685945634,
+      "segment_hour_weekday_wape_pct": 13.483820412721972
+    },
+    {
+      "segment_id": "S049",
+      "rows": 1729,
+      "model_mae": 10.289604421200947,
+      "model_wape_pct": 1.8444242442478327,
+      "segment_hour_mae": 91.33365464944411,
+      "segment_hour_wape_pct": 16.371669896667616,
+      "segment_hour_weekday_mae": 78.44346844675792,
+      "segment_hour_weekday_wape_pct": 14.061088170501659
+    },
+    {
+      "segment_id": "S050",
+      "rows": 1729,
+      "model_mae": 12.126422983237912,
+      "model_wape_pct": 2.424847030266181,
+      "segment_hour_mae": 81.8394724792751,
+      "segment_hour_wape_pct": 16.36494142371841,
+      "segment_hour_weekday_mae": 68.30170779512885,
+      "segment_hour_weekday_wape_pct": 13.65787697972116
+    },
+    {
+      "segment_id": "S051",
+      "rows": 1729,
+      "model_mae": 7.636038553600437,
+      "model_wape_pct": 3.4974994461244413,
+      "segment_hour_mae": 35.4876273215089,
+      "segment_hour_wape_pct": 16.25423392378312,
+      "segment_hour_weekday_mae": 30.093037079879185,
+      "segment_hour_weekday_wape_pct": 13.78337468836555
+    },
+    {
+      "segment_id": "S052",
+      "rows": 1729,
+      "model_mae": 10.111695113657948,
+      "model_wape_pct": 3.84982226410056,
+      "segment_hour_mae": 43.61626020178652,
+      "segment_hour_wape_pct": 16.606004009638006,
+      "segment_hour_weekday_mae": 37.25912136109505,
+      "segment_hour_weekday_wape_pct": 14.185652686760855
+    },
+    {
+      "segment_id": "S053",
+      "rows": 1729,
+      "model_mae": 8.272941479896408,
+      "model_wape_pct": 1.6617157012078283,
+      "segment_hour_mae": 79.07631056808688,
+      "segment_hour_wape_pct": 15.883388899086215,
+      "segment_hour_weekday_mae": 69.41681527536791,
+      "segment_hour_weekday_wape_pct": 13.943167874598172
+    },
+    {
+      "segment_id": "S054",
+      "rows": 1729,
+      "model_mae": 6.335381874216427,
+      "model_wape_pct": 2.7859837682983795,
+      "segment_hour_mae": 37.833698830409354,
+      "segment_hour_wape_pct": 16.637366606925557,
+      "segment_hour_weekday_mae": 32.24215185399396,
+      "segment_hour_weekday_wape_pct": 14.178484186692938
+    },
+    {
+      "segment_id": "S055",
+      "rows": 1729,
+      "model_mae": 8.330134313272502,
+      "model_wape_pct": 5.427544034687376,
+      "segment_hour_mae": 24.5534730255125,
+      "segment_hour_wape_pct": 15.99794805686926,
+      "segment_hour_weekday_mae": 21.344880631064846,
+      "segment_hour_weekday_wape_pct": 13.907372340403262
+    },
+    {
+      "segment_id": "S056",
+      "rows": 1729,
+      "model_mae": 6.3904040680682455,
+      "model_wape_pct": 1.8276327524121123,
+      "segment_hour_mae": 57.098272524259365,
+      "segment_hour_wape_pct": 16.32990212511466,
+      "segment_hour_weekday_mae": 48.5699625666731,
+      "segment_hour_weekday_wape_pct": 13.890835919725447
+    },
+    {
+      "segment_id": "S057",
+      "rows": 1729,
+      "model_mae": 13.736152671285826,
+      "model_wape_pct": 2.526860259630681,
+      "segment_hour_mae": 86.90150456268877,
+      "segment_hour_wape_pct": 15.986132626539682,
+      "segment_hour_weekday_mae": 74.41771496047811,
+      "segment_hour_weekday_wape_pct": 13.689653212667244
+    },
+    {
+      "segment_id": "S058",
+      "rows": 1729,
+      "model_mae": 10.83809832779388,
+      "model_wape_pct": 2.581896893820862,
+      "segment_hour_mae": 69.75070287899236,
+      "segment_hour_wape_pct": 16.616302755185444,
+      "segment_hour_weekday_mae": 59.47027022684917,
+      "segment_hour_weekday_wape_pct": 14.167255299725984
+    },
+    {
+      "segment_id": "S059",
+      "rows": 1729,
+      "model_mae": 5.453044562183196,
+      "model_wape_pct": 1.5142334565731967,
+      "segment_hour_mae": 57.945183471499256,
+      "segment_hour_wape_pct": 16.090559037112936,
+      "segment_hour_weekday_mae": 49.932354925775975,
+      "segment_hour_weekday_wape_pct": 13.865509722485433
+    },
+    {
+      "segment_id": "S060",
+      "rows": 1729,
+      "model_mae": 10.316261988618551,
+      "model_wape_pct": 8.748340745076453,
+      "segment_hour_mae": 18.93645572263993,
+      "segment_hour_wape_pct": 16.05839085402007,
+      "segment_hour_weekday_mae": 16.07759382430435,
+      "segment_hour_weekday_wape_pct": 13.6340342355716
+    },
+    {
+      "segment_id": "S061",
+      "rows": 1729,
+      "model_mae": 7.0863394512202635,
+      "model_wape_pct": 1.8689394196779976,
+      "segment_hour_mae": 61.055915027954505,
+      "segment_hour_wape_pct": 16.10278581568722,
+      "segment_hour_weekday_mae": 51.69006651243493,
+      "segment_hour_weekday_wape_pct": 13.632652454185187
+    },
+    {
+      "segment_id": "S062",
+      "rows": 1729,
+      "model_mae": 11.14353415150127,
+      "model_wape_pct": 1.965887360451567,
+      "segment_hour_mae": 90.08788397275238,
+      "segment_hour_wape_pct": 15.892860382000244,
+      "segment_hour_weekday_mae": 79.19466936572199,
+      "segment_hour_weekday_wape_pct": 13.971133161577768
+    },
+    {
+      "segment_id": "S063",
+      "rows": 1729,
+      "model_mae": 13.10090379765258,
+      "model_wape_pct": 9.304970820074972,
+      "segment_hour_mae": 23.12284517383202,
+      "segment_hour_wape_pct": 16.423095913288844,
+      "segment_hour_weekday_mae": 19.859661172161175,
+      "segment_hour_weekday_wape_pct": 14.10540605119526
+    },
+    {
+      "segment_id": "S064",
+      "rows": 1729,
+      "model_mae": 6.465013932626841,
+      "model_wape_pct": 1.9505009892985685,
+      "segment_hour_mae": 54.512316448171724,
+      "segment_hour_wape_pct": 16.44641887382808,
+      "segment_hour_weekday_mae": 47.46942275560696,
+      "segment_hour_weekday_wape_pct": 14.321570999093403
+    },
+    {
+      "segment_id": "S065",
+      "rows": 1729,
+      "model_mae": 9.621542085569326,
+      "model_wape_pct": 1.8798083840546647,
+      "segment_hour_mae": 79.76029818135082,
+      "segment_hour_wape_pct": 15.583164933704222,
+      "segment_hour_weekday_mae": 68.93016194331983,
+      "segment_hour_weekday_wape_pct": 13.467227517472443
+    },
+    {
+      "segment_id": "S066",
+      "rows": 1729,
+      "model_mae": 6.159305130137315,
+      "model_wape_pct": 1.3905511403783044,
+      "segment_hour_mae": 71.47988761969025,
+      "segment_hour_wape_pct": 16.137605970733485,
+      "segment_hour_weekday_mae": 61.22479676755992,
+      "segment_hour_weekday_wape_pct": 13.822372680968698
+    },
+    {
+      "segment_id": "S067",
+      "rows": 1729,
+      "model_mae": 9.9586679362425,
+      "model_wape_pct": 2.3779389253845538,
+      "segment_hour_mae": 66.63539658440975,
+      "segment_hour_wape_pct": 15.91125483457895,
+      "segment_hour_weekday_mae": 57.556631964526694,
+      "segment_hour_weekday_wape_pct": 13.743419947198458
+    },
+    {
+      "segment_id": "S068",
+      "rows": 1729,
+      "model_mae": 11.083070311104239,
+      "model_wape_pct": 2.6150232082723877,
+      "segment_hour_mae": 70.04666313218945,
+      "segment_hour_wape_pct": 16.527338058046038,
+      "segment_hour_weekday_mae": 58.549984737484735,
+      "segment_hour_weekday_wape_pct": 13.81472503870292
+    },
+    {
+      "segment_id": "S069",
+      "rows": 1729,
+      "model_mae": 10.386414898408917,
+      "model_wape_pct": 4.166692504582224,
+      "segment_hour_mae": 40.80311957779063,
+      "segment_hour_wape_pct": 16.368887067509373,
+      "segment_hour_weekday_mae": 34.152127112653424,
+      "segment_hour_weekday_wape_pct": 13.700724787879537
+    },
+    {
+      "segment_id": "S070",
+      "rows": 1729,
+      "model_mae": 6.747327215455895,
+      "model_wape_pct": 3.1082075798086617,
+      "segment_hour_mae": 34.517017704517706,
+      "segment_hour_wape_pct": 15.900526628650056,
+      "segment_hour_weekday_mae": 30.178844547265598,
+      "segment_hour_weekday_wape_pct": 13.902114181865763
+    },
+    {
+      "segment_id": "S071",
+      "rows": 1729,
+      "model_mae": 11.095776218991057,
+      "model_wape_pct": 2.317822914203779,
+      "segment_hour_mae": 75.88910577726367,
+      "segment_hour_wape_pct": 15.852654635186086,
+      "segment_hour_weekday_mae": 64.95211185013817,
+      "segment_hour_weekday_wape_pct": 13.568000129139806
+    },
+    {
+      "segment_id": "S072",
+      "rows": 1729,
+      "model_mae": 9.401020545195012,
+      "model_wape_pct": 1.9662886586667878,
+      "segment_hour_mae": 79.05899162971532,
+      "segment_hour_wape_pct": 16.535736504330455,
+      "segment_hour_weekday_mae": 68.96868372855215,
+      "segment_hour_weekday_wape_pct": 14.425278613814116
+    },
+    {
+      "segment_id": "S073",
+      "rows": 1729,
+      "model_mae": 8.454671558381126,
+      "model_wape_pct": 1.6590110623730718,
+      "segment_hour_mae": 83.36474599961441,
+      "segment_hour_wape_pct": 16.358179601687972,
+      "segment_hour_weekday_mae": 71.32230415783047,
+      "segment_hour_weekday_wape_pct": 13.995161228289522
+    },
+    {
+      "segment_id": "S074",
+      "rows": 1729,
+      "model_mae": 10.414964729243547,
+      "model_wape_pct": 1.9694677662886229,
+      "segment_hour_mae": 88.70113786067733,
+      "segment_hour_wape_pct": 16.77336759088724,
+      "segment_hour_weekday_mae": 75.65719185784975,
+      "segment_hour_weekday_wape_pct": 14.306759986768727
+    },
+    {
+      "segment_id": "S075",
+      "rows": 1729,
+      "model_mae": 12.77152905648152,
+      "model_wape_pct": 3.893813787004949,
+      "segment_hour_mae": 54.04347206156417,
+      "segment_hour_wape_pct": 16.47690074385729,
+      "segment_hour_weekday_mae": 45.53556567701304,
+      "segment_hour_weekday_wape_pct": 13.882990254971848
+    },
+    {
+      "segment_id": "S076",
+      "rows": 1729,
+      "model_mae": 7.154399373595396,
+      "model_wape_pct": 2.216468674028601,
+      "segment_hour_mae": 51.307354925775975,
+      "segment_hour_wape_pct": 15.895274921324344,
+      "segment_hour_weekday_mae": 43.49419622774886,
+      "segment_hour_weekday_wape_pct": 13.474719316991573
+    },
+    {
+      "segment_id": "S077",
+      "rows": 1729,
+      "model_mae": 11.237424357547495,
+      "model_wape_pct": 2.393683707162337,
+      "segment_hour_mae": 77.51940347664032,
+      "segment_hour_wape_pct": 16.51240775350359,
+      "segment_hour_weekday_mae": 66.39352387378703,
+      "segment_hour_weekday_wape_pct": 14.142484193990356
+    },
+    {
+      "segment_id": "S078",
+      "rows": 1729,
+      "model_mae": 7.455294901974867,
+      "model_wape_pct": 1.8834066889118268,
+      "segment_hour_mae": 65.45581100186364,
+      "segment_hour_wape_pct": 16.535886761018954,
+      "segment_hour_weekday_mae": 55.419654906497016,
+      "segment_hour_weekday_wape_pct": 14.00048557709401
+    },
+    {
+      "segment_id": "S079",
+      "rows": 1729,
+      "model_mae": 7.509633706696947,
+      "model_wape_pct": 1.7789147817593591,
+      "segment_hour_mae": 67.85107399910031,
+      "segment_hour_wape_pct": 16.07285830567323,
+      "segment_hour_weekday_mae": 58.311700726174415,
+      "segment_hour_weekday_wape_pct": 13.813129963824178
+    },
+    {
+      "segment_id": "S080",
+      "rows": 1729,
+      "model_mae": 10.201197278528545,
+      "model_wape_pct": 2.153362605172339,
+      "segment_hour_mae": 77.03074794357688,
+      "segment_hour_wape_pct": 16.260359205020777,
+      "segment_hour_weekday_mae": 64.55297297731508,
+      "segment_hour_weekday_wape_pct": 13.626435629730466
+    },
+    {
+      "segment_id": "S081",
+      "rows": 1729,
+      "model_mae": 10.983647672169182,
+      "model_wape_pct": 2.107851120279495,
+      "segment_hour_mae": 84.58322288092025,
+      "segment_hour_wape_pct": 16.232206861310157,
+      "segment_hour_weekday_mae": 72.34232215153268,
+      "segment_hour_weekday_wape_pct": 13.883078676777455
+    },
+    {
+      "segment_id": "S082",
+      "rows": 1729,
+      "model_mae": 7.513109691583966,
+      "model_wape_pct": 3.1262735145574845,
+      "segment_hour_mae": 40.27372517833044,
+      "segment_hour_wape_pct": 16.75826462358449,
+      "segment_hour_weekday_mae": 34.155392487629335,
+      "segment_hour_weekday_wape_pct": 14.21237054917527
+    },
+    {
+      "segment_id": "S083",
+      "rows": 1729,
+      "model_mae": 5.476860058829482,
+      "model_wape_pct": 2.096212014733194,
+      "segment_hour_mae": 43.243539537947434,
+      "segment_hour_wape_pct": 16.551021235771472,
+      "segment_hour_weekday_mae": 36.49061355311356,
+      "segment_hour_weekday_wape_pct": 13.966408075683152
+    },
+    {
+      "segment_id": "S084",
+      "rows": 1729,
+      "model_mae": 10.278532888954658,
+      "model_wape_pct": 8.80923939218323,
+      "segment_hour_mae": 18.343892584024164,
+      "segment_hour_wape_pct": 15.721673793622312,
+      "segment_hour_weekday_mae": 15.957036019536018,
+      "segment_hour_weekday_wape_pct": 13.676013085178685
+    },
+    {
+      "segment_id": "S085",
+      "rows": 1729,
+      "model_mae": 6.666831930754404,
+      "model_wape_pct": 1.8550807581085669,
+      "segment_hour_mae": 59.307642102049996,
+      "segment_hour_wape_pct": 16.5026607562691,
+      "segment_hour_weekday_mae": 49.986159308527725,
+      "segment_hour_weekday_wape_pct": 13.90890954926267
+    },
+    {
+      "segment_id": "S086",
+      "rows": 1729,
+      "model_mae": 10.846915480727924,
+      "model_wape_pct": 12.528268535016688,
+      "segment_hour_mae": 14.39906858492385,
+      "segment_hour_wape_pct": 16.63103194696808,
+      "segment_hour_weekday_mae": 12.137049354154618,
+      "segment_hour_weekday_wape_pct": 14.018382811386635
+    },
+    {
+      "segment_id": "S087",
+      "rows": 1729,
+      "model_mae": 6.536106983384472,
+      "model_wape_pct": 2.155271489298288,
+      "segment_hour_mae": 50.243822697770064,
+      "segment_hour_wape_pct": 16.567825289449083,
+      "segment_hour_weekday_mae": 43.29284348692243,
+      "segment_hour_weekday_wape_pct": 14.275750304457398
+    },
+    {
+      "segment_id": "S088",
+      "rows": 1729,
+      "model_mae": 5.763954485019614,
+      "model_wape_pct": 1.6803342001957402,
+      "segment_hour_mae": 55.82955385258016,
+      "segment_hour_wape_pct": 16.275685202576863,
+      "segment_hour_weekday_mae": 47.61813186813187,
+      "segment_hour_weekday_wape_pct": 13.881854156796027
+    },
+    {
+      "segment_id": "S089",
+      "rows": 1729,
+      "model_mae": 7.858874029757526,
+      "model_wape_pct": 3.6738504874723916,
+      "segment_hour_mae": 34.65691873915558,
+      "segment_hour_wape_pct": 16.201346060774842,
+      "segment_hour_weekday_mae": 29.575183953473427,
+      "segment_hour_weekday_wape_pct": 13.825746992906868
+    },
+    {
+      "segment_id": "S090",
+      "rows": 1729,
+      "model_mae": 8.731406400804284,
+      "model_wape_pct": 2.3824827060665363,
+      "segment_hour_mae": 59.28105319388214,
+      "segment_hour_wape_pct": 16.175639702078783,
+      "segment_hour_weekday_mae": 49.352636398689036,
+      "segment_hour_weekday_wape_pct": 13.466536468607803
+    },
+    {
+      "segment_id": "S091",
+      "rows": 1729,
+      "model_mae": 10.291888371777432,
+      "model_wape_pct": 12.277354607664726,
+      "segment_hour_mae": 13.923719555298502,
+      "segment_hour_wape_pct": 16.609822829680837,
+      "segment_hour_weekday_mae": 11.853017961570593,
+      "segment_hour_weekday_wape_pct": 14.139650511977836
+    },
+    {
+      "segment_id": "S092",
+      "rows": 1729,
+      "model_mae": 9.320628543844341,
+      "model_wape_pct": 10.589396225823258,
+      "segment_hour_mae": 14.309304912923334,
+      "segment_hour_wape_pct": 16.257154624956925,
+      "segment_hour_weekday_mae": 12.2478230833494,
+      "segment_hour_weekday_wape_pct": 13.915054217993426
+    },
+    {
+      "segment_id": "S093",
+      "rows": 1729,
+      "model_mae": 8.754340984304275,
+      "model_wape_pct": 1.802593991120813,
+      "segment_hour_mae": 76.43616051346315,
+      "segment_hour_wape_pct": 15.73886188497198,
+      "segment_hour_weekday_mae": 65.08568697384487,
+      "segment_hour_weekday_wape_pct": 13.401701905074567
+    },
+    {
+      "segment_id": "S094",
+      "rows": 1729,
+      "model_mae": 7.907642657900183,
+      "model_wape_pct": 3.139971282395578,
+      "segment_hour_mae": 41.84508948653685,
+      "segment_hour_wape_pct": 16.615872135513154,
+      "segment_hour_weekday_mae": 34.99362187520082,
+      "segment_hour_weekday_wape_pct": 13.89528744642564
+    },
+    {
+      "segment_id": "S095",
+      "rows": 1729,
+      "model_mae": 11.834619190567976,
+      "model_wape_pct": 8.880638413143425,
+      "segment_hour_mae": 22.06985813893709,
+      "segment_hour_wape_pct": 16.561109977875383,
+      "segment_hour_weekday_mae": 19.25281553242079,
+      "segment_hour_weekday_wape_pct": 14.447215446919234
+    },
+    {
+      "segment_id": "S096",
+      "rows": 1729,
+      "model_mae": 8.81500422159923,
+      "model_wape_pct": 2.6517494839819657,
+      "segment_hour_mae": 53.80386462952252,
+      "segment_hour_wape_pct": 16.185400106556923,
+      "segment_hour_weekday_mae": 45.437170650986445,
+      "segment_hour_weekday_wape_pct": 13.668512322674161
+    },
+    {
+      "segment_id": "S097",
+      "rows": 1729,
+      "model_mae": 7.6235840837167475,
+      "model_wape_pct": 1.6750254002605405,
+      "segment_hour_mae": 75.67398263286421,
+      "segment_hour_wape_pct": 16.626804618009135,
+      "segment_hour_weekday_mae": 64.18947609408137,
+      "segment_hour_weekday_wape_pct": 14.103471766862707
+    },
+    {
+      "segment_id": "S098",
+      "rows": 1729,
+      "model_mae": 6.360913349959144,
+      "model_wape_pct": 3.579629923961268,
+      "segment_hour_mae": 29.67881040742883,
+      "segment_hour_wape_pct": 16.701871570485665,
+      "segment_hour_weekday_mae": 24.991159790501893,
+      "segment_hour_weekday_wape_pct": 14.063877072174357
+    },
+    {
+      "segment_id": "S099",
+      "rows": 1729,
+      "model_mae": 6.564485645207505,
+      "model_wape_pct": 1.7071410686502264,
+      "segment_hour_mae": 63.37708052181736,
+      "segment_hour_wape_pct": 16.48165946541981,
+      "segment_hour_weekday_mae": 54.17416136495084,
+      "segment_hour_weekday_wape_pct": 14.088375041738487
+    },
+    {
+      "segment_id": "S100",
+      "rows": 1729,
+      "model_mae": 12.255200298256076,
+      "model_wape_pct": 10.934181669591544,
+      "segment_hour_mae": 18.057431238352294,
+      "segment_hour_wape_pct": 16.110975654506248,
+      "segment_hour_weekday_mae": 15.433403219587431,
+      "segment_hour_weekday_wape_pct": 13.769798165358543
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 0,
+      "rows": 7300,
+      "model_mae": 6.9436716575907305,
+      "model_wape_pct": 2.6195303596945756,
+      "segment_hour_mae": 41.02640363394216,
+      "segment_hour_wape_pct": 15.47738936513662,
+      "segment_hour_weekday_mae": 34.798710996955855,
+      "segment_hour_weekday_wape_pct": 13.127965207731634
+    },
+    {
+      "hour": 1,
+      "rows": 7200,
+      "model_mae": 6.84049182253336,
+      "model_wape_pct": 2.589001902514654,
+      "segment_hour_mae": 41.21488425925926,
+      "segment_hour_wape_pct": 15.599085055206654,
+      "segment_hour_weekday_mae": 34.58747492283951,
+      "segment_hour_weekday_wape_pct": 13.090731003205239
+    },
+    {
+      "hour": 2,
+      "rows": 7200,
+      "model_mae": 6.84364824793125,
+      "model_wape_pct": 2.593921756633879,
+      "segment_hour_mae": 41.64206597222222,
+      "segment_hour_wape_pct": 15.783432608358053,
+      "segment_hour_weekday_mae": 34.76262924382716,
+      "segment_hour_weekday_wape_pct": 13.175946081188226
+    },
+    {
+      "hour": 3,
+      "rows": 7200,
+      "model_mae": 6.988838292772502,
+      "model_wape_pct": 2.6402781603530405,
+      "segment_hour_mae": 41.794277584876546,
+      "segment_hour_wape_pct": 15.789250475175386,
+      "segment_hour_weekday_mae": 34.790723379629625,
+      "segment_hour_weekday_wape_pct": 13.143412864068416
+    },
+    {
+      "hour": 4,
+      "rows": 7200,
+      "model_mae": 6.938937869176544,
+      "model_wape_pct": 2.6202345428006795,
+      "segment_hour_mae": 41.12859760802469,
+      "segment_hour_wape_pct": 15.53070141011142,
+      "segment_hour_weekday_mae": 34.43152391975308,
+      "segment_hour_weekday_wape_pct": 13.00179797495597
+    },
+    {
+      "hour": 5,
+      "rows": 7200,
+      "model_mae": 7.006389818437598,
+      "model_wape_pct": 2.6540360689562474,
+      "segment_hour_mae": 41.10813850308642,
+      "segment_hour_wape_pct": 15.57185442747317,
+      "segment_hour_weekday_mae": 34.358528163580246,
+      "segment_hour_weekday_wape_pct": 13.01508699707574
+    },
+    {
+      "hour": 6,
+      "rows": 7200,
+      "model_mae": 6.936807287374147,
+      "model_wape_pct": 2.6137931243883585,
+      "segment_hour_mae": 41.49174864969135,
+      "segment_hour_wape_pct": 15.63411564522014,
+      "segment_hour_weekday_mae": 35.70233989197531,
+      "segment_hour_weekday_wape_pct": 13.452662971346003
+    },
+    {
+      "hour": 7,
+      "rows": 7200,
+      "model_mae": 13.40826474321949,
+      "model_wape_pct": 2.899859306276462,
+      "segment_hour_mae": 77.76562982253087,
+      "segment_hour_wape_pct": 16.818685315961993,
+      "segment_hour_weekday_mae": 67.67815200617284,
+      "segment_hour_weekday_wape_pct": 14.63702594520591
+    },
+    {
+      "hour": 8,
+      "rows": 7200,
+      "model_mae": 13.429532678230181,
+      "model_wape_pct": 2.901087444093026,
+      "segment_hour_mae": 78.58213831018519,
+      "segment_hour_wape_pct": 16.975546375579725,
+      "segment_hour_weekday_mae": 68.75602044753087,
+      "segment_hour_weekday_wape_pct": 14.85287927773389
+    },
+    {
+      "hour": 9,
+      "rows": 7200,
+      "model_mae": 13.265851782064487,
+      "model_wape_pct": 2.8753606562819085,
+      "segment_hour_mae": 78.08567033179013,
+      "segment_hour_wape_pct": 16.92499418657664,
+      "segment_hour_weekday_mae": 67.61032793209877,
+      "segment_hour_weekday_wape_pct": 14.654473763766157
+    },
+    {
+      "hour": 10,
+      "rows": 7200,
+      "model_mae": 13.790884540951666,
+      "model_wape_pct": 2.977511130161559,
+      "segment_hour_mae": 79.77036072530865,
+      "segment_hour_wape_pct": 17.222763065799597,
+      "segment_hour_weekday_mae": 69.25445987654321,
+      "segment_hour_weekday_wape_pct": 14.952334963244127
+    },
+    {
+      "hour": 11,
+      "rows": 7200,
+      "model_mae": 6.927688885947322,
+      "model_wape_pct": 2.6141194648439248,
+      "segment_hour_mae": 40.86780960648148,
+      "segment_hour_wape_pct": 15.421208766252198,
+      "segment_hour_weekday_mae": 34.52620756172839,
+      "segment_hour_weekday_wape_pct": 13.028245453896961
+    },
+    {
+      "hour": 12,
+      "rows": 7200,
+      "model_mae": 6.946780388662032,
+      "model_wape_pct": 2.6258952629746024,
+      "segment_hour_mae": 41.55446662808642,
+      "segment_hour_wape_pct": 15.707661818735671,
+      "segment_hour_weekday_mae": 34.908177083333335,
+      "segment_hour_weekday_wape_pct": 13.195352625773527
+    },
+    {
+      "hour": 13,
+      "rows": 7200,
+      "model_mae": 6.830475838515334,
+      "model_wape_pct": 2.5814684326666337,
+      "segment_hour_mae": 40.84820216049383,
+      "segment_hour_wape_pct": 15.437920710282457,
+      "segment_hour_weekday_mae": 34.46249228395062,
+      "segment_hour_weekday_wape_pct": 13.024544416128562
+    },
+    {
+      "hour": 14,
+      "rows": 7200,
+      "model_mae": 6.827097409544757,
+      "model_wape_pct": 2.581016681074172,
+      "segment_hour_mae": 41.347357253086415,
+      "segment_hour_wape_pct": 15.63156527389659,
+      "segment_hour_weekday_mae": 34.25953317901235,
+      "segment_hour_weekday_wape_pct": 12.95197963591693
+    },
+    {
+      "hour": 15,
+      "rows": 7200,
+      "model_mae": 6.904285486738562,
+      "model_wape_pct": 2.6054412745172546,
+      "segment_hour_mae": 41.46125964506173,
+      "segment_hour_wape_pct": 15.64606176558164,
+      "segment_hour_weekday_mae": 34.677135416666665,
+      "segment_hour_weekday_wape_pct": 13.085965241464326
+    },
+    {
+      "hour": 16,
+      "rows": 7200,
+      "model_mae": 6.899245722378489,
+      "model_wape_pct": 2.6094175814087626,
+      "segment_hour_mae": 41.10567708333333,
+      "segment_hour_wape_pct": 15.54689900796621,
+      "segment_hour_weekday_mae": 34.65415316358025,
+      "segment_hour_weekday_wape_pct": 13.106817784524996
+    },
+    {
+      "hour": 17,
+      "rows": 7200,
+      "model_mae": 13.772742128140433,
+      "model_wape_pct": 2.974097099663316,
+      "segment_hour_mae": 79.12146797839507,
+      "segment_hour_wape_pct": 17.0855539330003,
+      "segment_hour_weekday_mae": 68.8757600308642,
+      "segment_hour_weekday_wape_pct": 14.873087453395689
+    },
+    {
+      "hour": 18,
+      "rows": 7200,
+      "model_mae": 13.290492261715695,
+      "model_wape_pct": 2.8762405231779646,
+      "segment_hour_mae": 77.80045331790124,
+      "segment_hour_wape_pct": 16.83706006881011,
+      "segment_hour_weekday_mae": 68.6126986882716,
+      "segment_hour_weekday_wape_pct": 14.848706916618791
+    },
+    {
+      "hour": 19,
+      "rows": 7200,
+      "model_mae": 13.361591245265577,
+      "model_wape_pct": 2.892543668200246,
+      "segment_hour_mae": 79.25400655864198,
+      "segment_hour_wape_pct": 17.15706390374196,
+      "segment_hour_weekday_mae": 68.64037808641974,
+      "segment_hour_weekday_wape_pct": 14.85940464516867
+    },
+    {
+      "hour": 20,
+      "rows": 7200,
+      "model_mae": 13.495350055442064,
+      "model_wape_pct": 2.917895124360563,
+      "segment_hour_mae": 78.95776041666667,
+      "segment_hour_wape_pct": 17.071840537942553,
+      "segment_hour_weekday_mae": 68.10884837962962,
+      "segment_hour_weekday_wape_pct": 14.726144619908801
+    },
+    {
+      "hour": 21,
+      "rows": 7200,
+      "model_mae": 6.8021016282447215,
+      "model_wape_pct": 2.5675278573198588,
+      "segment_hour_mae": 40.77243923611111,
+      "segment_hour_wape_pct": 15.390004335558604,
+      "segment_hour_weekday_mae": 34.76745177469136,
+      "segment_hour_weekday_wape_pct": 13.1233559623513
+    },
+    {
+      "hour": 22,
+      "rows": 7200,
+      "model_mae": 6.973210747454759,
+      "model_wape_pct": 2.635264784609415,
+      "segment_hour_mae": 40.483512731481476,
+      "segment_hour_wape_pct": 15.299232924732738,
+      "segment_hour_weekday_mae": 33.95761381172839,
+      "segment_hour_weekday_wape_pct": 12.833012953190497
+    },
+    {
+      "hour": 23,
+      "rows": 7200,
+      "model_mae": 6.846832764630965,
+      "model_wape_pct": 2.5910763041972014,
+      "segment_hour_mae": 41.35453607253087,
+      "segment_hour_wape_pct": 15.649974546205895,
+      "segment_hour_weekday_mae": 34.847758487654325,
+      "segment_hour_weekday_wape_pct": 13.18758678292542
+    }
+  ]
+}

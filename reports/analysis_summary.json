@@ -1,0 +1,87 @@
+{
+  "dataset_path": "processed\\traffic_training_rebuilt.csv",
+  "row_count": 864100,
+  "segment_count": 100,
+  "date_range": {
+    "start": "2024-07-01T00:00:00+05:30",
+    "end": "2024-07-31T00:00:00+05:30"
+  },
+  "traffic_volume": {
+    "mean": 335.35,
+    "median": 308.0,
+    "min": 24,
+    "max": 1469
+  },
+  "hourly_mean": {
+    "0": 268.27,
+    "1": 268.54,
+    "2": 268.05,
+    "3": 268.08,
+    "4": 268.53,
+    "5": 268.15,
+    "6": 268.29,
+    "7": 470.06,
+    "8": 469.31,
+    "9": 469.52,
+    "10": 469.52,
+    "11": 268.38,
+    "12": 268.44,
+    "13": 268.14,
+    "14": 268.36,
+    "15": 268.8,
+    "16": 268.12,
+    "17": 469.43,
+    "18": 469.12,
+    "19": 469.04,
+    "20": 469.41,
+    "21": 268.17,
+    "22": 268.74,
+    "23": 268.04
+  },
+  "weekday_mean": {
+    "Mon": 354.31,
+    "Tue": 354.31,
+    "Wed": 354.08,
+    "Thu": 354.15,
+    "Fri": 353.84,
+    "Sat": 283.7,
+    "Sun": 283.53
+  },
+  "road_condition_mean": {
+    "flooded": 290.79,
+    "normal": 335.6,
+    "under_construction": 333.96
+  },
+  "top_segments_by_average_volume": {
+    "S062": 576.81,
+    "S027": 569.49,
+    "S049": 566.66,
+    "S048": 564.66,
+    "S042": 558.79,
+    "S041": 551.53,
+    "S057": 550.77,
+    "S046": 544.96,
+    "S043": 539.17,
+    "S074": 538.65
+  },
+  "peak_hour": {
+    "hour": 7,
+    "average_volume": 470.06
+  },
+  "quiet_hour": {
+    "hour": 23,
+    "average_volume": 268.04
+  },
+  "peak_vs_offpeak": {
+    "peak_average": 469.41,
+    "offpeak_average": 290.66
+  },
+  "generated_plots": [
+    "reports\\hourly_traffic.png",
+    "reports\\weekday_traffic.png",
+    "reports\\traffic_vs_temp.png",
+    "reports\\traffic_vs_rain.png",
+    "reports\\road_condition_impact.png",
+    "reports\\top_segments_traffic.png"
+  ]
+}

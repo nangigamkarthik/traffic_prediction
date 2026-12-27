@@ -1,0 +1,11 @@
+{
+  "model_name": "HistGradientBoostingRegressor",
+  "dataset": "processed\\traffic_training_rebuilt.csv",
+  "train_rows": 691200,
+  "test_rows": 172900,
+  "split_timestamp": "2024-07-25T00:00:00+05:30",
+  "r2": 0.9944199050871074,
+  "mae": 9.093389837750667,
+  "rmse": 14.559943589809267,
+  "mape": 4.189775685626221
+}

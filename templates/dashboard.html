@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — Traffic Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            50: '#e8f5f7', 100: '#d2ebef', 200: '#a6d7df', 300: '#7bc3d0',
+                            400: '#63b6c5', 500: '#4d9ca9', 600: '#397f8b', 700: '#2c626d',
+                            800: '#244e56', 900: '#1c3b42', 950: '#142a2f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .noise { background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"); }
+        .card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); backdrop-filter: blur(12px); }
+        .card-inner { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.06); }
+        .stat-glow-green { box-shadow: 0 0 40px rgba(16, 185, 129, 0.08); }
+        .stat-glow-amber { box-shadow: 0 0 40px rgba(245, 158, 11, 0.08); }
+        .stat-glow-red { box-shadow: 0 0 40px rgba(239, 68, 68, 0.08); }
+        .stat-glow-blue { box-shadow: 0 0 40px rgba(99, 102, 241, 0.08); }
+        .map-container iframe, .map-container .folium-map { width: 100%; height: 100%; border-radius: 16px; }
+        @keyframes slideUp { 0% { opacity: 0; transform: translateY(12px); } 100% { opacity: 1; transform: translateY(0); } }
+        .animate-in { animation: slideUp 0.4s ease-out both; }
+        .delay-1 { animation-delay: 0.05s; } .delay-2 { animation-delay: 0.1s; } .delay-3 { animation-delay: 0.15s; }
+        .delay-4 { animation-delay: 0.2s; } .delay-5 { animation-delay: 0.25s; } .delay-6 { animation-delay: 0.3s; }
+    </style>
+    <link rel="stylesheet" href="{{ url_for('static', filename='vibrant.css') }}">
+</head>
+<body class="vibrant-ui bg-gray-950 text-white min-h-screen noise">
+
+<!-- Ambient -->
+<div class="fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute -top-1/2 -left-1/4 w-[700px] h-[700px] rounded-full bg-brand-600/15 blur-[128px]"></div>
+    <div class="absolute -bottom-1/4 -right-1/4 w-[500px] h-[500px] rounded-full bg-purple-600/10 blur-[128px]"></div>
+</div>
+
+<div class="container mx-auto px-4 py-6 md:py-10 max-w-[1400px]">
+
+    <!-- Header bar -->
+    <header class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-8 animate-in">
+        <div>
+            <div class="flex items-center gap-3 mb-1">
+                <a href="/" class="text-gray-500 hover:text-white transition-colors text-sm font-medium">← New Prediction</a>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-black tracking-tight">
+                <span class="text-white">Dashboard</span>
+                <span class="text-gray-600 mx-2">·</span>
+                <span class="bg-gradient-to-r from-brand-400 to-purple-400 bg-clip-text text-transparent">{{ segment_label }}</span>
+            </h1>
+        </div>
+        <div class="flex items-center gap-3 flex-wrap">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold
+                {% if severity_label == 'Low' %}bg-emerald-500/10 text-emerald-400 border border-emerald-500/20
+                {% elif severity_label == 'Moderate' %}bg-amber-500/10 text-amber-400 border border-amber-500/20
+                {% else %}bg-red-500/10 text-red-400 border border-red-500/20{% endif %}">
+                <span class="w-1.5 h-1.5 rounded-full {% if severity_label == 'Low' %}bg-emerald-400{% elif severity_label == 'Moderate' %}bg-amber-400{% else %}bg-red-400{% endif %}"></span>
+                {{ severity_label }} Traffic
+            </span>
+            <span class="text-xs text-gray-500 font-medium">{{ weekday_label }} {{ "%02d:%02d"|format(selected_hour, selected_minute) }}</span>
+        </div>
+    </header>
+
+    <!-- ============ ROW 1: Hero prediction + map ============ -->
+    <div class="grid grid-cols-1 xl:grid-cols-5 gap-6 mb-6">
+
+        <!-- Left: Big prediction + stats -->
+        <div class="xl:col-span-2 flex flex-col gap-6">
+            <!-- Prediction hero -->
+            <div class="card rounded-2xl p-6 animate-in delay-1 {% if severity_label == 'Low' %}stat-glow-green{% elif severity_label == 'Moderate' %}stat-glow-amber{% else %}stat-glow-red{% endif %}">
+                <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Predicted Volume</p>
+                <div class="flex items-end gap-3 mt-2">
+                    <span class="text-6xl font-black tracking-tight
+                        {% if severity_label == 'Low' %}text-emerald-400
+                        {% elif severity_label == 'Moderate' %}text-amber-400
+                        {% else %}text-red-400{% endif %}">{{ prediction }}</span>
+                    <span class="text-sm text-gray-500 pb-2 font-medium">vehicles/hr</span>
+                </div>
+                <div class="mt-4 flex items-center gap-4 text-sm text-gray-400">
+                    <span>Rank <span class="text-white font-bold">#{{ selected_segment_rank }}</span> / 100</span>
+                    <span class="text-gray-700">·</span>
+                    <span>{{ road_condition }}</span>
+                </div>
+            </div>
+
+            <!-- Quick stats grid -->
+            <div class="grid grid-cols-2 gap-3 animate-in delay-2">
+                <div class="card rounded-xl p-4">
+                    <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Network Avg</p>
+                    <p class="text-2xl font-bold text-white mt-1">{{ network_average_prediction }}</p>
+                </div>
+                <div class="card rounded-xl p-4">
+                    <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Top Segment</p>
+                    <p class="text-sm font-bold text-white mt-1">{{ network_peak_segment }}</p>
+                    <p class="text-xs text-gray-500">{{ network_peak_segment_prediction }} veh/hr</p>
+                </div>
+                <div class="card rounded-xl p-4">
+                    <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Confidence</p>
+                    <p class="text-lg font-bold mt-1
+                        {% if confidence_summary.confidence_label == 'High' %}text-emerald-400
+                        {% elif confidence_summary.confidence_label == 'Moderate' %}text-amber-400
+                        {% else %}text-red-400{% endif %}">{{ confidence_summary.confidence_label }}</p>
+                    <p class="text-[11px] text-gray-500">± {{ confidence_summary.uncertainty_margin }}</p>
+                </div>
+                <div class="card rounded-xl p-4">
+                    <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Forecast Risk</p>
+                    <p class="text-lg font-bold mt-1
+                        {% if confidence_summary.forecast_risk == 'Low' %}text-emerald-400
+                        {% elif confidence_summary.forecast_risk == 'Medium' %}text-amber-400
+                        {% else %}text-red-400{% endif %}">{{ confidence_summary.forecast_risk }}</p>
+                    <p class="text-[11px] text-gray-500">68%: {{ confidence_summary.lower_68 }}–{{ confidence_summary.upper_68 }}</p>
+                </div>
+            </div>
+
+            <!-- Input snapshot -->
+            <div class="card rounded-xl p-4 animate-in delay-3">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider mb-3">Input Snapshot</p>
+                <div class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm">
+                    <div class="flex justify-between"><span class="text-gray-500">Speed</span><span class="text-white font-medium">{{ avg_speed_kmh }} km/h</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Occupancy</span><span class="text-white font-medium">{{ occupancy }}</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Temp</span><span class="text-white font-medium">{{ weather_temp_c }}°C</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Rain</span><span class="text-white font-medium">{{ weather_rain_mm }} mm</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Event</span><span class="text-white font-medium">{% if event_flag %}Yes{% else %}No{% endif %}</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Holiday</span><span class="text-white font-medium">{% if holiday %}Yes{% else %}No{% endif %}</span></div>
+                </div>
+                <div class="mt-3 pt-3 border-t border-white/[0.06] text-[11px] text-gray-500 leading-relaxed">
+                    <p>Weather source: <span class="text-gray-300">{{ weather_source or 'Manual/demo input' }}</span>{% if weather_valid_at %} · valid {{ weather_valid_at }}{% endif %}</p>
+                    <p>Traffic source: <span class="text-gray-300">{{ traffic_source or 'Manual/demo input' }}</span>{% if traffic_fetched_at %} · fetched {{ traffic_fetched_at }}{% endif %}</p>
+                    <p class="mt-1">Live traffic is matched to the nearest road point for this segment ID; that mapping still needs local confirmation. The network view reuses these inputs across all segments.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Map -->
+        <div class="xl:col-span-3 card rounded-2xl p-4 animate-in delay-2">
+            <div class="flex items-center justify-between mb-3">
+                <div>
+                    <h2 class="text-sm font-bold text-white">Network Heatmap</h2>
+                    <p class="text-[11px] text-gray-500">All 100 segments predicted under same conditions</p>
+                </div>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-brand-500/10 text-brand-400 border border-brand-500/20 font-semibold">Live Model</span>
+            </div>
+            <div class="map-container h-[480px] rounded-2xl overflow-hidden">
+                {{ vjw_map | safe }}
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ ROW 2: Multi-horizon forecasts ============ -->
+    <div class="card rounded-2xl p-6 mb-6 animate-in delay-3">
+        <div class="flex items-center justify-between mb-5">
+            <div>
+                <h2 class="text-base font-bold text-white">Multi-Horizon Forecasts</h2>
+                <p class="text-xs text-gray-500 mt-0.5">Rolling the selected segment forward in time</p>
+            </div>
+            <div class="flex gap-2">
+                {% for horizon in horizon_forecasts %}
+                <span class="text-[11px] px-2 py-1 rounded-md bg-white/[0.05] text-gray-400 font-medium">{{ horizon.label.split(' ')[1:] | join(' ') }}</span>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+            {% for horizon in horizon_forecasts %}
+            <div class="card-inner rounded-xl p-5 group hover:bg-white/[0.06] transition-colors">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-bold text-brand-400">{{ horizon.label }}</span>
+                    <span class="text-[10px] px-2 py-0.5 rounded-full font-semibold
+                        {% if horizon.forecast_risk == 'Low' %}bg-emerald-500/10 text-emerald-400
+                        {% elif horizon.forecast_risk == 'Medium' %}bg-amber-500/10 text-amber-400
+                        {% else %}bg-red-500/10 text-red-400{% endif %}">{{ horizon.forecast_risk }} risk</span>
+                </div>
+                <p class="text-3xl font-black text-white">{{ horizon.prediction }}</p>
+                <p class="text-xs text-gray-500 mt-1">{{ horizon.weekday_label }} {{ "%02d:%02d"|format(horizon.hour, horizon.minute) }}</p>
+                <div class="mt-3 pt-3 border-t border-white/[0.05] text-xs text-gray-500 space-y-1">
+                    <p>68% band: <span class="text-gray-400">{{ horizon.lower_68 }}–{{ horizon.upper_68 }}</span></p>
+                    <p>Hotspot: <span class="text-gray-400">{{ horizon.network_hotspot_label }}</span> ({{ horizon.network_hotspot_prediction }})</p>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- ============ ROW 3: Hotspots + 24h Chart ============ -->
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 mb-6">
+        <!-- Top segments -->
+        <div class="card rounded-2xl p-6 animate-in delay-4">
+            <h2 class="text-base font-bold text-white mb-4">Top Predicted Segments</h2>
+            <div class="space-y-2">
+                {% for item in top_segments %}
+                <div class="flex items-center justify-between card-inner rounded-xl px-4 py-3 group hover:bg-white/[0.06] transition-colors">
+                    <div class="flex items-center gap-3">
+                        <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold
+                            {% if loop.index == 1 %}bg-amber-500/15 text-amber-400
+                            {% elif loop.index == 2 %}bg-gray-400/10 text-gray-400
+                            {% elif loop.index == 3 %}bg-orange-500/10 text-orange-400
+                            {% else %}bg-white/[0.05] text-gray-500{% endif %}">#{{ item.rank }}</span>
+                        <div>
+                            <p class="text-sm font-semibold text-white">{{ item.label }}</p>
+                            <p class="text-[11px] text-gray-500">{{ item.severity_label }} traffic</p>
+                        </div>
+                    </div>
+                    <span class="text-lg font-bold text-white">{{ item.prediction }}</span>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- 24h chart -->
+        <div class="card rounded-2xl p-6 animate-in delay-4">
+            <div class="flex items-center justify-between mb-1">
+                <h2 class="text-base font-bold text-white">24-Hour Traffic Trend</h2>
+                <div class="flex items-center gap-4 text-xs text-gray-500">
+                    <span>Peak: <span class="text-white font-bold">{{ peak_prediction }}</span></span>
+                    <span>Low: <span class="text-white font-bold">{{ lowest_prediction }}</span></span>
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 mb-4">Volume across all 24 hours for {{ segment_label }}</p>
+            <div style="height: 260px;">
+                <canvas id="trafficChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ ROW 4: Scenario Comparison ============ -->
+    {% if comparison_summary %}
+    <div class="card rounded-2xl p-6 mb-6 animate-in delay-5">
+        <div class="flex items-center justify-between mb-5">
+            <div>
+                <h2 class="text-base font-bold text-white">Scenario Comparison</h2>
+                <p class="text-xs text-gray-500 mt-0.5">{{ comparison_summary.label }} vs current conditions</p>
+            </div>
+            <span class="text-[11px] px-2.5 py-1 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/20 font-semibold">{{ comparison_summary.label }}</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Segment Delta</p>
+                <p class="text-3xl font-black mt-2 {% if comparison_summary.selected_delta > 0 %}text-red-400{% elif comparison_summary.selected_delta < 0 %}text-emerald-400{% else %}text-gray-400{% endif %}">
+                    {% if comparison_summary.selected_delta > 0 %}+{% endif %}{{ comparison_summary.selected_delta }}
+                </p>
+                <p class="text-xs text-gray-500 mt-1">Current {{ prediction }} → Alt {{ comparison_summary.selected_prediction }}</p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Network Avg Delta</p>
+                <p class="text-3xl font-black mt-2 {% if comparison_summary.network_average_delta > 0 %}text-red-400{% elif comparison_summary.network_average_delta < 0 %}text-emerald-400{% else %}text-gray-400{% endif %}">
+                    {% if comparison_summary.network_average_delta > 0 %}+{% endif %}{{ comparison_summary.network_average_delta }}
+                </p>
+                <p class="text-xs text-gray-500 mt-1">{{ network_average_prediction }} → {{ comparison_summary.network_average_prediction }}</p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Comparison Hotspot</p>
+                <p class="text-lg font-bold text-white mt-2">{{ comparison_summary.peak_segment_label }}</p>
+                <p class="text-xs text-gray-500 mt-1">{{ comparison_summary.peak_segment_prediction }} vehicles/hr</p>
+            </div>
+        </div>
+        <h3 class="text-sm font-bold text-gray-400 mb-3">Biggest Segment Shifts</h3>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">
+            {% for item in comparison_summary.biggest_shift_segments %}
+            <div class="card-inner rounded-xl px-4 py-3 flex items-center justify-between">
+                <div>
+                    <p class="text-sm font-semibold text-white">{{ item.label }}</p>
+                    <p class="text-[11px] text-gray-500">{{ item.current_prediction }} → {{ item.comparison_prediction }}</p>
+                </div>
+                <span class="text-base font-bold {% if item.delta > 0 %}text-red-400{% elif item.delta < 0 %}text-emerald-400{% else %}text-gray-400{% endif %}">
+                    {% if item.delta > 0 %}+{% endif %}{{ item.delta }}
+                </span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- ============ ROW 5: Playback ============ -->
+    <div class="card rounded-2xl p-6 mb-6 animate-in delay-5">
+        <div class="flex items-center justify-between mb-5">
+            <div>
+                <h2 class="text-base font-bold text-white">24-Hour Time Playback</h2>
+                <p class="text-xs text-gray-500 mt-0.5">Step through hourly network states from the selected time</p>
+            </div>
+            <button id="playbackToggle" type="button" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold transition-colors">
+                <svg id="playIcon" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="pauseIcon" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                <span id="playbackBtnText">Play</span>
+            </button>
+        </div>
+
+        <!-- Slider -->
+        <div class="mb-5">
+            <input id="playbackSlider" type="range" min="0" max="{{ playback_frames|length - 1 }}" value="0" class="w-full h-1.5 rounded-full appearance-none bg-white/[0.08] accent-brand-500 cursor-pointer">
+            <div class="flex items-center justify-between text-xs text-gray-600 mt-2">
+                <span>Now</span>
+                <span id="playbackLabel" class="text-sm font-bold text-white"></span>
+                <span>+23h</span>
+            </div>
+        </div>
+
+        <!-- Playback stats -->
+        <div class="grid grid-cols-2 xl:grid-cols-4 gap-3 mb-5">
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Selected Segment</p>
+                <p id="playbackSelectedPrediction" class="text-2xl font-bold text-white mt-1"></p>
+                <p id="playbackSelectedRank" class="text-xs text-gray-500 mt-0.5"></p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Network Average</p>
+                <p id="playbackNetworkAverage" class="text-2xl font-bold text-white mt-1"></p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Top Hotspot</p>
+                <p id="playbackHotspotLabel" class="text-sm font-bold text-white mt-1"></p>
+                <p id="playbackHotspotPrediction" class="text-xs text-gray-500 mt-0.5"></p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Confidence / Risk</p>
+                <p id="playbackConfidence" class="text-sm font-bold text-white mt-1"></p>
+                <p id="playbackBand" class="text-xs text-gray-500 mt-0.5"></p>
+            </div>
+        </div>
+
+        <!-- Playback chart + top segments -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <div class="card-inner rounded-xl p-4">
+                <h3 class="text-xs font-bold text-gray-400 mb-3">Playback Trend</h3>
+                <div style="height: 240px;"><canvas id="playbackChart"></canvas></div>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <h3 class="text-xs font-bold text-gray-400 mb-3">Top 3 At This Step</h3>
+                <div id="playbackTopSegments" class="space-y-2"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ ROW 6: Rising Hotspots + Cause Explorer ============ -->
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 mb-6">
+        <!-- Rising hotspots -->
+        <div class="card rounded-2xl p-6 animate-in delay-6">
+            <div class="flex items-center justify-between mb-5">
+                <div>
+                    <h2 class="text-base font-bold text-white">Rising Hotspots</h2>
+                    <p class="text-xs text-gray-500 mt-0.5">Segments climbing the most over 24 hours</p>
+                </div>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-red-500/10 text-red-400 border border-red-500/20 font-semibold">Replay</span>
+            </div>
+            <div class="space-y-2 max-h-[500px] overflow-y-auto pr-1">
+                {% for item in rising_segments %}
+                <div class="card-inner rounded-xl p-4 group hover:bg-white/[0.06] transition-colors">
+                    <div class="flex items-center justify-between mb-2">
+                        <div>
+                            <p class="text-sm font-bold text-white">{{ item.label }}</p>
+                            <p class="text-[11px] text-gray-500">Peaks at {{ item.peak_label }} · Rank #{{ item.peak_rank }}</p>
+                        </div>
+                        <span class="text-lg font-black text-red-400">+{{ item.rise_to_peak }}</span>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 text-xs">
+                        <div class="bg-white/[0.03] rounded-lg px-3 py-2">
+                            <p class="text-gray-500">Start</p>
+                            <p class="text-white font-bold">{{ item.start_prediction }}</p>
+                        </div>
+                        <div class="bg-white/[0.03] rounded-lg px-3 py-2">
+                            <p class="text-gray-500">Peak</p>
+                            <p class="text-white font-bold">{{ item.peak_prediction }}</p>
+                        </div>
+                        <div class="bg-white/[0.03] rounded-lg px-3 py-2">
+                            <p class="text-gray-500">Rank Δ</p>
+                            <p class="text-white font-bold">{{ item.rank_change }}</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Cause explorer -->
+        <div class="card rounded-2xl p-6 animate-in delay-6">
+            <div class="flex items-center justify-between mb-5">
+                <div>
+                    <h2 class="text-base font-bold text-white">Cause Explorer</h2>
+                    <p class="text-xs text-gray-500 mt-0.5">Why is traffic at this level? Counterfactual analysis</p>
+                </div>
+                <span class="text-[11px] px-2.5 py-1 rounded-full bg-teal-500/10 text-teal-400 border border-teal-500/20 font-semibold">Explainability</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 mb-5">
+                <div class="card-inner rounded-xl p-4">
+                    <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Current</p>
+                    <p class="text-2xl font-black text-white mt-1">{{ cause_explorer.current_prediction }}</p>
+                </div>
+                <div class="card-inner rounded-xl p-4">
+                    <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Calm Baseline</p>
+                    <p class="text-2xl font-black text-white mt-1">{{ cause_explorer.baseline_prediction }}</p>
+                    <p class="text-xs mt-0.5 {% if cause_explorer.baseline_delta > 0 %}text-red-400{% elif cause_explorer.baseline_delta < 0 %}text-emerald-400{% else %}text-gray-500{% endif %} font-semibold">
+                        {% if cause_explorer.baseline_delta > 0 %}+{% endif %}{{ cause_explorer.baseline_delta }} delta
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-2 max-h-[380px] overflow-y-auto pr-1">
+                {% for factor in cause_explorer.factors %}
+                <div class="card-inner rounded-xl p-4 group hover:bg-white/[0.06] transition-colors">
+                    <div class="flex items-center justify-between mb-1">
+                        <p class="text-sm font-bold text-white">{{ factor.label }}</p>
+                        <span class="text-base font-black {% if factor.impact > 0 %}text-red-400{% else %}text-emerald-400{% endif %}">
+                            {% if factor.impact > 0 %}+{% endif %}{{ factor.impact }}
+                        </span>
+                    </div>
+                    <p class="text-[11px] text-gray-500 leading-relaxed">{{ factor.explanation }}</p>
+                    <p class="text-[11px] text-gray-600 mt-1">{{ factor.direction }} · counterfactual: {{ factor.counterfactual_prediction }}</p>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="card-inner rounded-xl p-3 mt-4 text-[11px] text-gray-500">
+                {{ cause_explorer.note }}
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ ROW 7: Confidence detail ============ -->
+    <div class="card rounded-2xl p-6 mb-8 animate-in delay-6">
+        <h2 class="text-base font-bold text-white mb-4">Confidence Detail</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">68% Proxy Band</p>
+                <p class="text-xl font-bold text-white mt-2">{{ confidence_summary.lower_68 }} — {{ confidence_summary.upper_68 }}</p>
+                <p class="text-xs text-gray-500 mt-1">1 standard error from held-out RMSE</p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">95% Proxy Band</p>
+                <p class="text-xl font-bold text-white mt-2">{{ confidence_summary.lower_95 }} — {{ confidence_summary.upper_95 }}</p>
+                <p class="text-xs text-gray-500 mt-1">1.96 × uncertainty margin</p>
+            </div>
+            <div class="card-inner rounded-xl p-4">
+                <p class="text-[11px] font-semibold text-gray-500 uppercase tracking-wider">Model Note</p>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Bands derived from held-out RMSE and MAPE. These are operational uncertainty estimates, not calibrated probabilistic intervals.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center pb-8">
+        <a href="/" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm transition-colors shadow-lg shadow-brand-600/20">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+            New Prediction
+        </a>
+        <p class="text-[11px] text-gray-600 mt-4">Traffic Intelligence · HistGradientBoosting · R² 0.994 · 864K sensor records</p>
+    </footer>
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script>
+    const hoursData = {{ hours | tojson | safe }};
+    const predictionsData = {{ predictions_by_hour | tojson | safe }};
+    const playbackFrames = {{ playback_frames | tojson | safe }};
+
+    // --- 24h trend chart ---
+    const ctx = document.getElementById('trafficChart').getContext('2d');
+    const gradient = ctx.createLinearGradient(0, 0, 0, 260);
+    gradient.addColorStop(0, 'rgba(242, 118, 61, 0.3)');
+    gradient.addColorStop(1, 'rgba(242, 118, 61, 0)');
+
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: hoursData.map(h => `${String(h).padStart(2, '0')}:00`),
+            datasets: [{
+                label: 'Predicted Volume',
+                data: predictionsData,
+                borderColor: 'rgba(242, 118, 61, 1)',
+                backgroundColor: gradient,
+                borderWidth: 2.5,
+                tension: 0.4,
+                fill: true,
+                pointBackgroundColor: 'rgba(242, 118, 61, 1)',
+                pointBorderColor: 'transparent',
+                pointHoverBackgroundColor: '#fff',
+                pointHoverBorderColor: 'rgba(242, 118, 61, 1)',
+                pointHoverRadius: 6,
+                pointHoverBorderWidth: 2,
+                pointRadius: 2
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { display: false },
+                tooltip: {
+                    backgroundColor: 'rgba(37, 42, 40, 0.97)',
+                    titleColor: '#F2E8D2', bodyColor: '#DDD6C4',
+                    borderColor: 'rgba(242,232,210,0.20)', borderWidth: 1,
+                    padding: 12, cornerRadius: 10, displayColors: false,
+                    callbacks: { label: (c) => ` Volume: ${c.parsed.y}` }
+                }
+            },
+            scales: {
+                x: { grid: { display: false, drawBorder: false }, ticks: { color: '#B9B2A0', font: { size: 10 } } },
+                y: { beginAtZero: true, grid: { color: 'rgba(242,232,210,0.08)', drawBorder: false }, ticks: { color: '#B9B2A0', font: { size: 10 } } }
+            }
+        }
+    });
+
+    // --- Playback chart ---
+    const pbCtx = document.getElementById('playbackChart').getContext('2d');
+    const playbackChart = new Chart(pbCtx, {
+        type: 'line',
+        data: {
+            labels: playbackFrames.map(f => f.label),
+            datasets: [
+                { label: 'Selected', data: playbackFrames.map(f => f.selected_prediction), borderColor: 'rgba(99, 182, 197, 0.95)', backgroundColor: 'rgba(99, 182, 197, 0.10)', borderWidth: 2.5, tension: 0.35, pointRadius: 2, pointHoverRadius: 5, fill: true },
+                { label: 'Network Avg', data: playbackFrames.map(f => f.network_average_prediction), borderColor: 'rgba(196, 214, 74, 0.75)', borderWidth: 1.5, tension: 0.35, pointRadius: 1, pointHoverRadius: 4, borderDash: [4, 4] }
+            ]
+        },
+        options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { display: true, labels: { color: '#B9B2A0', font: { size: 10 }, boxWidth: 12, padding: 16 } } },
+            scales: {
+                x: { ticks: { display: false }, grid: { display: false, drawBorder: false } },
+                y: { beginAtZero: true, ticks: { color: '#B9B2A0', font: { size: 10 } }, grid: { color: 'rgba(242,232,210,0.08)', drawBorder: false } }
+            }
+        }
+    });
+
+    // --- Playback controls ---
+    const slider = document.getElementById('playbackSlider');
+    const toggle = document.getElementById('playbackToggle');
+    const playIcon = document.getElementById('playIcon');
+    const pauseIcon = document.getElementById('pauseIcon');
+    const btnText = document.getElementById('playbackBtnText');
+
+    let playbackTimer = null;
+
+    function renderPlaybackFrame(i) {
+        const f = playbackFrames[i];
+        document.getElementById('playbackLabel').textContent = f.label;
+        document.getElementById('playbackSelectedPrediction').textContent = f.selected_prediction;
+        document.getElementById('playbackSelectedRank').textContent = `Rank #${f.selected_rank} of 100`;
+        document.getElementById('playbackNetworkAverage').textContent = f.network_average_prediction;
+        document.getElementById('playbackHotspotLabel').textContent = f.hotspot_label;
+        document.getElementById('playbackHotspotPrediction').textContent = `${f.hotspot_prediction} veh/hr`;
+        document.getElementById('playbackConfidence').textContent = `${f.confidence_label} / ${f.forecast_risk}`;
+        document.getElementById('playbackBand').textContent = `68%: ${f.lower_68}–${f.upper_68}`;
+        document.getElementById('playbackTopSegments').innerHTML = f.top_segments.map((s, j) => `
+            <div class="flex items-center justify-between card-inner rounded-xl px-4 py-3">
+                <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-md flex items-center justify-center text-[10px] font-bold bg-white/[0.05] text-gray-400">${j+1}</span>
+                    <span class="text-sm font-semibold text-white">${s.label}</span>
+                </div>
+                <span class="text-sm font-bold text-white">${s.prediction}</span>
+            </div>
+        `).join('');
+        playbackChart.setActiveElements([{datasetIndex:0,index:i},{datasetIndex:1,index:i}]);
+        playbackChart.tooltip.setActiveElements([{datasetIndex:0,index:i},{datasetIndex:1,index:i}],{x:0,y:0});
+        playbackChart.update();
+    }
+
+    function stopPlayback() {
+        if (playbackTimer) { clearInterval(playbackTimer); playbackTimer = null; }
+        playIcon.classList.remove('hidden'); pauseIcon.classList.add('hidden'); btnText.textContent = 'Play';
+    }
+    function startPlayback() {
+        stopPlayback();
+        playIcon.classList.add('hidden'); pauseIcon.classList.remove('hidden'); btnText.textContent = 'Pause';
+        playbackTimer = setInterval(() => {
+            const next = (Number(slider.value) + 1) % playbackFrames.length;
+            slider.value = String(next); renderPlaybackFrame(next);
+            if (next === playbackFrames.length - 1) stopPlayback();
+        }, 1000);
+    }
+
+    slider.addEventListener('input', e => { stopPlayback(); renderPlaybackFrame(Number(e.target.value)); });
+    toggle.addEventListener('click', () => { playbackTimer ? stopPlayback() : startPlayback(); });
+    renderPlaybackFrame(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "dataset_path": "processed\\traffic_training_rebuilt.csv",
+  "model_path": "models\\traffic_model.pkl",
+  "target_column": "traffic_volume",
+  "raw_feature_columns": [
+    "lat",
+    "lon",
+    "road_condition",
+    "event_flag",
+    "holiday",
+    "weekday",
+    "hour",
+    "avg_speed_kmh",
+    "occupancy",
+    "weather_temp_c",
+    "weather_rain_mm"
+  ],
+  "derived_feature_columns": [
+    "is_peak",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos"
+  ],
+  "categorical_features": [
+    "road_condition"
+  ],
+  "numeric_features": [
+    "lat",
+    "lon",
+    "event_flag",
+    "holiday",
+    "weekday",
+    "hour",
+    "avg_speed_kmh",
+    "occupancy",
+    "weather_temp_c",
+    "weather_rain_mm",
+    "is_peak",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos"
+  ],
+  "time_split": {
+    "strategy": "chronological",
+    "split_timestamp": "2024-07-25T00:00:00+05:30"
+  },
+  "supported_categories": {
+    "road_condition": [
+      "flooded",
+      "normal",
+      "under_construction"
+    ]
+  },
+  "default_inputs": {
+    "avg_speed_kmh": 33.16,
+    "occupancy": 0.524,
+    "weather_temp_c": 31.99,
+    "weather_rain_mm": 0.0,
+    "lat": 16.496414245468948,
+    "lon": 80.62584372857953,
+    "road_condition": "normal",
+    "event_flag": 0,
+    "holiday": 0,
+    "weekday": 2,
+    "hour": 11
+  },
+  "training_metrics": {
+    "r2": 0.9944199050871074,
+    "mae": 9.093389837750667,
+    "rmse": 14.559943589809267,
+    "mape": 4.189775685626221
+  },
+  "notes": [
+    "This model is trained only on the rebuilt real sensor dataset.",
+    "Synthetic scenario data is intentionally excluded from supervised training.",
+    "count_total and vehicle subtype counts are excluded to avoid leakage into the target."
+  ]
+}

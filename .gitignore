@@ -1,0 +1,71 @@
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# =========================
+# 📊 Data Files (optional)
+# =========================
+# Ignore large datasets (keep only small samples if needed)
+*.csv
+!sample_*.csv
+
+# =========================
+# 🤖 ML Models
+# =========================
+models/
+*.pkl
+*.h5
+*.joblib
+
+# CatBoost logs
+catboost_info/
+
+# =========================
+# 📁 Project Outputs
+# =========================
+reports/
+Analysis_Images/
+dataset_summary/
+
+# =========================
+# 🌐 Web (Flask/Django)
+# =========================
+*.sqlite3
+instance/
+.webassets-cache
+
+# =========================
+# 🔐 Environment Variables
+# =========================
+.env
+.env.*
+
+# =========================
+# 🛠️ Build / Temp
+# =========================
+tmp/
+temp/
+*.log
+
+# =========================
+# 💻 IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# 📦 Misc
+# =========================
+*.zip
+*.tar.gz

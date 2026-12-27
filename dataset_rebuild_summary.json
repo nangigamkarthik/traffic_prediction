@@ -1,0 +1,61 @@
+{
+  "outputs": {
+    "training_dataset": "processed\\traffic_training_rebuilt.csv",
+    "segment_catalog": "processed\\segment_catalog.csv",
+    "scenario_dataset": "processed\\traffic_event_scenarios_clean.csv"
+  },
+  "real_training_dataset": {
+    "input_rows": 864100,
+    "rows_after_timestamp_cleaning": 864100,
+    "rows_after_deduplication": 864100,
+    "duplicates_removed": 0,
+    "target_column": "traffic_volume",
+    "target_source": "count_total",
+    "feature_columns": [
+      "ts",
+      "segment_id",
+      "lat",
+      "lon",
+      "road_condition",
+      "event_flag",
+      "holiday",
+      "weekday",
+      "day_type",
+      "hour",
+      "is_peak",
+      "avg_speed_kmh",
+      "occupancy",
+      "weather_temp_c",
+      "weather_rain_mm"
+    ],
+    "leakage_columns_excluded_from_training": [
+      "count_total",
+      "count_car",
+      "count_two_wheeler",
+      "count_bus"
+    ],
+    "segment_count": 100,
+    "date_range": {
+      "start": "2024-07-01T00:00:00+05:30",
+      "end": "2024-07-31T00:00:00+05:30"
+    }
+  },
+  "scenario_dataset": {
+    "input_rows": 2160,
+    "rows_after_cleaning": 2160,
+    "duplicates_removed": 0,
+    "renamed_columns": {
+      "day_type": "event_name",
+      "traffic_volume": "scenario_traffic_volume"
+    },
+    "notes": [
+      "This dataset is kept separate from the training dataset.",
+      "The original synthetic schema represents scenario/event combinations, not sensor observations."
+    ]
+  },
+  "legacy_audit": {
+    "optimized_total_rows": 1730360,
+    "optimized_duplicate_rows": 864100,
+    "optimized_non_null_target_rows": 2160
+  }
+}

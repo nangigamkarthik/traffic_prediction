@@ -1,0 +1,2161 @@
+road_name,area,event_name,road_condition,event_flag,hour,avg_speed_kmh,scenario_traffic_volume,source_dataset
+Benz Circle,Benz Circle,new_year,rain_affected,1,0,50,201,synthetic_scenarios
+MG Road,Labbipet,new_year,rain_affected,1,1,56,902,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,2,58,475,synthetic_scenarios
+MG Road,Auto Nagar,christmas,under_construction,1,3,35,294,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,normal,1,4,27,821,synthetic_scenarios
+MG Road,Auto Nagar,new_year,normal,1,5,40,476,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,normal,0,6,43,551,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,rain_affected,1,7,24,419,synthetic_scenarios
+BRTS Road,Benz Circle,christmas,under_construction,1,8,44,909,synthetic_scenarios
+MG Road,Labbipet,ugadi,accident,1,9,50,825,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,accident,1,10,28,377,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,normal,0,11,41,359,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,under_construction,1,12,25,621,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,rain_affected,1,13,55,550,synthetic_scenarios
+Governorpet,Labbipet,dussehra,accident,1,14,44,691,synthetic_scenarios
+Governorpet,Labbipet,christmas,normal,1,15,31,409,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,16,52,375,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,normal,1,17,59,654,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,18,37,723,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,accident,1,19,51,769,synthetic_scenarios
+Eluru Road,Benz Circle,normal_day,under_construction,0,20,52,696,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,rain_affected,1,21,44,331,synthetic_scenarios
+MG Road,Benz Circle,diwali,under_construction,1,22,50,551,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,under_construction,1,23,39,629,synthetic_scenarios
+MG Road,PVP Mall,new_year,normal,1,0,20,263,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,normal,0,1,48,597,synthetic_scenarios
+Benz Circle,Labbipet,diwali,normal,1,2,55,436,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,3,59,490,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,rain_affected,1,4,48,659,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,accident,1,5,37,512,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,under_construction,1,6,25,775,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,under_construction,1,7,34,453,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,normal,1,8,24,282,synthetic_scenarios
+Governorpet,Labbipet,ugadi,accident,1,9,27,1195,synthetic_scenarios
+Benz Circle,Governorpet,christmas,under_construction,1,10,59,514,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,under_construction,1,11,36,200,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,normal,0,12,30,541,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,13,24,775,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,under_construction,1,14,23,757,synthetic_scenarios
+MG Road,Benz Circle,christmas,rain_affected,1,15,43,174,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,accident,1,16,54,1128,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,normal,1,17,21,208,synthetic_scenarios
+MG Road,PVP Mall,christmas,accident,1,18,22,1367,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,under_construction,1,19,23,672,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,normal,0,20,36,399,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,rain_affected,1,21,43,591,synthetic_scenarios
+Governorpet,PVP Mall,new_year,accident,1,22,42,1131,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,23,22,675,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,0,38,626,synthetic_scenarios
+BRTS Road,Labbipet,new_year,under_construction,1,1,54,894,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,accident,0,2,45,247,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,accident,1,3,55,719,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,under_construction,1,4,34,1024,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,5,31,194,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,rain_affected,1,6,20,407,synthetic_scenarios
+MG Road,Governorpet,dussehra,under_construction,1,7,48,927,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,rain_affected,1,8,26,962,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,normal,1,9,30,816,synthetic_scenarios
+MG Road,Labbipet,dussehra,under_construction,1,10,24,1166,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,11,35,1313,synthetic_scenarios
+MG Road,Labbipet,dussehra,rain_affected,1,12,20,504,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,13,53,832,synthetic_scenarios
+Eluru Road,Labbipet,diwali,under_construction,1,14,58,723,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,15,31,181,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,accident,1,16,53,656,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,normal,0,17,26,517,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,18,23,453,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,rain_affected,1,19,32,153,synthetic_scenarios
+BRTS Road,Benz Circle,christmas,accident,1,20,54,964,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,21,56,485,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,normal,1,22,60,818,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,23,31,998,synthetic_scenarios
+Governorpet,Labbipet,normal_day,accident,0,0,54,178,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,accident,1,1,44,801,synthetic_scenarios
+MG Road,Labbipet,dussehra,rain_affected,1,2,28,310,synthetic_scenarios
+MG Road,PVP Mall,normal_day,normal,0,3,48,413,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,accident,1,4,21,479,synthetic_scenarios
+MG Road,Benz Circle,ugadi,normal,1,5,60,351,synthetic_scenarios
+Governorpet,Governorpet,sankranti,accident,1,6,44,475,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,rain_affected,1,7,43,955,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,accident,1,8,44,1089,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,normal,1,9,56,686,synthetic_scenarios
+Governorpet,Labbipet,diwali,accident,1,10,37,801,synthetic_scenarios
+MG Road,PVP Mall,dussehra,accident,1,11,54,559,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,under_construction,1,12,60,262,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,13,50,152,synthetic_scenarios
+Benz Circle,Governorpet,diwali,under_construction,1,14,56,331,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,normal,1,15,54,739,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,rain_affected,1,16,38,244,synthetic_scenarios
+BRTS Road,Governorpet,diwali,accident,1,17,25,537,synthetic_scenarios
+MG Road,Benz Circle,diwali,normal,1,18,26,228,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,rain_affected,1,19,59,690,synthetic_scenarios
+MG Road,Governorpet,sankranti,accident,1,20,23,459,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,accident,1,21,56,898,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,accident,0,22,31,523,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,normal,0,23,59,464,synthetic_scenarios
+Governorpet,Benz Circle,diwali,normal,1,0,21,305,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,normal,0,1,23,136,synthetic_scenarios
+Governorpet,Labbipet,normal_day,normal,0,2,44,288,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,rain_affected,1,3,39,344,synthetic_scenarios
+MG Road,Benz Circle,sankranti,under_construction,1,4,36,786,synthetic_scenarios
+Eluru Road,Labbipet,christmas,normal,1,5,25,368,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,under_construction,1,6,58,631,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,under_construction,0,7,40,162,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,accident,1,8,39,509,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,accident,1,9,44,605,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,accident,0,10,36,681,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,rain_affected,1,11,47,334,synthetic_scenarios
+MG Road,Auto Nagar,ugadi,under_construction,1,12,47,570,synthetic_scenarios
+MG Road,Benz Circle,sankranti,accident,1,13,58,1165,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,accident,1,14,40,428,synthetic_scenarios
+MG Road,PVP Mall,dussehra,rain_affected,1,15,43,619,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,accident,1,16,49,1028,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,under_construction,1,17,54,216,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,accident,0,18,40,288,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,rain_affected,1,19,45,868,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,20,60,1008,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,normal,1,21,55,585,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,22,42,279,synthetic_scenarios
+MG Road,Auto Nagar,new_year,under_construction,1,23,44,1047,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,normal,1,0,39,884,synthetic_scenarios
+Governorpet,PVP Mall,new_year,under_construction,1,1,57,873,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,rain_affected,1,2,29,421,synthetic_scenarios
+BRTS Road,Labbipet,diwali,accident,1,3,37,515,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,accident,1,4,23,527,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,normal,1,5,57,355,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,normal,1,6,47,222,synthetic_scenarios
+MG Road,PVP Mall,christmas,rain_affected,1,7,60,692,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,8,60,291,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,9,49,1121,synthetic_scenarios
+MG Road,PVP Mall,sankranti,under_construction,1,10,29,427,synthetic_scenarios
+MG Road,Labbipet,new_year,under_construction,1,11,49,921,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,accident,1,12,56,547,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,under_construction,0,13,58,447,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,rain_affected,0,14,45,216,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,accident,1,15,59,597,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,under_construction,1,16,38,1042,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,rain_affected,1,17,27,738,synthetic_scenarios
+BRTS Road,Governorpet,new_year,rain_affected,1,18,58,458,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,normal,1,19,54,409,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,accident,0,20,28,678,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,under_construction,0,21,55,568,synthetic_scenarios
+Benz Circle,Governorpet,new_year,accident,1,22,36,1310,synthetic_scenarios
+MG Road,PVP Mall,christmas,normal,1,23,38,676,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,accident,1,0,38,351,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,under_construction,1,1,53,444,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,accident,0,2,46,651,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,rain_affected,1,3,35,221,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,accident,1,4,42,895,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,accident,0,5,24,703,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,accident,0,6,46,304,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,normal,1,7,32,602,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,rain_affected,0,8,33,264,synthetic_scenarios
+BRTS Road,Governorpet,diwali,rain_affected,1,9,51,272,synthetic_scenarios
+MG Road,Labbipet,diwali,under_construction,1,10,33,680,synthetic_scenarios
+Governorpet,Benz Circle,christmas,normal,1,11,39,498,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,12,57,806,synthetic_scenarios
+BRTS Road,Labbipet,christmas,rain_affected,1,13,38,198,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,14,60,716,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,15,22,841,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,under_construction,1,16,57,1015,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,accident,1,17,40,205,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,accident,1,18,20,716,synthetic_scenarios
+Governorpet,Governorpet,diwali,normal,1,19,45,433,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,20,53,786,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,normal,1,21,35,356,synthetic_scenarios
+MG Road,Labbipet,diwali,rain_affected,1,22,53,468,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,normal,1,23,55,231,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,normal,1,0,27,254,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,normal,1,1,35,714,synthetic_scenarios
+Eluru Road,Governorpet,new_year,accident,1,2,32,916,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,3,22,915,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,accident,0,4,34,628,synthetic_scenarios
+MG Road,PVP Mall,sankranti,normal,1,5,49,308,synthetic_scenarios
+Governorpet,PVP Mall,christmas,under_construction,1,6,38,224,synthetic_scenarios
+Benz Circle,Labbipet,christmas,rain_affected,1,7,37,894,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,normal,1,8,59,410,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,normal,1,9,39,525,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,rain_affected,1,10,44,301,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,rain_affected,1,11,33,608,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,rain_affected,1,12,23,768,synthetic_scenarios
+Governorpet,PVP Mall,new_year,under_construction,1,13,36,179,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,accident,1,14,40,615,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,accident,1,15,51,782,synthetic_scenarios
+MG Road,Governorpet,sankranti,accident,1,16,34,496,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,under_construction,1,17,54,774,synthetic_scenarios
+MG Road,Labbipet,christmas,rain_affected,1,18,44,317,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,19,21,816,synthetic_scenarios
+MG Road,PVP Mall,new_year,rain_affected,1,20,43,276,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,21,51,1119,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,accident,1,22,43,1086,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,accident,0,23,57,832,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,under_construction,1,0,56,850,synthetic_scenarios
+MG Road,Labbipet,ugadi,rain_affected,1,1,44,493,synthetic_scenarios
+MG Road,Labbipet,normal_day,normal,0,2,55,186,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,normal,1,3,50,332,synthetic_scenarios
+Governorpet,Labbipet,normal_day,normal,0,4,31,307,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,rain_affected,1,5,25,533,synthetic_scenarios
+Governorpet,Benz Circle,christmas,under_construction,1,6,36,322,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,normal,1,7,42,696,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,8,20,1005,synthetic_scenarios
+Governorpet,Labbipet,dussehra,accident,1,9,33,1060,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,normal,1,10,48,753,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,normal,1,11,53,787,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,under_construction,1,12,55,710,synthetic_scenarios
+MG Road,PVP Mall,normal_day,under_construction,0,13,39,328,synthetic_scenarios
+Governorpet,Governorpet,sankranti,normal,1,14,58,154,synthetic_scenarios
+Governorpet,PVP Mall,christmas,rain_affected,1,15,32,487,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,accident,1,16,27,683,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,rain_affected,1,17,55,780,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,under_construction,1,18,39,441,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,19,40,593,synthetic_scenarios
+Governorpet,Labbipet,sankranti,accident,1,20,52,1064,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,accident,1,21,20,681,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,accident,1,22,26,644,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,accident,1,23,21,532,synthetic_scenarios
+Governorpet,Governorpet,dussehra,normal,1,0,23,724,synthetic_scenarios
+MG Road,PVP Mall,diwali,rain_affected,1,1,36,643,synthetic_scenarios
+Eluru Road,Governorpet,new_year,accident,1,2,50,870,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,3,49,726,synthetic_scenarios
+MG Road,Benz Circle,normal_day,accident,0,4,31,424,synthetic_scenarios
+MG Road,Labbipet,new_year,rain_affected,1,5,34,274,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,normal,1,6,21,412,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,under_construction,1,7,46,557,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,rain_affected,0,8,39,614,synthetic_scenarios
+MG Road,Labbipet,diwali,normal,1,9,36,225,synthetic_scenarios
+Eluru Road,Labbipet,new_year,normal,1,10,27,773,synthetic_scenarios
+BRTS Road,Labbipet,christmas,rain_affected,1,11,46,437,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,under_construction,1,12,39,999,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,normal,0,13,39,490,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,accident,0,14,53,685,synthetic_scenarios
+MG Road,Benz Circle,christmas,under_construction,1,15,46,243,synthetic_scenarios
+MG Road,Auto Nagar,ugadi,accident,1,16,51,883,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,accident,1,17,21,382,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,accident,1,18,26,1312,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,normal,1,19,26,561,synthetic_scenarios
+Eluru Road,Labbipet,diwali,normal,1,20,40,175,synthetic_scenarios
+Benz Circle,Labbipet,christmas,under_construction,1,21,56,506,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,under_construction,1,22,24,430,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,normal,1,23,28,255,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,rain_affected,1,0,48,516,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,normal,1,1,37,707,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,rain_affected,1,2,47,785,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,normal,1,3,22,523,synthetic_scenarios
+Benz Circle,Labbipet,new_year,under_construction,1,4,43,841,synthetic_scenarios
+Benz Circle,Labbipet,normal_day,normal,0,5,33,489,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,6,35,419,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,accident,1,7,22,401,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,8,35,954,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,under_construction,1,9,24,1034,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,normal,1,10,42,156,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,rain_affected,1,11,35,579,synthetic_scenarios
+Governorpet,Governorpet,new_year,under_construction,1,12,51,563,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,under_construction,1,13,40,637,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,normal,1,14,38,719,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,15,60,387,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,under_construction,1,16,43,571,synthetic_scenarios
+Eluru Road,Governorpet,christmas,under_construction,1,17,40,795,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,rain_affected,1,18,34,240,synthetic_scenarios
+MG Road,Governorpet,new_year,normal,1,19,23,353,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,accident,1,20,28,381,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,rain_affected,0,21,28,341,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,rain_affected,1,22,52,274,synthetic_scenarios
+MG Road,Labbipet,ugadi,under_construction,1,23,60,784,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,rain_affected,1,0,42,633,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,accident,1,1,55,490,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,2,54,569,synthetic_scenarios
+Governorpet,Labbipet,dussehra,rain_affected,1,3,57,779,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,rain_affected,1,4,56,443,synthetic_scenarios
+Eluru Road,PVP Mall,normal_day,rain_affected,0,5,33,510,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,rain_affected,0,6,54,392,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,accident,1,7,43,797,synthetic_scenarios
+Eluru Road,Governorpet,diwali,normal,1,8,50,475,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,9,28,660,synthetic_scenarios
+MG Road,Labbipet,sankranti,normal,1,10,33,771,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,under_construction,1,11,54,1062,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,under_construction,1,12,29,323,synthetic_scenarios
+MG Road,Governorpet,christmas,normal,1,13,54,671,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,rain_affected,1,14,60,696,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,accident,1,15,42,660,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,rain_affected,1,16,25,722,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,normal,0,17,50,217,synthetic_scenarios
+BRTS Road,Governorpet,new_year,rain_affected,1,18,45,209,synthetic_scenarios
+Governorpet,Governorpet,normal_day,normal,0,19,39,375,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,under_construction,1,20,41,247,synthetic_scenarios
+Governorpet,Governorpet,normal_day,under_construction,0,21,54,538,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,under_construction,1,22,21,757,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,23,53,650,synthetic_scenarios
+Governorpet,Labbipet,sankranti,under_construction,1,0,52,228,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,under_construction,1,1,27,633,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,accident,1,2,45,440,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,3,40,275,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,4,27,588,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,under_construction,1,5,24,709,synthetic_scenarios
+MG Road,Labbipet,sankranti,accident,1,6,31,1080,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,7,27,802,synthetic_scenarios
+MG Road,Governorpet,dussehra,under_construction,1,8,33,652,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,normal,1,9,55,226,synthetic_scenarios
+MG Road,Labbipet,christmas,accident,1,10,58,954,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,rain_affected,1,11,54,514,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,rain_affected,1,12,50,551,synthetic_scenarios
+MG Road,Benz Circle,diwali,normal,1,13,49,479,synthetic_scenarios
+MG Road,PVP Mall,christmas,under_construction,1,14,48,416,synthetic_scenarios
+BRTS Road,Labbipet,new_year,rain_affected,1,15,53,509,synthetic_scenarios
+Eluru Road,Labbipet,diwali,under_construction,1,16,27,427,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,under_construction,1,17,45,1058,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,rain_affected,1,18,55,537,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,under_construction,1,19,43,257,synthetic_scenarios
+Governorpet,Labbipet,new_year,normal,1,20,30,351,synthetic_scenarios
+MG Road,Benz Circle,normal_day,rain_affected,0,21,40,192,synthetic_scenarios
+Governorpet,Benz Circle,christmas,accident,1,22,28,282,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,normal,1,23,24,208,synthetic_scenarios
+MG Road,Governorpet,normal_day,under_construction,0,0,53,737,synthetic_scenarios
+MG Road,Labbipet,new_year,rain_affected,1,1,52,482,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,accident,1,2,60,957,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,rain_affected,0,3,47,286,synthetic_scenarios
+MG Road,Governorpet,normal_day,under_construction,0,4,47,673,synthetic_scenarios
+Governorpet,Benz Circle,new_year,rain_affected,1,5,45,263,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,accident,1,6,43,734,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,normal,1,7,55,611,synthetic_scenarios
+MG Road,Governorpet,normal_day,under_construction,0,8,41,312,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,accident,1,9,50,805,synthetic_scenarios
+Governorpet,Labbipet,ugadi,accident,1,10,21,688,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,rain_affected,0,11,44,419,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,rain_affected,1,12,52,213,synthetic_scenarios
+Governorpet,Labbipet,ugadi,rain_affected,1,13,46,551,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,normal,1,14,48,633,synthetic_scenarios
+Governorpet,Labbipet,ugadi,rain_affected,1,15,47,928,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,accident,1,16,30,980,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,17,39,491,synthetic_scenarios
+BRTS Road,Labbipet,new_year,rain_affected,1,18,48,329,synthetic_scenarios
+MG Road,PVP Mall,sankranti,accident,1,19,46,332,synthetic_scenarios
+Governorpet,Benz Circle,diwali,accident,1,20,47,1034,synthetic_scenarios
+MG Road,Auto Nagar,christmas,rain_affected,1,21,34,757,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,22,56,640,synthetic_scenarios
+Governorpet,Labbipet,sankranti,normal,1,23,39,390,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,normal,0,0,38,128,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,normal,1,1,29,864,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,accident,1,2,44,1013,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,normal,0,3,53,364,synthetic_scenarios
+BRTS Road,Labbipet,new_year,rain_affected,1,4,26,501,synthetic_scenarios
+MG Road,Governorpet,diwali,accident,1,5,33,963,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,rain_affected,0,6,28,303,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,rain_affected,1,7,49,690,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,accident,1,8,47,561,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,normal,1,9,34,717,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,normal,1,10,50,601,synthetic_scenarios
+Benz Circle,Governorpet,christmas,accident,1,11,46,842,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,under_construction,1,12,51,1064,synthetic_scenarios
+MG Road,Auto Nagar,christmas,under_construction,1,13,59,659,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,rain_affected,1,14,40,607,synthetic_scenarios
+Governorpet,Governorpet,diwali,under_construction,1,15,57,746,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,accident,1,16,20,719,synthetic_scenarios
+Eluru Road,Governorpet,diwali,under_construction,1,17,21,345,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,normal,1,18,34,363,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,normal,1,19,59,372,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,rain_affected,0,20,33,248,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,rain_affected,1,21,40,896,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,22,26,501,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,normal,1,23,46,249,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,normal,1,0,20,667,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,rain_affected,1,1,33,220,synthetic_scenarios
+MG Road,Benz Circle,normal_day,rain_affected,0,2,24,212,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,under_construction,1,3,34,935,synthetic_scenarios
+BRTS Road,Governorpet,new_year,rain_affected,1,4,34,442,synthetic_scenarios
+MG Road,Benz Circle,dussehra,under_construction,1,5,22,788,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,accident,0,6,25,156,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,normal,1,7,22,823,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,rain_affected,1,8,45,457,synthetic_scenarios
+Governorpet,PVP Mall,new_year,under_construction,1,9,52,795,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,under_construction,1,10,44,865,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,accident,0,11,54,397,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,12,40,460,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,normal,1,13,31,761,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,14,36,177,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,15,27,279,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,normal,1,16,59,267,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,under_construction,1,17,57,497,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,rain_affected,1,18,45,718,synthetic_scenarios
+Governorpet,Governorpet,new_year,rain_affected,1,19,34,462,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,rain_affected,1,20,29,842,synthetic_scenarios
+Governorpet,PVP Mall,diwali,rain_affected,1,21,43,886,synthetic_scenarios
+MG Road,Governorpet,christmas,accident,1,22,55,374,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,23,21,148,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,0,24,481,synthetic_scenarios
+BRTS Road,Labbipet,christmas,accident,1,1,22,1228,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,normal,1,2,52,708,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,normal,0,3,51,452,synthetic_scenarios
+MG Road,Benz Circle,new_year,normal,1,4,48,324,synthetic_scenarios
+MG Road,Governorpet,christmas,normal,1,5,42,491,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,normal,0,6,44,263,synthetic_scenarios
+MG Road,Auto Nagar,christmas,rain_affected,1,7,60,281,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,rain_affected,1,8,44,377,synthetic_scenarios
+Benz Circle,Governorpet,christmas,under_construction,1,9,49,534,synthetic_scenarios
+MG Road,Governorpet,normal_day,normal,0,10,22,414,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,accident,1,11,34,992,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,under_construction,1,12,55,1173,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,rain_affected,1,13,21,889,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,rain_affected,0,14,36,625,synthetic_scenarios
+Governorpet,Governorpet,christmas,rain_affected,1,15,37,628,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,16,27,214,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,accident,1,17,60,340,synthetic_scenarios
+MG Road,Benz Circle,christmas,accident,1,18,23,1143,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,rain_affected,0,19,43,492,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,rain_affected,1,20,53,605,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,normal,1,21,40,365,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,under_construction,1,22,39,678,synthetic_scenarios
+Eluru Road,Labbipet,new_year,under_construction,1,23,35,622,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,accident,1,0,53,645,synthetic_scenarios
+Governorpet,Benz Circle,new_year,rain_affected,1,1,49,308,synthetic_scenarios
+Eluru Road,Governorpet,christmas,rain_affected,1,2,32,249,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,accident,1,3,44,264,synthetic_scenarios
+MG Road,Governorpet,new_year,rain_affected,1,4,28,694,synthetic_scenarios
+Governorpet,Labbipet,dussehra,under_construction,1,5,56,424,synthetic_scenarios
+MG Road,Governorpet,diwali,normal,1,6,20,274,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,under_construction,1,7,50,276,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,8,35,388,synthetic_scenarios
+Governorpet,Benz Circle,christmas,accident,1,9,36,996,synthetic_scenarios
+MG Road,PVP Mall,christmas,normal,1,10,43,815,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,accident,1,11,50,293,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,normal,0,12,25,280,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,normal,1,13,26,485,synthetic_scenarios
+MG Road,Benz Circle,christmas,rain_affected,1,14,43,239,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,15,41,1081,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,under_construction,1,16,24,685,synthetic_scenarios
+Benz Circle,Labbipet,normal_day,rain_affected,0,17,51,540,synthetic_scenarios
+Governorpet,Governorpet,christmas,under_construction,1,18,43,518,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,normal,0,19,30,468,synthetic_scenarios
+Benz Circle,Governorpet,diwali,normal,1,20,48,282,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,rain_affected,0,21,53,453,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,under_construction,1,22,40,257,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,rain_affected,1,23,30,771,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,0,27,797,synthetic_scenarios
+MG Road,Benz Circle,ugadi,normal,1,1,39,240,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,2,44,636,synthetic_scenarios
+MG Road,Labbipet,new_year,accident,1,3,25,911,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,under_construction,1,4,31,898,synthetic_scenarios
+Governorpet,PVP Mall,new_year,rain_affected,1,5,57,229,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,under_construction,1,6,27,266,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,rain_affected,1,7,36,381,synthetic_scenarios
+MG Road,Benz Circle,christmas,accident,1,8,21,1018,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,rain_affected,1,9,57,243,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,10,38,511,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,accident,1,11,27,987,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,normal,1,12,38,565,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,rain_affected,0,13,60,267,synthetic_scenarios
+Benz Circle,Governorpet,new_year,rain_affected,1,14,25,616,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,15,29,592,synthetic_scenarios
+Eluru Road,Labbipet,new_year,accident,1,16,55,1088,synthetic_scenarios
+Eluru Road,Governorpet,new_year,accident,1,17,28,1019,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,accident,0,18,30,691,synthetic_scenarios
+BRTS Road,Governorpet,dussehra,accident,1,19,49,1108,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,20,35,192,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,normal,1,21,28,799,synthetic_scenarios
+Benz Circle,Labbipet,diwali,under_construction,1,22,46,1082,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,23,32,944,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,0,46,706,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,normal,1,1,31,751,synthetic_scenarios
+Governorpet,PVP Mall,new_year,accident,1,2,26,1150,synthetic_scenarios
+Governorpet,Governorpet,dussehra,under_construction,1,3,42,644,synthetic_scenarios
+MG Road,Governorpet,new_year,accident,1,4,52,222,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,rain_affected,1,5,49,170,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,accident,1,6,42,1412,synthetic_scenarios
+Eluru Road,Governorpet,christmas,normal,1,7,33,242,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,accident,1,8,29,443,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,9,43,130,synthetic_scenarios
+Governorpet,Governorpet,ugadi,accident,1,10,52,445,synthetic_scenarios
+Governorpet,PVP Mall,christmas,normal,1,11,57,587,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,rain_affected,1,12,57,801,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,rain_affected,1,13,44,425,synthetic_scenarios
+Eluru Road,Labbipet,diwali,under_construction,1,14,60,324,synthetic_scenarios
+Governorpet,Governorpet,christmas,accident,1,15,48,351,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,normal,1,16,56,328,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,normal,1,17,59,393,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,accident,1,18,38,1117,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,under_construction,1,19,34,240,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,normal,1,20,40,459,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,rain_affected,1,21,30,195,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,rain_affected,1,22,53,263,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,accident,1,23,32,846,synthetic_scenarios
+Governorpet,PVP Mall,diwali,under_construction,1,0,53,457,synthetic_scenarios
+BRTS Road,Labbipet,diwali,rain_affected,1,1,60,777,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,normal,1,2,58,659,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,under_construction,1,3,53,872,synthetic_scenarios
+MG Road,PVP Mall,diwali,under_construction,1,4,56,432,synthetic_scenarios
+Eluru Road,Labbipet,diwali,normal,1,5,45,264,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,normal,1,6,28,351,synthetic_scenarios
+Governorpet,Governorpet,christmas,accident,1,7,47,709,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,accident,0,8,53,613,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,rain_affected,1,9,32,761,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,under_construction,1,10,29,763,synthetic_scenarios
+BRTS Road,Labbipet,new_year,accident,1,11,36,1024,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,rain_affected,1,12,30,809,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,13,57,1066,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,rain_affected,1,14,27,458,synthetic_scenarios
+MG Road,Labbipet,sankranti,normal,1,15,22,540,synthetic_scenarios
+Governorpet,Labbipet,dussehra,normal,1,16,20,201,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,under_construction,0,17,57,377,synthetic_scenarios
+MG Road,Benz Circle,sankranti,accident,1,18,44,323,synthetic_scenarios
+BRTS Road,Governorpet,new_year,under_construction,1,19,40,370,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,accident,1,20,51,806,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,accident,1,21,54,625,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,22,58,806,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,under_construction,1,23,31,675,synthetic_scenarios
+MG Road,Labbipet,ugadi,under_construction,1,0,35,465,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,normal,1,1,36,339,synthetic_scenarios
+MG Road,Auto Nagar,diwali,rain_affected,1,2,39,635,synthetic_scenarios
+MG Road,Governorpet,sankranti,rain_affected,1,3,50,603,synthetic_scenarios
+Governorpet,Benz Circle,new_year,under_construction,1,4,36,413,synthetic_scenarios
+MG Road,Governorpet,sankranti,under_construction,1,5,50,915,synthetic_scenarios
+MG Road,Labbipet,new_year,accident,1,6,41,779,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,under_construction,1,7,20,614,synthetic_scenarios
+MG Road,Labbipet,new_year,accident,1,8,38,580,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,under_construction,1,9,58,451,synthetic_scenarios
+MG Road,Labbipet,normal_day,under_construction,0,10,42,465,synthetic_scenarios
+Eluru Road,Labbipet,new_year,under_construction,1,11,26,1104,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,accident,1,12,58,889,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,accident,0,13,60,729,synthetic_scenarios
+BRTS Road,Governorpet,christmas,rain_affected,1,14,44,228,synthetic_scenarios
+Governorpet,Governorpet,ugadi,rain_affected,1,15,33,710,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,rain_affected,1,16,35,291,synthetic_scenarios
+MG Road,PVP Mall,normal_day,under_construction,0,17,36,215,synthetic_scenarios
+BRTS Road,Labbipet,diwali,normal,1,18,51,465,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,normal,1,19,42,413,synthetic_scenarios
+BRTS Road,Benz Circle,new_year,normal,1,20,58,650,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,under_construction,0,21,38,653,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,normal,1,22,50,374,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,normal,1,23,41,479,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,normal,1,0,39,534,synthetic_scenarios
+MG Road,Governorpet,new_year,normal,1,1,36,646,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,normal,1,2,32,416,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,3,55,227,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,under_construction,0,4,34,527,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,under_construction,1,5,52,296,synthetic_scenarios
+Governorpet,Governorpet,new_year,under_construction,1,6,26,242,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,accident,1,7,31,1057,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,8,25,723,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,normal,0,9,30,473,synthetic_scenarios
+MG Road,Labbipet,normal_day,rain_affected,0,10,41,179,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,accident,1,11,34,556,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,accident,1,12,53,702,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,normal,1,13,40,716,synthetic_scenarios
+BRTS Road,Governorpet,diwali,normal,1,14,47,485,synthetic_scenarios
+MG Road,Labbipet,new_year,rain_affected,1,15,50,446,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,normal,1,16,56,625,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,normal,1,17,58,222,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,18,55,1051,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,under_construction,1,19,21,636,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,under_construction,1,20,22,764,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,normal,1,21,24,758,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,accident,1,22,48,481,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,rain_affected,1,23,56,358,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,normal,1,0,49,569,synthetic_scenarios
+Governorpet,Auto Nagar,diwali,under_construction,1,1,45,259,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,accident,1,2,45,942,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,normal,1,3,51,906,synthetic_scenarios
+MG Road,Benz Circle,diwali,accident,1,4,32,223,synthetic_scenarios
+Governorpet,Labbipet,ugadi,under_construction,1,5,36,894,synthetic_scenarios
+MG Road,PVP Mall,ugadi,normal,1,6,56,387,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,normal,1,7,42,266,synthetic_scenarios
+Governorpet,Labbipet,diwali,under_construction,1,8,28,226,synthetic_scenarios
+MG Road,Labbipet,christmas,normal,1,9,54,719,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,under_construction,1,10,46,671,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,11,44,772,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,accident,1,12,43,421,synthetic_scenarios
+MG Road,Governorpet,normal_day,rain_affected,0,13,37,540,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,14,45,905,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,accident,1,15,60,762,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,normal,1,16,41,676,synthetic_scenarios
+Benz Circle,Governorpet,diwali,under_construction,1,17,25,677,synthetic_scenarios
+Eluru Road,Benz Circle,normal_day,under_construction,0,18,31,611,synthetic_scenarios
+MG Road,Benz Circle,ugadi,under_construction,1,19,48,1069,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,rain_affected,1,20,59,692,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,21,27,405,synthetic_scenarios
+Governorpet,PVP Mall,new_year,accident,1,22,43,1232,synthetic_scenarios
+BRTS Road,Benz Circle,ugadi,under_construction,1,23,39,930,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,rain_affected,1,0,42,468,synthetic_scenarios
+Benz Circle,Labbipet,new_year,under_construction,1,1,60,747,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,under_construction,0,2,26,644,synthetic_scenarios
+Eluru Road,Labbipet,new_year,rain_affected,1,3,47,251,synthetic_scenarios
+Eluru Road,Governorpet,new_year,under_construction,1,4,45,272,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,normal,1,5,38,461,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,normal,1,6,38,821,synthetic_scenarios
+MG Road,Benz Circle,christmas,rain_affected,1,7,56,461,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,under_construction,1,8,44,300,synthetic_scenarios
+MG Road,Benz Circle,ugadi,accident,1,9,41,278,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,rain_affected,0,10,24,520,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,rain_affected,1,11,22,607,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,under_construction,1,12,38,599,synthetic_scenarios
+MG Road,Labbipet,christmas,normal,1,13,28,715,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,accident,1,14,48,658,synthetic_scenarios
+Governorpet,Labbipet,sankranti,accident,1,15,28,659,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,16,54,228,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,17,34,436,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,under_construction,1,18,21,533,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,under_construction,1,19,59,693,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,normal,1,20,25,189,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,21,24,1280,synthetic_scenarios
+Governorpet,Governorpet,christmas,rain_affected,1,22,26,727,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,rain_affected,1,23,47,396,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,accident,1,0,41,545,synthetic_scenarios
+MG Road,Benz Circle,sankranti,accident,1,1,31,867,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,accident,1,2,43,636,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,normal,1,3,37,436,synthetic_scenarios
+MG Road,Benz Circle,ugadi,accident,1,4,37,736,synthetic_scenarios
+Benz Circle,Governorpet,christmas,under_construction,1,5,44,690,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,under_construction,0,6,51,252,synthetic_scenarios
+Eluru Road,Labbipet,diwali,rain_affected,1,7,27,169,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,8,58,1160,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,9,45,351,synthetic_scenarios
+MG Road,PVP Mall,new_year,under_construction,1,10,27,347,synthetic_scenarios
+MG Road,PVP Mall,dussehra,rain_affected,1,11,24,407,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,accident,1,12,55,1014,synthetic_scenarios
+Benz Circle,Governorpet,new_year,under_construction,1,13,20,1169,synthetic_scenarios
+MG Road,Labbipet,normal_day,normal,0,14,38,253,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,under_construction,1,15,27,686,synthetic_scenarios
+MG Road,Benz Circle,sankranti,rain_affected,1,16,40,363,synthetic_scenarios
+MG Road,Labbipet,diwali,accident,1,17,60,849,synthetic_scenarios
+MG Road,Labbipet,sankranti,normal,1,18,47,438,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,normal,1,19,56,451,synthetic_scenarios
+Governorpet,Labbipet,sankranti,under_construction,1,20,48,521,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,21,53,915,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,accident,1,22,53,690,synthetic_scenarios
+MG Road,PVP Mall,christmas,normal,1,23,34,294,synthetic_scenarios
+MG Road,Governorpet,dussehra,normal,1,0,29,708,synthetic_scenarios
+Governorpet,PVP Mall,diwali,normal,1,1,22,642,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,rain_affected,1,2,25,272,synthetic_scenarios
+BRTS Road,Labbipet,new_year,under_construction,1,3,21,523,synthetic_scenarios
+MG Road,Auto Nagar,christmas,under_construction,1,4,21,557,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,under_construction,0,5,32,360,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,normal,1,6,27,819,synthetic_scenarios
+Governorpet,Governorpet,dussehra,under_construction,1,7,52,254,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,normal,1,8,26,678,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,normal,1,9,43,721,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,normal,0,10,29,195,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,under_construction,0,11,58,248,synthetic_scenarios
+Governorpet,PVP Mall,christmas,under_construction,1,12,56,867,synthetic_scenarios
+Governorpet,Benz Circle,christmas,rain_affected,1,13,33,771,synthetic_scenarios
+MG Road,Benz Circle,new_year,accident,1,14,51,1085,synthetic_scenarios
+MG Road,Governorpet,dussehra,normal,1,15,27,692,synthetic_scenarios
+Governorpet,Governorpet,dussehra,rain_affected,1,16,58,1023,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,17,24,404,synthetic_scenarios
+MG Road,Benz Circle,new_year,rain_affected,1,18,53,553,synthetic_scenarios
+MG Road,Benz Circle,ugadi,rain_affected,1,19,41,587,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,accident,1,20,55,332,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,21,57,848,synthetic_scenarios
+MG Road,Governorpet,new_year,under_construction,1,22,55,892,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,normal,0,23,30,137,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,under_construction,1,0,35,466,synthetic_scenarios
+MG Road,PVP Mall,ugadi,under_construction,1,1,40,557,synthetic_scenarios
+MG Road,PVP Mall,sankranti,accident,1,2,37,1065,synthetic_scenarios
+Governorpet,Labbipet,new_year,normal,1,3,60,278,synthetic_scenarios
+MG Road,Governorpet,christmas,under_construction,1,4,43,327,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,rain_affected,0,5,41,375,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,6,27,219,synthetic_scenarios
+Eluru Road,Labbipet,christmas,accident,1,7,57,1092,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,normal,1,8,35,716,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,accident,1,9,39,422,synthetic_scenarios
+MG Road,Governorpet,normal_day,normal,0,10,57,484,synthetic_scenarios
+Benz Circle,Labbipet,diwali,under_construction,1,11,56,282,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,rain_affected,1,12,56,258,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,accident,0,13,22,151,synthetic_scenarios
+MG Road,Benz Circle,sankranti,rain_affected,1,14,45,481,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,accident,1,15,41,414,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,under_construction,1,16,21,802,synthetic_scenarios
+Governorpet,Labbipet,normal_day,rain_affected,0,17,47,590,synthetic_scenarios
+Governorpet,Governorpet,new_year,rain_affected,1,18,34,224,synthetic_scenarios
+Benz Circle,Governorpet,christmas,normal,1,19,35,545,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,under_construction,0,20,31,444,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,21,51,141,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,22,26,608,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,under_construction,1,23,48,444,synthetic_scenarios
+MG Road,Labbipet,ugadi,accident,1,0,42,1201,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,under_construction,1,1,29,341,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,rain_affected,1,2,22,332,synthetic_scenarios
+MG Road,Governorpet,diwali,normal,1,3,57,744,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,4,57,464,synthetic_scenarios
+MG Road,Benz Circle,sankranti,accident,1,5,39,933,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,6,35,358,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,7,60,596,synthetic_scenarios
+Governorpet,PVP Mall,diwali,rain_affected,1,8,60,956,synthetic_scenarios
+BRTS Road,Governorpet,new_year,under_construction,1,9,21,907,synthetic_scenarios
+Benz Circle,Labbipet,new_year,normal,1,10,20,170,synthetic_scenarios
+MG Road,Benz Circle,dussehra,rain_affected,1,11,59,340,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,normal,0,12,45,162,synthetic_scenarios
+MG Road,Benz Circle,ugadi,normal,1,13,36,443,synthetic_scenarios
+Eluru Road,PVP Mall,normal_day,rain_affected,0,14,42,202,synthetic_scenarios
+MG Road,Labbipet,diwali,normal,1,15,32,155,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,16,45,715,synthetic_scenarios
+Governorpet,Labbipet,ugadi,rain_affected,1,17,20,547,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,normal,1,18,60,361,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,rain_affected,1,19,21,970,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,rain_affected,1,20,35,773,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,rain_affected,0,21,43,228,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,rain_affected,1,22,40,245,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,accident,0,23,21,357,synthetic_scenarios
+Governorpet,PVP Mall,christmas,rain_affected,1,0,39,363,synthetic_scenarios
+MG Road,Governorpet,new_year,rain_affected,1,1,42,366,synthetic_scenarios
+MG Road,Auto Nagar,new_year,accident,1,2,53,267,synthetic_scenarios
+MG Road,Labbipet,ugadi,under_construction,1,3,35,789,synthetic_scenarios
+Eluru Road,Governorpet,new_year,under_construction,1,4,48,490,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,rain_affected,1,5,35,470,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,6,41,407,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,normal,1,7,42,246,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,8,23,538,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,under_construction,1,9,38,653,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,rain_affected,1,10,33,528,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,under_construction,1,11,57,749,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,12,36,963,synthetic_scenarios
+Governorpet,Governorpet,ugadi,accident,1,13,55,1066,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,under_construction,1,14,47,846,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,accident,1,15,38,1167,synthetic_scenarios
+MG Road,Auto Nagar,new_year,normal,1,16,35,151,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,normal,1,17,56,636,synthetic_scenarios
+MG Road,Benz Circle,dussehra,accident,1,18,48,448,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,under_construction,1,19,47,557,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,under_construction,1,20,23,528,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,21,47,658,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,accident,1,22,45,923,synthetic_scenarios
+BRTS Road,Governorpet,dussehra,accident,1,23,60,1266,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,rain_affected,0,0,42,317,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,accident,0,1,40,579,synthetic_scenarios
+MG Road,Governorpet,christmas,rain_affected,1,2,28,308,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,normal,1,3,43,590,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,4,32,842,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,5,50,688,synthetic_scenarios
+Governorpet,Governorpet,christmas,under_construction,1,6,43,210,synthetic_scenarios
+MG Road,Governorpet,new_year,under_construction,1,7,23,363,synthetic_scenarios
+BRTS Road,Labbipet,diwali,rain_affected,1,8,53,883,synthetic_scenarios
+BRTS Road,Labbipet,diwali,rain_affected,1,9,37,575,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,rain_affected,1,10,36,225,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,accident,1,11,57,348,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,rain_affected,1,12,22,301,synthetic_scenarios
+Governorpet,Labbipet,sankranti,rain_affected,1,13,59,817,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,normal,0,14,45,280,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,rain_affected,0,15,27,522,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,accident,0,16,48,298,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,normal,1,17,47,378,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,normal,1,18,32,735,synthetic_scenarios
+BRTS Road,Governorpet,christmas,accident,1,19,37,628,synthetic_scenarios
+Governorpet,Governorpet,sankranti,accident,1,20,45,595,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,21,40,579,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,accident,1,22,44,493,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,normal,1,23,43,529,synthetic_scenarios
+BRTS Road,Governorpet,christmas,under_construction,1,0,23,646,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,rain_affected,1,1,59,664,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,2,40,562,synthetic_scenarios
+Governorpet,Labbipet,dussehra,normal,1,3,35,607,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,under_construction,1,4,39,512,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,rain_affected,1,5,56,819,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,rain_affected,1,6,57,352,synthetic_scenarios
+MG Road,Governorpet,christmas,rain_affected,1,7,26,535,synthetic_scenarios
+Eluru Road,Labbipet,christmas,rain_affected,1,8,21,710,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,rain_affected,1,9,39,880,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,rain_affected,0,10,59,229,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,11,23,393,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,normal,1,12,59,315,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,accident,1,13,45,777,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,14,57,813,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,accident,1,15,51,994,synthetic_scenarios
+MG Road,PVP Mall,normal_day,normal,0,16,30,524,synthetic_scenarios
+Governorpet,Labbipet,christmas,rain_affected,1,17,48,387,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,under_construction,1,18,39,671,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,normal,1,19,22,561,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,rain_affected,1,20,47,335,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,normal,1,21,37,591,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,accident,1,22,44,895,synthetic_scenarios
+MG Road,Governorpet,christmas,normal,1,23,22,469,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,rain_affected,0,0,37,132,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,under_construction,1,1,36,224,synthetic_scenarios
+MG Road,PVP Mall,dussehra,normal,1,2,58,166,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,accident,0,3,30,189,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,normal,1,4,55,257,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,accident,0,5,23,393,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,6,54,947,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,normal,1,7,55,215,synthetic_scenarios
+Governorpet,Governorpet,new_year,normal,1,8,49,809,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,under_construction,1,9,22,497,synthetic_scenarios
+Governorpet,Labbipet,normal_day,normal,0,10,30,123,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,accident,1,11,20,743,synthetic_scenarios
+Governorpet,Governorpet,new_year,accident,1,12,45,762,synthetic_scenarios
+MG Road,PVP Mall,diwali,accident,1,13,48,471,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,normal,1,14,60,850,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,under_construction,1,15,42,498,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,normal,1,16,28,683,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,rain_affected,1,17,39,686,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,18,49,601,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,under_construction,1,19,51,403,synthetic_scenarios
+Governorpet,Benz Circle,christmas,accident,1,20,39,857,synthetic_scenarios
+Governorpet,Labbipet,ugadi,accident,1,21,51,1018,synthetic_scenarios
+Eluru Road,Labbipet,diwali,normal,1,22,20,376,synthetic_scenarios
+MG Road,Benz Circle,dussehra,accident,1,23,56,1179,synthetic_scenarios
+Governorpet,Governorpet,new_year,under_construction,1,0,56,928,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,rain_affected,1,1,25,703,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,2,56,786,synthetic_scenarios
+MG Road,Governorpet,ugadi,under_construction,1,3,26,291,synthetic_scenarios
+MG Road,Governorpet,sankranti,normal,1,4,30,296,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,under_construction,0,5,37,696,synthetic_scenarios
+BRTS Road,Labbipet,diwali,rain_affected,1,6,39,681,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,normal,1,7,32,393,synthetic_scenarios
+Eluru Road,Governorpet,christmas,under_construction,1,8,23,1046,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,under_construction,1,9,44,1018,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,10,42,430,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,under_construction,0,11,35,427,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,under_construction,1,12,29,984,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,rain_affected,1,13,21,782,synthetic_scenarios
+MG Road,Benz Circle,christmas,rain_affected,1,14,51,870,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,rain_affected,1,15,32,337,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,accident,0,16,50,463,synthetic_scenarios
+MG Road,Benz Circle,diwali,accident,1,17,52,269,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,normal,1,18,38,632,synthetic_scenarios
+Eluru Road,PVP Mall,normal_day,rain_affected,0,19,46,580,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,normal,1,20,38,732,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,under_construction,1,21,45,291,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,accident,0,22,32,493,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,23,48,781,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,accident,1,0,56,739,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,1,58,612,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,2,42,963,synthetic_scenarios
+MG Road,Governorpet,dussehra,accident,1,3,35,1028,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,normal,0,4,25,363,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,rain_affected,1,5,45,473,synthetic_scenarios
+MG Road,Governorpet,diwali,rain_affected,1,6,20,207,synthetic_scenarios
+Governorpet,Governorpet,christmas,under_construction,1,7,55,916,synthetic_scenarios
+Benz Circle,Labbipet,normal_day,rain_affected,0,8,57,421,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,9,44,147,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,under_construction,1,10,49,866,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,under_construction,1,11,56,984,synthetic_scenarios
+MG Road,Labbipet,ugadi,normal,1,12,29,320,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,normal,1,13,37,160,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,under_construction,1,14,22,605,synthetic_scenarios
+Governorpet,Governorpet,sankranti,rain_affected,1,15,60,395,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,accident,1,16,27,385,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,under_construction,1,17,38,860,synthetic_scenarios
+Eluru Road,Labbipet,new_year,under_construction,1,18,27,1009,synthetic_scenarios
+MG Road,Benz Circle,dussehra,normal,1,19,55,568,synthetic_scenarios
+MG Road,Benz Circle,dussehra,normal,1,20,24,507,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,accident,0,21,27,513,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,accident,1,22,56,502,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,23,28,701,synthetic_scenarios
+MG Road,Benz Circle,new_year,rain_affected,1,0,25,387,synthetic_scenarios
+MG Road,Governorpet,dussehra,normal,1,1,32,751,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,2,32,495,synthetic_scenarios
+MG Road,Governorpet,dussehra,under_construction,1,3,44,498,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,under_construction,1,4,43,230,synthetic_scenarios
+BRTS Road,Governorpet,new_year,rain_affected,1,5,56,419,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,6,48,1102,synthetic_scenarios
+Governorpet,PVP Mall,christmas,accident,1,7,37,1087,synthetic_scenarios
+Benz Circle,Governorpet,christmas,accident,1,8,23,551,synthetic_scenarios
+MG Road,Labbipet,new_year,under_construction,1,9,48,253,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,accident,1,10,31,893,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,rain_affected,1,11,23,784,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,normal,0,12,34,532,synthetic_scenarios
+BRTS Road,Labbipet,diwali,normal,1,13,56,710,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,accident,0,14,20,727,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,normal,0,15,46,390,synthetic_scenarios
+MG Road,PVP Mall,dussehra,rain_affected,1,16,27,491,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,normal,1,17,42,697,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,normal,1,18,48,154,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,rain_affected,1,19,23,639,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,normal,1,20,22,540,synthetic_scenarios
+Benz Circle,Governorpet,christmas,under_construction,1,21,37,895,synthetic_scenarios
+MG Road,Benz Circle,normal_day,normal,0,22,43,402,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,normal,1,23,60,437,synthetic_scenarios
+MG Road,PVP Mall,ugadi,under_construction,1,0,40,398,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,1,22,1049,synthetic_scenarios
+Governorpet,Labbipet,normal_day,accident,0,2,59,150,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,under_construction,1,3,57,560,synthetic_scenarios
+BRTS Road,Governorpet,diwali,accident,1,4,51,372,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,under_construction,1,5,55,477,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,normal,1,6,39,342,synthetic_scenarios
+BRTS Road,Labbipet,diwali,accident,1,7,53,677,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,8,29,494,synthetic_scenarios
+BRTS Road,Labbipet,new_year,accident,1,9,29,716,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,accident,1,10,36,679,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,rain_affected,1,11,40,497,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,12,21,170,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,accident,1,13,54,1195,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,normal,1,14,48,688,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,normal,1,15,50,540,synthetic_scenarios
+MG Road,Governorpet,christmas,under_construction,1,16,47,941,synthetic_scenarios
+Eluru Road,Labbipet,diwali,normal,1,17,45,285,synthetic_scenarios
+BRTS Road,Labbipet,diwali,accident,1,18,30,729,synthetic_scenarios
+MG Road,Auto Nagar,christmas,rain_affected,1,19,21,467,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,under_construction,1,20,29,359,synthetic_scenarios
+BRTS Road,Benz Circle,christmas,accident,1,21,28,1076,synthetic_scenarios
+Benz Circle,Governorpet,diwali,rain_affected,1,22,21,478,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,under_construction,1,23,24,983,synthetic_scenarios
+BRTS Road,Benz Circle,new_year,rain_affected,1,0,34,791,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,normal,1,1,29,597,synthetic_scenarios
+MG Road,Labbipet,sankranti,normal,1,2,52,536,synthetic_scenarios
+Eluru Road,Governorpet,christmas,rain_affected,1,3,29,154,synthetic_scenarios
+Governorpet,Benz Circle,christmas,normal,1,4,45,280,synthetic_scenarios
+Governorpet,Governorpet,dussehra,accident,1,5,40,307,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,normal,1,6,59,510,synthetic_scenarios
+Governorpet,Governorpet,ugadi,accident,1,7,37,1053,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,8,43,1076,synthetic_scenarios
+Governorpet,Labbipet,christmas,under_construction,1,9,55,264,synthetic_scenarios
+MG Road,PVP Mall,diwali,normal,1,10,29,617,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,11,37,1308,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,12,54,210,synthetic_scenarios
+MG Road,Labbipet,diwali,under_construction,1,13,39,732,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,normal,1,14,24,401,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,15,55,146,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,16,39,179,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,accident,1,17,46,872,synthetic_scenarios
+MG Road,PVP Mall,dussehra,under_construction,1,18,50,1050,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,normal,1,19,27,148,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,normal,0,20,47,583,synthetic_scenarios
+Governorpet,Labbipet,sankranti,accident,1,21,20,612,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,rain_affected,1,22,22,680,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,under_construction,1,23,60,799,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,under_construction,1,0,46,792,synthetic_scenarios
+BRTS Road,Labbipet,christmas,accident,1,1,47,1037,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,under_construction,1,2,43,644,synthetic_scenarios
+BRTS Road,Governorpet,diwali,accident,1,3,57,581,synthetic_scenarios
+Governorpet,Labbipet,dussehra,normal,1,4,52,487,synthetic_scenarios
+MG Road,Governorpet,ugadi,normal,1,5,37,195,synthetic_scenarios
+Eluru Road,Governorpet,diwali,normal,1,6,38,350,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,rain_affected,1,7,59,807,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,8,30,215,synthetic_scenarios
+Benz Circle,Governorpet,new_year,normal,1,9,58,720,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,normal,1,10,54,460,synthetic_scenarios
+Benz Circle,Governorpet,diwali,normal,1,11,56,566,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,normal,1,12,43,490,synthetic_scenarios
+BRTS Road,Benz Circle,ugadi,normal,1,13,59,158,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,rain_affected,1,14,28,246,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,15,55,360,synthetic_scenarios
+Governorpet,PVP Mall,diwali,under_construction,1,16,20,352,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,normal,1,17,60,301,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,under_construction,1,18,24,802,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,normal,0,19,24,113,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,normal,1,20,27,588,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,normal,1,21,33,742,synthetic_scenarios
+Eluru Road,Labbipet,christmas,rain_affected,1,22,35,427,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,accident,1,23,51,1015,synthetic_scenarios
+MG Road,Governorpet,christmas,rain_affected,1,0,21,314,synthetic_scenarios
+MG Road,Benz Circle,sankranti,rain_affected,1,1,29,382,synthetic_scenarios
+Governorpet,Governorpet,new_year,accident,1,2,60,440,synthetic_scenarios
+MG Road,Labbipet,diwali,accident,1,3,24,824,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,accident,1,4,46,447,synthetic_scenarios
+MG Road,Labbipet,new_year,accident,1,5,60,1087,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,6,58,1121,synthetic_scenarios
+Benz Circle,Governorpet,new_year,rain_affected,1,7,45,801,synthetic_scenarios
+MG Road,Governorpet,new_year,accident,1,8,37,800,synthetic_scenarios
+MG Road,Governorpet,sankranti,accident,1,9,51,989,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,rain_affected,0,10,59,436,synthetic_scenarios
+MG Road,PVP Mall,diwali,accident,1,11,29,1076,synthetic_scenarios
+Benz Circle,Labbipet,christmas,accident,1,12,26,960,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,under_construction,1,13,55,373,synthetic_scenarios
+BRTS Road,Governorpet,christmas,rain_affected,1,14,37,440,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,rain_affected,1,15,34,291,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,rain_affected,1,16,49,496,synthetic_scenarios
+MG Road,PVP Mall,diwali,rain_affected,1,17,31,918,synthetic_scenarios
+MG Road,Labbipet,christmas,accident,1,18,26,328,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,19,45,230,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,normal,1,20,36,518,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,under_construction,1,21,56,653,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,accident,1,22,57,191,synthetic_scenarios
+MG Road,Governorpet,sankranti,under_construction,1,23,32,864,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,0,32,253,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,under_construction,0,1,26,565,synthetic_scenarios
+Benz Circle,Labbipet,new_year,under_construction,1,2,28,686,synthetic_scenarios
+Governorpet,Governorpet,normal_day,accident,0,3,28,576,synthetic_scenarios
+Governorpet,Governorpet,new_year,rain_affected,1,4,22,625,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,accident,1,5,33,1180,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,under_construction,1,6,57,1050,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,under_construction,0,7,25,465,synthetic_scenarios
+Governorpet,Labbipet,new_year,accident,1,8,50,602,synthetic_scenarios
+MG Road,Benz Circle,sankranti,rain_affected,1,9,34,232,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,normal,1,10,21,866,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,11,39,625,synthetic_scenarios
+MG Road,Labbipet,sankranti,normal,1,12,27,482,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,accident,1,13,53,585,synthetic_scenarios
+MG Road,PVP Mall,christmas,rain_affected,1,14,35,826,synthetic_scenarios
+MG Road,Governorpet,ugadi,accident,1,15,26,590,synthetic_scenarios
+MG Road,Benz Circle,dussehra,normal,1,16,45,775,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,rain_affected,1,17,36,802,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,18,35,696,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,normal,1,19,43,345,synthetic_scenarios
+MG Road,Benz Circle,christmas,accident,1,20,30,689,synthetic_scenarios
+Governorpet,Governorpet,christmas,normal,1,21,27,212,synthetic_scenarios
+MG Road,PVP Mall,dussehra,rain_affected,1,22,51,610,synthetic_scenarios
+Benz Circle,Governorpet,diwali,rain_affected,1,23,23,294,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,under_construction,0,0,49,444,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,under_construction,1,1,43,853,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,normal,1,2,52,582,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,normal,1,3,27,395,synthetic_scenarios
+Governorpet,Labbipet,diwali,accident,1,4,20,529,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,accident,1,5,59,499,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,rain_affected,1,6,50,490,synthetic_scenarios
+MG Road,PVP Mall,normal_day,normal,0,7,45,415,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,rain_affected,1,8,46,357,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,rain_affected,1,9,58,508,synthetic_scenarios
+MG Road,PVP Mall,diwali,accident,1,10,24,188,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,normal,1,11,40,478,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,normal,1,12,43,670,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,13,22,828,synthetic_scenarios
+MG Road,Auto Nagar,ugadi,under_construction,1,14,41,710,synthetic_scenarios
+MG Road,Labbipet,sankranti,normal,1,15,27,799,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,normal,1,16,47,646,synthetic_scenarios
+Governorpet,Labbipet,dussehra,normal,1,17,45,921,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,rain_affected,1,18,50,313,synthetic_scenarios
+MG Road,PVP Mall,diwali,accident,1,19,58,1057,synthetic_scenarios
+Governorpet,Governorpet,ugadi,rain_affected,1,20,30,353,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,rain_affected,0,21,23,451,synthetic_scenarios
+Governorpet,Benz Circle,diwali,accident,1,22,31,652,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,under_construction,1,23,43,1063,synthetic_scenarios
+MG Road,Governorpet,sankranti,rain_affected,1,0,42,287,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,1,36,863,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,normal,1,2,56,162,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,under_construction,1,3,24,1111,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,4,37,414,synthetic_scenarios
+MG Road,Labbipet,new_year,under_construction,1,5,58,420,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,under_construction,1,6,59,569,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,accident,1,7,55,587,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,under_construction,1,8,21,218,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,9,49,401,synthetic_scenarios
+BRTS Road,Governorpet,diwali,rain_affected,1,10,46,270,synthetic_scenarios
+Eluru Road,Labbipet,christmas,normal,1,11,27,395,synthetic_scenarios
+MG Road,Governorpet,christmas,under_construction,1,12,46,210,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,rain_affected,1,13,37,851,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,normal,1,14,48,681,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,15,39,166,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,accident,1,16,40,568,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,accident,1,17,43,762,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,18,21,702,synthetic_scenarios
+Governorpet,Governorpet,ugadi,rain_affected,1,19,50,191,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,accident,1,20,22,783,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,normal,1,21,29,774,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,rain_affected,1,22,21,514,synthetic_scenarios
+Benz Circle,Labbipet,christmas,under_construction,1,23,55,998,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,under_construction,1,0,40,638,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,normal,1,1,60,367,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,rain_affected,1,2,52,320,synthetic_scenarios
+MG Road,Labbipet,christmas,rain_affected,1,3,39,310,synthetic_scenarios
+Governorpet,Governorpet,dussehra,rain_affected,1,4,26,597,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,normal,1,5,33,903,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,under_construction,1,6,60,986,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,accident,1,7,27,1037,synthetic_scenarios
+Governorpet,Labbipet,sankranti,under_construction,1,8,60,697,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,rain_affected,1,9,48,193,synthetic_scenarios
+MG Road,PVP Mall,christmas,rain_affected,1,10,39,660,synthetic_scenarios
+Governorpet,Governorpet,dussehra,accident,1,11,43,627,synthetic_scenarios
+BRTS Road,Benz Circle,christmas,under_construction,1,12,38,633,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,under_construction,1,13,27,504,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,normal,1,14,32,812,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,15,26,654,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,16,39,681,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,under_construction,1,17,34,328,synthetic_scenarios
+MG Road,Governorpet,ugadi,normal,1,18,60,469,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,normal,0,19,41,118,synthetic_scenarios
+MG Road,Benz Circle,christmas,rain_affected,1,20,48,515,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,21,48,564,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,rain_affected,1,22,36,337,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,under_construction,1,23,28,933,synthetic_scenarios
+Governorpet,PVP Mall,new_year,rain_affected,1,0,59,956,synthetic_scenarios
+Benz Circle,Labbipet,new_year,rain_affected,1,1,53,712,synthetic_scenarios
+MG Road,Labbipet,diwali,normal,1,2,27,579,synthetic_scenarios
+Benz Circle,Labbipet,new_year,rain_affected,1,3,52,898,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,accident,1,4,29,369,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,5,55,1172,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,rain_affected,1,6,38,143,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,under_construction,1,7,60,280,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,normal,1,8,20,352,synthetic_scenarios
+MG Road,Labbipet,sankranti,rain_affected,1,9,57,666,synthetic_scenarios
+Eluru Road,Governorpet,christmas,accident,1,10,47,1060,synthetic_scenarios
+MG Road,Labbipet,christmas,accident,1,11,51,1028,synthetic_scenarios
+Governorpet,PVP Mall,diwali,normal,1,12,36,804,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,rain_affected,1,13,25,187,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,normal,1,14,30,638,synthetic_scenarios
+MG Road,Benz Circle,new_year,under_construction,1,15,36,881,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,accident,1,16,29,623,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,rain_affected,0,17,58,536,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,normal,0,18,24,120,synthetic_scenarios
+BRTS Road,Governorpet,new_year,accident,1,19,44,801,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,under_construction,1,20,33,301,synthetic_scenarios
+MG Road,Benz Circle,christmas,under_construction,1,21,26,1135,synthetic_scenarios
+MG Road,Labbipet,dussehra,accident,1,22,25,893,synthetic_scenarios
+Eluru Road,Governorpet,christmas,under_construction,1,23,57,431,synthetic_scenarios
+MG Road,Auto Nagar,christmas,under_construction,1,0,26,850,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,rain_affected,1,1,51,585,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,normal,1,2,38,196,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,accident,0,3,59,753,synthetic_scenarios
+MG Road,Governorpet,sankranti,under_construction,1,4,51,1209,synthetic_scenarios
+Eluru Road,Governorpet,christmas,accident,1,5,34,1054,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,6,55,332,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,7,35,708,synthetic_scenarios
+MG Road,Labbipet,new_year,under_construction,1,8,27,830,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,under_construction,1,9,43,1098,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,rain_affected,1,10,27,389,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,under_construction,1,11,34,1000,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,normal,1,12,30,176,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,normal,1,13,22,758,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,normal,1,14,31,777,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,rain_affected,1,15,42,384,synthetic_scenarios
+MG Road,Benz Circle,normal_day,rain_affected,0,16,48,639,synthetic_scenarios
+MG Road,PVP Mall,sankranti,accident,1,17,32,417,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,rain_affected,1,18,40,328,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,accident,1,19,56,1306,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,20,58,296,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,under_construction,1,21,44,370,synthetic_scenarios
+Governorpet,Labbipet,dussehra,normal,1,22,36,785,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,rain_affected,1,23,26,523,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,normal,1,0,59,714,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,rain_affected,1,1,26,424,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,under_construction,1,2,27,1155,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,3,48,1062,synthetic_scenarios
+Benz Circle,Governorpet,new_year,rain_affected,1,4,23,228,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,accident,1,5,52,810,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,normal,1,6,56,330,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,normal,1,7,31,308,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,under_construction,1,8,29,651,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,rain_affected,1,9,41,363,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,accident,1,10,57,1014,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,normal,1,11,50,602,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,accident,1,12,51,481,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,accident,1,13,55,911,synthetic_scenarios
+Governorpet,Governorpet,new_year,accident,1,14,60,1293,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,rain_affected,0,15,40,621,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,under_construction,1,16,54,707,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,rain_affected,0,17,32,333,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,normal,1,18,58,331,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,under_construction,1,19,35,457,synthetic_scenarios
+Governorpet,Governorpet,diwali,normal,1,20,28,213,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,under_construction,1,21,58,775,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,rain_affected,0,22,24,432,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,normal,1,23,48,756,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,normal,0,0,26,205,synthetic_scenarios
+Governorpet,Governorpet,dussehra,under_construction,1,1,38,806,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,normal,1,2,28,192,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,normal,1,3,41,753,synthetic_scenarios
+Eluru Road,Governorpet,new_year,under_construction,1,4,36,635,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,under_construction,1,5,46,1099,synthetic_scenarios
+Governorpet,Labbipet,christmas,under_construction,1,6,55,1069,synthetic_scenarios
+MG Road,Benz Circle,diwali,rain_affected,1,7,24,359,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,under_construction,1,8,50,624,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,under_construction,1,9,60,505,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,rain_affected,1,10,57,514,synthetic_scenarios
+Governorpet,Governorpet,ugadi,rain_affected,1,11,40,801,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,accident,1,12,43,223,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,normal,1,13,32,185,synthetic_scenarios
+Benz Circle,Governorpet,new_year,under_construction,1,14,39,370,synthetic_scenarios
+Governorpet,Labbipet,christmas,normal,1,15,24,480,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,accident,1,16,25,1080,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,under_construction,1,17,34,418,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,under_construction,0,18,57,690,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,rain_affected,1,19,30,659,synthetic_scenarios
+BRTS Road,Labbipet,new_year,normal,1,20,46,412,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,under_construction,1,21,58,536,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,under_construction,1,22,55,899,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,rain_affected,1,23,20,673,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,under_construction,1,0,38,550,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,accident,1,1,36,219,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,2,28,537,synthetic_scenarios
+Governorpet,Governorpet,ugadi,under_construction,1,3,55,723,synthetic_scenarios
+Governorpet,Governorpet,normal_day,rain_affected,0,4,24,140,synthetic_scenarios
+Governorpet,Labbipet,ugadi,normal,1,5,22,556,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,6,54,724,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,rain_affected,1,7,57,638,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,normal,0,8,22,103,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,normal,0,9,34,523,synthetic_scenarios
+MG Road,PVP Mall,ugadi,under_construction,1,10,25,1019,synthetic_scenarios
+Governorpet,Labbipet,new_year,rain_affected,1,11,51,519,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,under_construction,0,12,21,718,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,under_construction,1,13,38,938,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,normal,1,14,22,758,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,under_construction,1,15,57,852,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,rain_affected,1,16,44,214,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,17,50,642,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,accident,1,18,34,1386,synthetic_scenarios
+Eluru Road,Labbipet,christmas,accident,1,19,39,698,synthetic_scenarios
+MG Road,Labbipet,diwali,rain_affected,1,20,24,414,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,under_construction,1,21,59,405,synthetic_scenarios
+BRTS Road,Labbipet,new_year,normal,1,22,35,354,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,23,20,781,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,normal,1,0,51,530,synthetic_scenarios
+Benz Circle,Labbipet,new_year,under_construction,1,1,51,475,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,2,40,826,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,rain_affected,0,3,46,275,synthetic_scenarios
+Eluru Road,Benz Circle,normal_day,normal,0,4,38,468,synthetic_scenarios
+Governorpet,Benz Circle,new_year,accident,1,5,45,768,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,rain_affected,1,6,60,738,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,7,47,598,synthetic_scenarios
+Eluru Road,PVP Mall,normal_day,rain_affected,0,8,24,211,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,rain_affected,1,9,43,587,synthetic_scenarios
+MG Road,Auto Nagar,new_year,normal,1,10,32,762,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,accident,1,11,21,793,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,under_construction,0,12,32,616,synthetic_scenarios
+MG Road,PVP Mall,diwali,under_construction,1,13,32,472,synthetic_scenarios
+Benz Circle,Labbipet,new_year,normal,1,14,47,616,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,under_construction,0,15,20,561,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,rain_affected,1,16,20,677,synthetic_scenarios
+MG Road,PVP Mall,new_year,rain_affected,1,17,45,160,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,under_construction,0,18,45,553,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,normal,1,19,45,227,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,under_construction,1,20,40,1036,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,rain_affected,1,21,38,319,synthetic_scenarios
+Governorpet,Governorpet,sankranti,accident,1,22,31,658,synthetic_scenarios
+BRTS Road,Governorpet,diwali,rain_affected,1,23,44,170,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,accident,1,0,45,658,synthetic_scenarios
+MG Road,PVP Mall,normal_day,under_construction,0,1,26,201,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,rain_affected,1,2,44,536,synthetic_scenarios
+Governorpet,Governorpet,sankranti,normal,1,3,41,641,synthetic_scenarios
+Eluru Road,Governorpet,new_year,rain_affected,1,4,60,258,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,accident,1,5,50,1031,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,accident,1,6,25,933,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,accident,1,7,20,447,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,rain_affected,1,8,44,969,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,rain_affected,1,9,34,261,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,normal,0,10,36,200,synthetic_scenarios
+Governorpet,Governorpet,new_year,accident,1,11,38,1120,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,under_construction,1,12,24,583,synthetic_scenarios
+MG Road,Benz Circle,diwali,under_construction,1,13,47,817,synthetic_scenarios
+BRTS Road,Benz Circle,ugadi,normal,1,14,45,585,synthetic_scenarios
+MG Road,PVP Mall,sankranti,normal,1,15,41,365,synthetic_scenarios
+MG Road,Auto Nagar,new_year,normal,1,16,58,546,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,normal,1,17,26,688,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,normal,1,18,23,328,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,under_construction,1,19,39,1037,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,20,43,304,synthetic_scenarios
+MG Road,Labbipet,christmas,normal,1,21,32,167,synthetic_scenarios
+Benz Circle,Labbipet,new_year,accident,1,22,47,489,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,23,56,418,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,under_construction,1,0,48,726,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,accident,1,1,33,366,synthetic_scenarios
+MG Road,Labbipet,sankranti,accident,1,2,36,915,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,rain_affected,1,3,57,611,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,accident,1,4,37,854,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,accident,1,5,54,1336,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,rain_affected,1,6,49,183,synthetic_scenarios
+MG Road,Benz Circle,sankranti,under_construction,1,7,30,907,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,rain_affected,1,8,31,192,synthetic_scenarios
+Governorpet,Labbipet,sankranti,rain_affected,1,9,57,711,synthetic_scenarios
+MG Road,Governorpet,christmas,rain_affected,1,10,41,530,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,under_construction,1,11,21,348,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,accident,1,12,54,560,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,13,37,290,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,rain_affected,0,14,21,475,synthetic_scenarios
+BRTS Road,Governorpet,new_year,accident,1,15,33,370,synthetic_scenarios
+Benz Circle,Governorpet,christmas,normal,1,16,48,167,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,rain_affected,1,17,39,859,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,accident,1,18,52,290,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,19,23,1083,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,20,28,662,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,accident,1,21,55,692,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,22,26,914,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,under_construction,1,23,50,270,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,accident,1,0,30,213,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,under_construction,1,1,27,923,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,under_construction,0,2,25,217,synthetic_scenarios
+MG Road,Auto Nagar,christmas,normal,1,3,60,458,synthetic_scenarios
+Governorpet,Benz Circle,christmas,rain_affected,1,4,46,269,synthetic_scenarios
+Governorpet,PVP Mall,christmas,under_construction,1,5,24,824,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,rain_affected,0,6,23,434,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,7,21,664,synthetic_scenarios
+Eluru Road,PVP Mall,normal_day,under_construction,0,8,51,178,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,accident,1,9,33,965,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,rain_affected,1,10,47,736,synthetic_scenarios
+Eluru Road,Labbipet,new_year,under_construction,1,11,51,340,synthetic_scenarios
+Governorpet,Governorpet,sankranti,under_construction,1,12,46,431,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,rain_affected,0,13,30,293,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,rain_affected,1,14,41,755,synthetic_scenarios
+Governorpet,Labbipet,normal_day,rain_affected,0,15,31,470,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,rain_affected,0,16,37,214,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,accident,1,17,28,525,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,rain_affected,1,18,39,307,synthetic_scenarios
+MG Road,PVP Mall,sankranti,accident,1,19,58,575,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,20,27,648,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,under_construction,1,21,20,1018,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,normal,1,22,37,583,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,23,52,387,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,0,50,353,synthetic_scenarios
+MG Road,Labbipet,ugadi,normal,1,1,47,699,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,accident,1,2,42,365,synthetic_scenarios
+BRTS Road,Benz Circle,new_year,accident,1,3,52,756,synthetic_scenarios
+Governorpet,Labbipet,christmas,rain_affected,1,4,54,385,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,under_construction,1,5,27,882,synthetic_scenarios
+Governorpet,Governorpet,normal_day,accident,0,6,25,892,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,7,49,424,synthetic_scenarios
+Eluru Road,Labbipet,christmas,under_construction,1,8,24,636,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,normal,0,9,40,448,synthetic_scenarios
+MG Road,Governorpet,christmas,under_construction,1,10,56,666,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,rain_affected,1,11,33,742,synthetic_scenarios
+MG Road,PVP Mall,new_year,rain_affected,1,12,34,676,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,accident,1,13,57,938,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,under_construction,1,14,40,1005,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,normal,1,15,34,719,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,normal,1,16,55,690,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,17,44,418,synthetic_scenarios
+Governorpet,Governorpet,christmas,accident,1,18,47,931,synthetic_scenarios
+BRTS Road,Governorpet,new_year,accident,1,19,56,1303,synthetic_scenarios
+Benz Circle,Labbipet,christmas,accident,1,20,20,384,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,rain_affected,0,21,43,343,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,accident,0,22,49,814,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,rain_affected,1,23,22,229,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,rain_affected,1,0,50,420,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,accident,1,1,37,786,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,accident,1,2,32,491,synthetic_scenarios
+Governorpet,Governorpet,sankranti,normal,1,3,26,682,synthetic_scenarios
+MG Road,Benz Circle,diwali,normal,1,4,52,665,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,normal,1,5,25,722,synthetic_scenarios
+Governorpet,Governorpet,sankranti,rain_affected,1,6,42,603,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,rain_affected,1,7,31,412,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,under_construction,1,8,31,475,synthetic_scenarios
+MG Road,PVP Mall,dussehra,normal,1,9,40,293,synthetic_scenarios
+Benz Circle,Governorpet,christmas,accident,1,10,52,543,synthetic_scenarios
+MG Road,Labbipet,normal_day,under_construction,0,11,31,708,synthetic_scenarios
+Governorpet,Auto Nagar,diwali,normal,1,12,53,805,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,13,30,599,synthetic_scenarios
+Governorpet,Auto Nagar,diwali,normal,1,14,36,680,synthetic_scenarios
+Benz Circle,Labbipet,christmas,rain_affected,1,15,24,623,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,under_construction,1,16,26,300,synthetic_scenarios
+MG Road,Governorpet,diwali,rain_affected,1,17,58,681,synthetic_scenarios
+MG Road,Governorpet,christmas,under_construction,1,18,29,480,synthetic_scenarios
+MG Road,Labbipet,new_year,normal,1,19,54,761,synthetic_scenarios
+BRTS Road,Labbipet,new_year,under_construction,1,20,42,214,synthetic_scenarios
+Eluru Road,Benz Circle,normal_day,rain_affected,0,21,22,294,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,22,44,752,synthetic_scenarios
+MG Road,Governorpet,sankranti,rain_affected,1,23,43,849,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,rain_affected,1,0,55,254,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,rain_affected,1,1,42,877,synthetic_scenarios
+Benz Circle,Labbipet,new_year,accident,1,2,35,921,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,rain_affected,1,3,28,735,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,under_construction,1,4,53,1097,synthetic_scenarios
+MG Road,Labbipet,normal_day,accident,0,5,25,508,synthetic_scenarios
+Governorpet,Labbipet,normal_day,accident,0,6,57,519,synthetic_scenarios
+BRTS Road,Governorpet,diwali,accident,1,7,24,327,synthetic_scenarios
+MG Road,Benz Circle,sankranti,rain_affected,1,8,28,419,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,9,30,427,synthetic_scenarios
+Governorpet,Governorpet,new_year,rain_affected,1,10,42,699,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,rain_affected,1,11,40,378,synthetic_scenarios
+MG Road,Benz Circle,dussehra,under_construction,1,12,49,349,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,normal,1,13,46,742,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,14,43,371,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,accident,0,15,30,798,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,normal,1,16,58,843,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,normal,0,17,44,330,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,normal,1,18,31,589,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,under_construction,0,19,41,434,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,accident,0,20,44,573,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,under_construction,1,21,46,1027,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,under_construction,1,22,35,1198,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,rain_affected,1,23,57,428,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,0,22,739,synthetic_scenarios
+Governorpet,Labbipet,diwali,normal,1,1,40,301,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,normal,1,2,58,762,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,accident,0,3,53,318,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,normal,1,4,33,671,synthetic_scenarios
+Benz Circle,Labbipet,diwali,rain_affected,1,5,23,391,synthetic_scenarios
+Benz Circle,Labbipet,normal_day,under_construction,0,6,30,574,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,7,33,402,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,normal,1,8,54,786,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,under_construction,1,9,34,552,synthetic_scenarios
+BRTS Road,Benz Circle,new_year,normal,1,10,38,438,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,rain_affected,1,11,47,236,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,normal,0,12,41,211,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,rain_affected,1,13,43,433,synthetic_scenarios
+Governorpet,Labbipet,normal_day,normal,0,14,48,114,synthetic_scenarios
+Benz Circle,Labbipet,christmas,normal,1,15,45,488,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,16,34,342,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,under_construction,1,17,54,1127,synthetic_scenarios
+Eluru Road,Labbipet,diwali,rain_affected,1,18,25,440,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,rain_affected,1,19,34,179,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,accident,0,20,50,390,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,21,34,646,synthetic_scenarios
+MG Road,Labbipet,christmas,accident,1,22,27,1334,synthetic_scenarios
+Governorpet,Labbipet,new_year,under_construction,1,23,60,238,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,rain_affected,1,0,52,601,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,rain_affected,1,1,37,667,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,rain_affected,1,2,39,201,synthetic_scenarios
+Governorpet,Labbipet,ugadi,under_construction,1,3,47,432,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,accident,1,4,49,1045,synthetic_scenarios
+MG Road,Governorpet,diwali,accident,1,5,21,1110,synthetic_scenarios
+Governorpet,Labbipet,normal_day,under_construction,0,6,31,648,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,accident,1,7,50,489,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,under_construction,1,8,53,995,synthetic_scenarios
+Governorpet,PVP Mall,christmas,accident,1,9,24,357,synthetic_scenarios
+Eluru Road,Labbipet,diwali,normal,1,10,51,525,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,11,25,1146,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,normal,1,12,26,202,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,rain_affected,1,13,58,1024,synthetic_scenarios
+Eluru Road,Labbipet,christmas,normal,1,14,60,682,synthetic_scenarios
+MG Road,Labbipet,new_year,rain_affected,1,15,40,311,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,under_construction,1,16,47,372,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,under_construction,1,17,42,237,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,rain_affected,0,18,53,524,synthetic_scenarios
+Governorpet,Labbipet,new_year,under_construction,1,19,37,386,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,20,54,437,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,21,27,1151,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,22,50,349,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,normal,0,23,57,468,synthetic_scenarios
+Governorpet,Benz Circle,christmas,accident,1,0,23,1172,synthetic_scenarios
+MG Road,Governorpet,ugadi,normal,1,1,25,697,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,rain_affected,1,2,36,968,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,accident,1,3,57,670,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,4,26,768,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,under_construction,1,5,35,1054,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,rain_affected,1,6,59,343,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,under_construction,1,7,24,466,synthetic_scenarios
+MG Road,Governorpet,ugadi,accident,1,8,34,880,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,accident,1,9,24,693,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,accident,1,10,51,1073,synthetic_scenarios
+MG Road,Governorpet,christmas,normal,1,11,27,774,synthetic_scenarios
+BRTS Road,Governorpet,diwali,normal,1,12,54,216,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,rain_affected,1,13,22,289,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,under_construction,1,14,36,714,synthetic_scenarios
+MG Road,PVP Mall,diwali,rain_affected,1,15,39,672,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,rain_affected,1,16,58,784,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,accident,1,17,49,326,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,under_construction,1,18,26,985,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,rain_affected,1,19,36,524,synthetic_scenarios
+Benz Circle,Governorpet,sankranti,under_construction,1,20,49,334,synthetic_scenarios
+Governorpet,Governorpet,christmas,normal,1,21,22,558,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,accident,0,22,36,670,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,accident,1,23,26,1211,synthetic_scenarios
+Governorpet,Labbipet,christmas,accident,1,0,47,366,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,accident,1,1,39,460,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,accident,0,2,31,637,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,rain_affected,1,3,52,810,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,accident,1,4,46,1093,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,rain_affected,1,5,42,528,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,accident,1,6,50,1251,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,normal,1,7,39,444,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,under_construction,1,8,38,956,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,under_construction,1,9,58,630,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,normal,0,10,42,377,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,accident,1,11,58,1035,synthetic_scenarios
+MG Road,Benz Circle,dussehra,accident,1,12,48,297,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,under_construction,1,13,34,798,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,rain_affected,1,14,41,428,synthetic_scenarios
+Governorpet,Benz Circle,christmas,under_construction,1,15,54,665,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,normal,0,16,58,525,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,accident,1,17,37,393,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,rain_affected,0,18,49,405,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,rain_affected,1,19,51,351,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,accident,1,20,58,523,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,21,45,504,synthetic_scenarios
+Benz Circle,Governorpet,diwali,normal,1,22,22,283,synthetic_scenarios
+BRTS Road,Labbipet,christmas,rain_affected,1,23,60,410,synthetic_scenarios
+MG Road,Benz Circle,christmas,accident,1,0,60,1049,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,under_construction,1,1,45,637,synthetic_scenarios
+Governorpet,Benz Circle,new_year,accident,1,2,43,400,synthetic_scenarios
+MG Road,Governorpet,diwali,under_construction,1,3,34,226,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,under_construction,1,4,43,713,synthetic_scenarios
+MG Road,Governorpet,normal_day,accident,0,5,57,804,synthetic_scenarios
+MG Road,Benz Circle,dussehra,accident,1,6,59,909,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,under_construction,1,7,21,912,synthetic_scenarios
+MG Road,PVP Mall,normal_day,rain_affected,0,8,56,594,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,normal,1,9,23,746,synthetic_scenarios
+BRTS Road,Labbipet,christmas,accident,1,10,50,1105,synthetic_scenarios
+Eluru Road,Labbipet,diwali,rain_affected,1,11,51,270,synthetic_scenarios
+Governorpet,Governorpet,sankranti,rain_affected,1,12,27,218,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,13,40,239,synthetic_scenarios
+MG Road,Labbipet,dussehra,normal,1,14,20,325,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,accident,1,15,38,1139,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,under_construction,1,16,29,410,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,under_construction,1,17,32,697,synthetic_scenarios
+MG Road,Labbipet,diwali,under_construction,1,18,44,386,synthetic_scenarios
+MG Road,Governorpet,new_year,normal,1,19,32,237,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,20,43,701,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,accident,1,21,35,762,synthetic_scenarios
+Eluru Road,Governorpet,christmas,normal,1,22,40,355,synthetic_scenarios
+Governorpet,Benz Circle,diwali,rain_affected,1,23,23,417,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,rain_affected,1,0,36,709,synthetic_scenarios
+BRTS Road,Governorpet,dussehra,rain_affected,1,1,36,773,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,normal,1,2,20,202,synthetic_scenarios
+BRTS Road,Benz Circle,ugadi,under_construction,1,3,24,272,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,rain_affected,1,4,26,593,synthetic_scenarios
+Governorpet,Labbipet,sankranti,rain_affected,1,5,28,354,synthetic_scenarios
+BRTS Road,Benz Circle,ugadi,accident,1,6,30,1191,synthetic_scenarios
+Governorpet,PVP Mall,new_year,normal,1,7,51,457,synthetic_scenarios
+MG Road,Governorpet,ugadi,accident,1,8,44,655,synthetic_scenarios
+Governorpet,Benz Circle,diwali,accident,1,9,57,262,synthetic_scenarios
+Governorpet,PVP Mall,christmas,normal,1,10,52,402,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,accident,1,11,56,387,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,normal,1,12,38,201,synthetic_scenarios
+Governorpet,Governorpet,new_year,accident,1,13,37,637,synthetic_scenarios
+Governorpet,Benz Circle,diwali,normal,1,14,35,219,synthetic_scenarios
+Governorpet,Governorpet,diwali,accident,1,15,26,697,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,16,42,449,synthetic_scenarios
+Benz Circle,Governorpet,new_year,normal,1,17,27,538,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,rain_affected,1,18,48,352,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,19,28,349,synthetic_scenarios
+MG Road,Benz Circle,new_year,accident,1,20,40,315,synthetic_scenarios
+MG Road,PVP Mall,diwali,accident,1,21,26,478,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,rain_affected,1,22,58,344,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,rain_affected,1,23,50,312,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,normal,1,0,58,464,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,normal,1,1,37,240,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,rain_affected,1,2,53,224,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,accident,1,3,20,677,synthetic_scenarios
+MG Road,Labbipet,diwali,under_construction,1,4,30,710,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,under_construction,1,5,37,661,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,accident,1,6,30,1044,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,rain_affected,0,7,55,398,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,accident,1,8,59,914,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,under_construction,1,9,28,581,synthetic_scenarios
+Governorpet,Governorpet,diwali,normal,1,10,26,644,synthetic_scenarios
+MG Road,Governorpet,christmas,rain_affected,1,11,40,846,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,under_construction,1,12,36,393,synthetic_scenarios
+Governorpet,Labbipet,diwali,under_construction,1,13,22,951,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,accident,1,14,51,1115,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,accident,1,15,33,1158,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,rain_affected,1,16,55,232,synthetic_scenarios
+MG Road,Governorpet,diwali,under_construction,1,17,39,1059,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,under_construction,1,18,22,542,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,rain_affected,1,19,29,416,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,normal,0,20,35,341,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,21,30,581,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,22,46,577,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,rain_affected,1,23,51,742,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,accident,1,0,33,382,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,accident,1,1,50,1001,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,accident,0,2,21,781,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,under_construction,1,3,42,995,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,rain_affected,1,4,36,162,synthetic_scenarios
+MG Road,PVP Mall,christmas,normal,1,5,26,653,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,rain_affected,1,6,53,515,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,accident,0,7,32,510,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,rain_affected,0,8,46,313,synthetic_scenarios
+BRTS Road,Labbipet,christmas,rain_affected,1,9,44,691,synthetic_scenarios
+Governorpet,Benz Circle,diwali,rain_affected,1,10,23,448,synthetic_scenarios
+MG Road,Auto Nagar,diwali,accident,1,11,39,700,synthetic_scenarios
+Governorpet,PVP Mall,diwali,under_construction,1,12,25,964,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,rain_affected,0,13,35,147,synthetic_scenarios
+MG Road,PVP Mall,normal_day,normal,0,14,50,496,synthetic_scenarios
+Governorpet,PVP Mall,diwali,normal,1,15,51,879,synthetic_scenarios
+Governorpet,PVP Mall,diwali,under_construction,1,16,42,483,synthetic_scenarios
+MG Road,PVP Mall,diwali,normal,1,17,31,637,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,18,34,587,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,rain_affected,1,19,49,461,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,rain_affected,1,20,37,524,synthetic_scenarios
+MG Road,Governorpet,diwali,rain_affected,1,21,37,803,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,under_construction,1,22,53,468,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,accident,1,23,41,338,synthetic_scenarios
+Governorpet,Labbipet,christmas,accident,1,0,33,1291,synthetic_scenarios
+MG Road,Governorpet,diwali,under_construction,1,1,52,366,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,normal,1,2,30,217,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,under_construction,1,3,36,689,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,rain_affected,1,4,44,411,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,normal,1,5,49,278,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,rain_affected,1,6,29,295,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,rain_affected,0,7,33,493,synthetic_scenarios
+Governorpet,Labbipet,sankranti,normal,1,8,58,452,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,9,57,805,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,rain_affected,1,10,58,631,synthetic_scenarios
+Governorpet,Governorpet,normal_day,normal,0,11,30,377,synthetic_scenarios
+BRTS Road,Benz Circle,christmas,under_construction,1,12,43,840,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,accident,1,13,56,590,synthetic_scenarios
+Eluru Road,Governorpet,diwali,under_construction,1,14,36,606,synthetic_scenarios
+Eluru Road,Auto Nagar,diwali,normal,1,15,40,672,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,under_construction,1,16,36,1071,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,accident,1,17,57,353,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,accident,0,18,44,607,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,rain_affected,1,19,59,225,synthetic_scenarios
+BRTS Road,Governorpet,christmas,rain_affected,1,20,40,181,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,normal,0,21,28,302,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,22,46,785,synthetic_scenarios
+BRTS Road,Governorpet,new_year,under_construction,1,23,48,575,synthetic_scenarios
+MG Road,PVP Mall,diwali,accident,1,0,21,812,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,rain_affected,1,1,60,460,synthetic_scenarios
+Benz Circle,Governorpet,christmas,under_construction,1,2,36,688,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,3,48,708,synthetic_scenarios
+MG Road,Auto Nagar,diwali,rain_affected,1,4,47,654,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,accident,1,5,39,1102,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,rain_affected,1,6,54,722,synthetic_scenarios
+MG Road,Benz Circle,diwali,normal,1,7,25,224,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,rain_affected,1,8,39,399,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,under_construction,1,9,56,1009,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,under_construction,0,10,24,751,synthetic_scenarios
+Governorpet,PVP Mall,new_year,rain_affected,1,11,30,777,synthetic_scenarios
+Governorpet,Governorpet,diwali,normal,1,12,42,575,synthetic_scenarios
+MG Road,Labbipet,new_year,under_construction,1,13,44,723,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,under_construction,1,14,25,711,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,rain_affected,1,15,25,214,synthetic_scenarios
+Benz Circle,Labbipet,diwali,normal,1,16,48,204,synthetic_scenarios
+Governorpet,Benz Circle,diwali,under_construction,1,17,37,492,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,rain_affected,0,18,41,127,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,rain_affected,1,19,32,734,synthetic_scenarios
+MG Road,PVP Mall,diwali,normal,1,20,37,389,synthetic_scenarios
+MG Road,Labbipet,normal_day,normal,0,21,49,210,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,22,26,401,synthetic_scenarios
+MG Road,Benz Circle,ugadi,accident,1,23,50,376,synthetic_scenarios
+MG Road,Benz Circle,ugadi,normal,1,0,57,582,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,rain_affected,1,1,36,577,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,under_construction,1,2,58,657,synthetic_scenarios
+MG Road,Auto Nagar,christmas,under_construction,1,3,31,216,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,normal,1,4,53,190,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,normal,0,5,33,565,synthetic_scenarios
+Governorpet,Governorpet,sankranti,rain_affected,1,6,38,136,synthetic_scenarios
+Eluru Road,Benz Circle,diwali,under_construction,1,7,48,765,synthetic_scenarios
+MG Road,Benz Circle,sankranti,normal,1,8,34,512,synthetic_scenarios
+Eluru Road,Governorpet,diwali,accident,1,9,48,954,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,accident,1,10,60,888,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,rain_affected,1,11,56,650,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,under_construction,1,12,44,940,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,rain_affected,1,13,37,191,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,normal,1,14,25,320,synthetic_scenarios
+Benz Circle,Governorpet,diwali,under_construction,1,15,60,690,synthetic_scenarios
+Governorpet,Benz Circle,new_year,accident,1,16,52,1076,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,accident,1,17,34,830,synthetic_scenarios
+MG Road,Benz Circle,normal_day,under_construction,0,18,50,465,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,rain_affected,1,19,60,873,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,under_construction,1,20,46,1041,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,normal,1,21,60,548,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,accident,1,22,32,638,synthetic_scenarios
+Governorpet,Labbipet,diwali,rain_affected,1,23,42,239,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,under_construction,1,0,23,397,synthetic_scenarios
+Benz Circle,Governorpet,diwali,normal,1,1,46,745,synthetic_scenarios
+Eluru Road,Governorpet,christmas,accident,1,2,37,950,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,normal,1,3,51,759,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,normal,1,4,50,583,synthetic_scenarios
+MG Road,Auto Nagar,ugadi,under_construction,1,5,38,642,synthetic_scenarios
+Governorpet,Governorpet,christmas,under_construction,1,6,46,295,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,accident,1,7,46,360,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,rain_affected,1,8,21,487,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,accident,1,9,36,694,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,normal,1,10,33,627,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,under_construction,1,11,20,942,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,rain_affected,1,12,48,452,synthetic_scenarios
+MG Road,Auto Nagar,christmas,normal,1,13,30,728,synthetic_scenarios
+Eluru Road,Governorpet,christmas,under_construction,1,14,28,844,synthetic_scenarios
+Governorpet,Governorpet,diwali,accident,1,15,25,1292,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,16,50,818,synthetic_scenarios
+Governorpet,Benz Circle,christmas,accident,1,17,47,726,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,rain_affected,1,18,58,518,synthetic_scenarios
+BRTS Road,Governorpet,new_year,normal,1,19,41,715,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,accident,1,20,41,807,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,rain_affected,1,21,31,334,synthetic_scenarios
+Governorpet,Governorpet,diwali,accident,1,22,51,218,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,under_construction,0,23,20,560,synthetic_scenarios
+Eluru Road,Benz Circle,normal_day,under_construction,0,0,59,759,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,rain_affected,1,1,26,342,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,under_construction,1,2,32,1099,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,under_construction,1,3,23,592,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,4,57,1047,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,5,22,269,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,rain_affected,1,6,32,465,synthetic_scenarios
+MG Road,Governorpet,christmas,rain_affected,1,7,51,878,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,normal,1,8,35,344,synthetic_scenarios
+Benz Circle,Governorpet,christmas,under_construction,1,9,20,386,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,normal,1,10,60,632,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,accident,0,11,21,876,synthetic_scenarios
+Governorpet,PVP Mall,dussehra,under_construction,1,12,54,999,synthetic_scenarios
+MG Road,Auto Nagar,christmas,under_construction,1,13,43,575,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,accident,1,14,44,720,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,under_construction,1,15,24,431,synthetic_scenarios
+Benz Circle,Labbipet,new_year,accident,1,16,45,360,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,accident,1,17,48,492,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,normal,1,18,40,706,synthetic_scenarios
+MG Road,Benz Circle,diwali,rain_affected,1,19,43,1049,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,rain_affected,1,20,57,318,synthetic_scenarios
+MG Road,Governorpet,new_year,under_construction,1,21,25,492,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,accident,1,22,26,1023,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,rain_affected,1,23,43,881,synthetic_scenarios
+BRTS Road,Benz Circle,new_year,rain_affected,1,0,35,682,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,1,41,304,synthetic_scenarios
+BRTS Road,Governorpet,christmas,rain_affected,1,2,48,302,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,rain_affected,1,3,28,421,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,normal,0,4,22,123,synthetic_scenarios
+Governorpet,Labbipet,christmas,rain_affected,1,5,39,763,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,under_construction,1,6,56,526,synthetic_scenarios
+MG Road,Benz Circle,christmas,accident,1,7,54,605,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,normal,1,8,36,371,synthetic_scenarios
+MG Road,Benz Circle,new_year,rain_affected,1,9,26,512,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,10,42,274,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,rain_affected,1,11,46,801,synthetic_scenarios
+MG Road,Governorpet,dussehra,accident,1,12,55,744,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,13,30,668,synthetic_scenarios
+MG Road,PVP Mall,ugadi,normal,1,14,50,417,synthetic_scenarios
+Governorpet,Auto Nagar,sankranti,under_construction,1,15,37,448,synthetic_scenarios
+MG Road,PVP Mall,new_year,under_construction,1,16,21,788,synthetic_scenarios
+MG Road,Benz Circle,dussehra,under_construction,1,17,38,866,synthetic_scenarios
+Benz Circle,Labbipet,new_year,normal,1,18,20,424,synthetic_scenarios
+MG Road,PVP Mall,sankranti,normal,1,19,47,800,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,under_construction,1,20,60,375,synthetic_scenarios
+BRTS Road,Auto Nagar,new_year,normal,1,21,60,269,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,accident,0,22,37,576,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,23,37,655,synthetic_scenarios
+Governorpet,Benz Circle,christmas,normal,1,0,34,570,synthetic_scenarios
+MG Road,Labbipet,diwali,accident,1,1,25,1051,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,under_construction,0,2,37,384,synthetic_scenarios
+MG Road,Benz Circle,ugadi,accident,1,3,55,1229,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,rain_affected,1,4,24,827,synthetic_scenarios
+BRTS Road,Labbipet,diwali,under_construction,1,5,56,1003,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,rain_affected,1,6,33,949,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,accident,1,7,44,1123,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,normal,1,8,58,348,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,under_construction,1,9,30,507,synthetic_scenarios
+MG Road,Governorpet,diwali,under_construction,1,10,24,335,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,rain_affected,1,11,28,611,synthetic_scenarios
+Governorpet,Governorpet,sankranti,rain_affected,1,12,32,278,synthetic_scenarios
+MG Road,Benz Circle,diwali,accident,1,13,40,1188,synthetic_scenarios
+Eluru Road,Labbipet,diwali,under_construction,1,14,60,996,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,accident,0,15,26,180,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,rain_affected,1,16,55,880,synthetic_scenarios
+BRTS Road,Auto Nagar,christmas,accident,1,17,43,888,synthetic_scenarios
+Governorpet,Labbipet,sankranti,normal,1,18,46,621,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,under_construction,1,19,30,759,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,20,59,534,synthetic_scenarios
+Benz Circle,Governorpet,diwali,accident,1,21,32,724,synthetic_scenarios
+MG Road,Labbipet,diwali,normal,1,22,60,480,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,normal,1,23,60,550,synthetic_scenarios
+MG Road,PVP Mall,ugadi,accident,1,0,44,631,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,under_construction,1,1,38,727,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,under_construction,0,2,53,650,synthetic_scenarios
+MG Road,Governorpet,christmas,accident,1,3,41,515,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,accident,0,4,31,625,synthetic_scenarios
+MG Road,Auto Nagar,ugadi,rain_affected,1,5,46,872,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,6,24,647,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,rain_affected,0,7,41,190,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,rain_affected,1,8,59,246,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,rain_affected,1,9,57,600,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,10,44,590,synthetic_scenarios
+BRTS Road,Governorpet,new_year,under_construction,1,11,26,590,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,rain_affected,0,12,32,512,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,normal,1,13,22,783,synthetic_scenarios
+MG Road,Benz Circle,ugadi,under_construction,1,14,49,751,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,under_construction,1,15,57,560,synthetic_scenarios
+Governorpet,Labbipet,normal_day,accident,0,16,49,516,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,normal,1,17,48,683,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,under_construction,1,18,51,277,synthetic_scenarios
+BRTS Road,Labbipet,christmas,accident,1,19,58,1043,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,normal,1,20,22,480,synthetic_scenarios
+Benz Circle,Governorpet,christmas,normal,1,21,27,701,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,accident,1,22,53,656,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,under_construction,1,23,29,196,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,0,53,335,synthetic_scenarios
+MG Road,Labbipet,diwali,rain_affected,1,1,32,272,synthetic_scenarios
+Governorpet,Labbipet,normal_day,normal,0,2,36,147,synthetic_scenarios
+Governorpet,Benz Circle,new_year,under_construction,1,3,23,801,synthetic_scenarios
+MG Road,Governorpet,sankranti,accident,1,4,55,955,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,normal,1,5,45,486,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,accident,1,6,49,588,synthetic_scenarios
+Eluru Road,Governorpet,diwali,accident,1,7,28,258,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,rain_affected,1,8,21,594,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,accident,0,9,34,265,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,under_construction,0,10,55,154,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,rain_affected,1,11,36,400,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,12,26,266,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,under_construction,1,13,53,928,synthetic_scenarios
+Benz Circle,Governorpet,diwali,accident,1,14,44,244,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,rain_affected,1,15,39,922,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,accident,1,16,42,843,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,under_construction,0,17,36,712,synthetic_scenarios
+MG Road,PVP Mall,dussehra,normal,1,18,35,742,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,under_construction,1,19,31,291,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,under_construction,1,20,45,234,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,accident,1,21,29,275,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,normal,1,22,52,148,synthetic_scenarios
+Benz Circle,Labbipet,diwali,rain_affected,1,23,22,833,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,accident,0,0,47,267,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,under_construction,1,1,20,878,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,under_construction,1,2,45,955,synthetic_scenarios
+Eluru Road,PVP Mall,dussehra,under_construction,1,3,24,206,synthetic_scenarios
+Governorpet,PVP Mall,new_year,normal,1,4,35,314,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,rain_affected,1,5,51,147,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,rain_affected,1,6,42,494,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,rain_affected,1,7,50,677,synthetic_scenarios
+MG Road,Labbipet,dussehra,accident,1,8,38,380,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,accident,1,9,38,646,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,rain_affected,1,10,40,690,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,normal,1,11,58,782,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,normal,0,12,48,128,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,rain_affected,1,13,29,887,synthetic_scenarios
+BRTS Road,Benz Circle,new_year,normal,1,14,33,752,synthetic_scenarios
+MG Road,Labbipet,dussehra,rain_affected,1,15,46,849,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,under_construction,1,16,54,737,synthetic_scenarios
+Governorpet,Governorpet,sankranti,rain_affected,1,17,30,709,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,normal,1,18,57,242,synthetic_scenarios
+Benz Circle,Governorpet,normal_day,accident,0,19,29,379,synthetic_scenarios
+Governorpet,Labbipet,christmas,rain_affected,1,20,36,175,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,rain_affected,0,21,41,634,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,normal,0,22,47,206,synthetic_scenarios
+MG Road,Benz Circle,sankranti,under_construction,1,23,36,247,synthetic_scenarios
+Eluru Road,Governorpet,new_year,rain_affected,1,0,45,464,synthetic_scenarios
+BRTS Road,Labbipet,diwali,normal,1,1,51,540,synthetic_scenarios
+Governorpet,PVP Mall,new_year,under_construction,1,2,51,1003,synthetic_scenarios
+MG Road,Governorpet,dussehra,rain_affected,1,3,41,337,synthetic_scenarios
+BRTS Road,Governorpet,diwali,under_construction,1,4,24,819,synthetic_scenarios
+Governorpet,Auto Nagar,diwali,rain_affected,1,5,32,660,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,6,54,538,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,normal,0,7,30,161,synthetic_scenarios
+BRTS Road,Labbipet,christmas,under_construction,1,8,43,589,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,normal,1,9,55,261,synthetic_scenarios
+Eluru Road,Governorpet,diwali,under_construction,1,10,52,1031,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,normal,0,11,46,399,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,accident,1,12,32,389,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,normal,0,13,22,551,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,under_construction,0,14,58,192,synthetic_scenarios
+MG Road,Labbipet,sankranti,under_construction,1,15,58,323,synthetic_scenarios
+MG Road,Benz Circle,christmas,under_construction,1,16,33,290,synthetic_scenarios
+BRTS Road,Governorpet,diwali,under_construction,1,17,47,810,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,rain_affected,1,18,34,690,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,19,41,444,synthetic_scenarios
+Governorpet,Governorpet,diwali,rain_affected,1,20,46,653,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,normal,0,21,43,590,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,accident,0,22,52,703,synthetic_scenarios
+MG Road,Governorpet,sankranti,accident,1,23,58,1032,synthetic_scenarios
+MG Road,Governorpet,ugadi,rain_affected,1,0,55,348,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,under_construction,1,1,34,608,synthetic_scenarios
+Governorpet,Labbipet,sankranti,normal,1,2,58,364,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,rain_affected,0,3,44,193,synthetic_scenarios
+Benz Circle,Labbipet,new_year,rain_affected,1,4,55,388,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,normal,1,5,23,789,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,under_construction,1,6,40,804,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,rain_affected,1,7,39,767,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,8,30,488,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,accident,1,9,42,1132,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,under_construction,1,10,47,1074,synthetic_scenarios
+Benz Circle,Labbipet,diwali,accident,1,11,31,449,synthetic_scenarios
+MG Road,Auto Nagar,new_year,accident,1,12,51,1157,synthetic_scenarios
+MG Road,Labbipet,christmas,rain_affected,1,13,21,800,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,14,48,1012,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,rain_affected,1,15,55,994,synthetic_scenarios
+BRTS Road,Labbipet,sankranti,normal,1,16,54,172,synthetic_scenarios
+BRTS Road,Labbipet,christmas,normal,1,17,43,664,synthetic_scenarios
+MG Road,Labbipet,new_year,accident,1,18,39,809,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,19,27,837,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,accident,1,20,40,794,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,21,57,664,synthetic_scenarios
+BRTS Road,Governorpet,new_year,rain_affected,1,22,30,396,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,23,20,756,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,under_construction,1,0,45,520,synthetic_scenarios
+MG Road,Governorpet,diwali,rain_affected,1,1,28,907,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,normal,1,2,44,543,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,normal,1,3,32,301,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,rain_affected,1,4,54,360,synthetic_scenarios
+Governorpet,Labbipet,normal_day,rain_affected,0,5,52,513,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,rain_affected,1,6,41,172,synthetic_scenarios
+MG Road,Auto Nagar,diwali,accident,1,7,20,845,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,under_construction,1,8,30,1100,synthetic_scenarios
+Governorpet,Governorpet,diwali,accident,1,9,47,316,synthetic_scenarios
+Eluru Road,PVP Mall,normal_day,rain_affected,0,10,60,570,synthetic_scenarios
+Governorpet,Governorpet,ugadi,under_construction,1,11,44,459,synthetic_scenarios
+Eluru Road,Governorpet,new_year,accident,1,12,38,310,synthetic_scenarios
+Governorpet,Governorpet,dussehra,accident,1,13,51,937,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,under_construction,1,14,40,261,synthetic_scenarios
+MG Road,PVP Mall,normal_day,under_construction,0,15,26,656,synthetic_scenarios
+MG Road,Benz Circle,christmas,accident,1,16,35,642,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,rain_affected,1,17,36,288,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,rain_affected,0,18,39,647,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,rain_affected,0,19,38,389,synthetic_scenarios
+Governorpet,Benz Circle,dussehra,normal,1,20,20,721,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,21,57,145,synthetic_scenarios
+MG Road,Benz Circle,normal_day,normal,0,22,27,241,synthetic_scenarios
+Eluru Road,Benz Circle,dussehra,normal,1,23,28,754,synthetic_scenarios
+BRTS Road,Governorpet,new_year,rain_affected,1,0,22,686,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,1,59,885,synthetic_scenarios
+BRTS Road,PVP Mall,sankranti,under_construction,1,2,50,1056,synthetic_scenarios
+Benz Circle,Governorpet,christmas,normal,1,3,43,613,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,normal,1,4,57,353,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,accident,1,5,42,254,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,accident,1,6,59,603,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,normal,1,7,46,511,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,accident,1,8,31,203,synthetic_scenarios
+Governorpet,PVP Mall,diwali,accident,1,9,27,1072,synthetic_scenarios
+Eluru Road,PVP Mall,christmas,under_construction,1,10,33,243,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,under_construction,0,11,24,533,synthetic_scenarios
+Governorpet,Governorpet,normal_day,under_construction,0,12,51,283,synthetic_scenarios
+Governorpet,Labbipet,new_year,normal,1,13,60,783,synthetic_scenarios
+MG Road,Labbipet,dussehra,rain_affected,1,14,27,275,synthetic_scenarios
+MG Road,PVP Mall,dussehra,rain_affected,1,15,25,845,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,16,20,291,synthetic_scenarios
+Eluru Road,Auto Nagar,new_year,rain_affected,1,17,25,344,synthetic_scenarios
+Benz Circle,Benz Circle,normal_day,normal,0,18,57,312,synthetic_scenarios
+MG Road,Auto Nagar,christmas,accident,1,19,38,1126,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,accident,1,20,46,327,synthetic_scenarios
+MG Road,Benz Circle,new_year,normal,1,21,28,237,synthetic_scenarios
+Benz Circle,Labbipet,christmas,accident,1,22,50,532,synthetic_scenarios
+MG Road,Benz Circle,sankranti,accident,1,23,30,870,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,rain_affected,0,0,60,444,synthetic_scenarios
+BRTS Road,Labbipet,normal_day,under_construction,0,1,37,517,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,normal,1,2,42,560,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,accident,1,3,58,847,synthetic_scenarios
+Benz Circle,Governorpet,christmas,normal,1,4,46,531,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,rain_affected,1,5,48,777,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,under_construction,1,6,38,930,synthetic_scenarios
+MG Road,Governorpet,new_year,under_construction,1,7,23,650,synthetic_scenarios
+Governorpet,Benz Circle,sankranti,normal,1,8,26,357,synthetic_scenarios
+Eluru Road,Auto Nagar,ugadi,accident,1,9,53,797,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,normal,1,10,31,669,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,rain_affected,1,11,21,659,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,rain_affected,1,12,53,713,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,normal,1,13,32,599,synthetic_scenarios
+MG Road,Auto Nagar,new_year,normal,1,14,23,282,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,15,41,353,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,under_construction,1,16,29,716,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,accident,1,17,51,806,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,normal,1,18,41,757,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,19,33,681,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,accident,1,20,55,385,synthetic_scenarios
+BRTS Road,PVP Mall,normal_day,accident,0,21,55,634,synthetic_scenarios
+MG Road,Governorpet,normal_day,accident,0,22,24,897,synthetic_scenarios
+Eluru Road,Labbipet,diwali,rain_affected,1,23,57,487,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,normal,1,0,35,535,synthetic_scenarios
+MG Road,Benz Circle,normal_day,normal,0,1,45,139,synthetic_scenarios
+MG Road,Benz Circle,new_year,accident,1,2,33,812,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,under_construction,1,3,52,852,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,under_construction,1,4,45,846,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,accident,1,5,60,938,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,rain_affected,1,6,58,902,synthetic_scenarios
+MG Road,Governorpet,diwali,under_construction,1,7,39,630,synthetic_scenarios
+BRTS Road,Labbipet,diwali,normal,1,8,33,154,synthetic_scenarios
+BRTS Road,Governorpet,new_year,accident,1,9,30,322,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,under_construction,1,10,39,291,synthetic_scenarios
+Eluru Road,Labbipet,new_year,accident,1,11,20,925,synthetic_scenarios
+Governorpet,Labbipet,dussehra,rain_affected,1,12,23,440,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,normal,0,13,30,380,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,normal,1,14,22,805,synthetic_scenarios
+MG Road,Auto Nagar,diwali,normal,1,15,33,491,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,normal,1,16,20,599,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,accident,1,17,33,271,synthetic_scenarios
+Benz Circle,Benz Circle,dussehra,normal,1,18,28,264,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,19,40,305,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,accident,1,20,28,732,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,accident,0,21,41,898,synthetic_scenarios
+Governorpet,Auto Nagar,ugadi,under_construction,1,22,52,947,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,accident,1,23,39,729,synthetic_scenarios
+Eluru Road,Labbipet,normal_day,accident,0,0,43,169,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,rain_affected,1,1,43,166,synthetic_scenarios
+Governorpet,Benz Circle,new_year,under_construction,1,2,23,879,synthetic_scenarios
+Governorpet,Benz Circle,diwali,accident,1,3,56,1079,synthetic_scenarios
+Governorpet,Governorpet,new_year,normal,1,4,34,368,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,5,43,580,synthetic_scenarios
+Governorpet,Labbipet,normal_day,under_construction,0,6,41,770,synthetic_scenarios
+Governorpet,PVP Mall,christmas,accident,1,7,54,669,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,rain_affected,1,8,41,653,synthetic_scenarios
+BRTS Road,Governorpet,christmas,normal,1,9,29,675,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,rain_affected,0,10,49,147,synthetic_scenarios
+BRTS Road,PVP Mall,christmas,normal,1,11,38,226,synthetic_scenarios
+Eluru Road,Governorpet,christmas,rain_affected,1,12,24,864,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,under_construction,1,13,22,222,synthetic_scenarios
+Benz Circle,Benz Circle,christmas,under_construction,1,14,41,963,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,rain_affected,1,15,36,912,synthetic_scenarios
+MG Road,Governorpet,dussehra,accident,1,16,56,1301,synthetic_scenarios
+BRTS Road,Auto Nagar,dussehra,under_construction,1,17,43,951,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,accident,1,18,35,756,synthetic_scenarios
+MG Road,Labbipet,new_year,under_construction,1,19,21,1029,synthetic_scenarios
+BRTS Road,PVP Mall,ugadi,accident,1,20,35,448,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,21,37,740,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,accident,1,22,30,827,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,normal,1,23,38,134,synthetic_scenarios
+Benz Circle,PVP Mall,new_year,under_construction,1,0,44,663,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,accident,1,1,28,1082,synthetic_scenarios
+Eluru Road,Labbipet,diwali,under_construction,1,2,45,569,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,under_construction,1,3,34,523,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,rain_affected,1,4,40,451,synthetic_scenarios
+MG Road,Benz Circle,new_year,rain_affected,1,5,37,881,synthetic_scenarios
+Governorpet,Labbipet,ugadi,rain_affected,1,6,26,782,synthetic_scenarios
+Benz Circle,Labbipet,diwali,accident,1,7,25,956,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,rain_affected,1,8,35,866,synthetic_scenarios
+Benz Circle,Auto Nagar,ugadi,normal,1,9,29,616,synthetic_scenarios
+Governorpet,Auto Nagar,normal_day,rain_affected,0,10,39,328,synthetic_scenarios
+MG Road,Governorpet,sankranti,accident,1,11,60,620,synthetic_scenarios
+MG Road,PVP Mall,new_year,under_construction,1,12,44,999,synthetic_scenarios
+Benz Circle,Governorpet,diwali,under_construction,1,13,53,266,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,rain_affected,1,14,50,512,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,normal,1,15,55,233,synthetic_scenarios
+Benz Circle,Benz Circle,sankranti,accident,1,16,20,879,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,rain_affected,0,17,27,436,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,18,26,438,synthetic_scenarios
+Governorpet,Governorpet,ugadi,under_construction,1,19,42,976,synthetic_scenarios
+Benz Circle,Governorpet,ugadi,accident,1,20,56,509,synthetic_scenarios
+MG Road,Governorpet,normal_day,under_construction,0,21,55,312,synthetic_scenarios
+BRTS Road,Benz Circle,christmas,under_construction,1,22,30,744,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,23,49,942,synthetic_scenarios
+MG Road,Benz Circle,sankranti,under_construction,1,0,52,633,synthetic_scenarios
+Governorpet,PVP Mall,ugadi,accident,1,1,24,1215,synthetic_scenarios
+Benz Circle,Auto Nagar,christmas,under_construction,1,2,58,841,synthetic_scenarios
+MG Road,Benz Circle,dussehra,under_construction,1,3,35,878,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,normal,1,4,20,626,synthetic_scenarios
+Governorpet,Labbipet,normal_day,under_construction,0,5,56,447,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,accident,1,6,31,1329,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,accident,1,7,31,368,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,accident,0,8,21,304,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,accident,0,9,38,471,synthetic_scenarios
+Benz Circle,Auto Nagar,normal_day,accident,0,10,40,616,synthetic_scenarios
+MG Road,Benz Circle,new_year,rain_affected,1,11,20,613,synthetic_scenarios
+Governorpet,Governorpet,christmas,under_construction,1,12,51,490,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,under_construction,1,13,58,644,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,rain_affected,1,14,30,659,synthetic_scenarios
+Eluru Road,Governorpet,normal_day,accident,0,15,44,868,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,normal,1,16,22,443,synthetic_scenarios
+MG Road,Benz Circle,sankranti,rain_affected,1,17,43,457,synthetic_scenarios
+Eluru Road,Benz Circle,christmas,rain_affected,1,18,20,618,synthetic_scenarios
+Governorpet,Labbipet,ugadi,rain_affected,1,19,25,843,synthetic_scenarios
+Governorpet,Labbipet,new_year,rain_affected,1,20,37,359,synthetic_scenarios
+Governorpet,Auto Nagar,dussehra,rain_affected,1,21,26,543,synthetic_scenarios
+BRTS Road,Labbipet,dussehra,rain_affected,1,22,36,326,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,under_construction,0,23,45,227,synthetic_scenarios
+Governorpet,Auto Nagar,diwali,rain_affected,1,0,26,374,synthetic_scenarios
+Governorpet,Governorpet,christmas,rain_affected,1,1,24,497,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,2,29,866,synthetic_scenarios
+Governorpet,PVP Mall,christmas,rain_affected,1,3,49,474,synthetic_scenarios
+Benz Circle,Labbipet,diwali,normal,1,4,52,561,synthetic_scenarios
+BRTS Road,Benz Circle,normal_day,accident,0,5,39,475,synthetic_scenarios
+MG Road,PVP Mall,normal_day,normal,0,6,48,189,synthetic_scenarios
+MG Road,PVP Mall,ugadi,rain_affected,1,7,29,352,synthetic_scenarios
+Benz Circle,Governorpet,diwali,under_construction,1,8,36,268,synthetic_scenarios
+BRTS Road,Benz Circle,dussehra,under_construction,1,9,56,1085,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,accident,1,10,44,515,synthetic_scenarios
+BRTS Road,Governorpet,normal_day,normal,0,11,31,366,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,accident,1,12,49,274,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,normal,1,13,30,690,synthetic_scenarios
+Eluru Road,Benz Circle,ugadi,rain_affected,1,14,34,881,synthetic_scenarios
+Governorpet,PVP Mall,new_year,accident,1,15,54,1056,synthetic_scenarios
+Benz Circle,Labbipet,new_year,accident,1,16,45,592,synthetic_scenarios
+Governorpet,Benz Circle,christmas,normal,1,17,48,631,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,accident,1,18,20,261,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,accident,1,19,53,787,synthetic_scenarios
+MG Road,Labbipet,christmas,rain_affected,1,20,45,623,synthetic_scenarios
+BRTS Road,Governorpet,new_year,under_construction,1,21,37,406,synthetic_scenarios
+Governorpet,Labbipet,new_year,normal,1,22,57,356,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,rain_affected,1,23,20,238,synthetic_scenarios
+MG Road,Benz Circle,christmas,normal,1,0,56,258,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,1,45,228,synthetic_scenarios
+Governorpet,Labbipet,ugadi,under_construction,1,2,44,871,synthetic_scenarios
+Eluru Road,Governorpet,christmas,rain_affected,1,3,46,667,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,rain_affected,1,4,30,192,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,rain_affected,1,5,25,178,synthetic_scenarios
+Eluru Road,PVP Mall,new_year,accident,1,6,43,934,synthetic_scenarios
+MG Road,Auto Nagar,christmas,accident,1,7,38,273,synthetic_scenarios
+Governorpet,Auto Nagar,new_year,accident,1,8,46,229,synthetic_scenarios
+Benz Circle,PVP Mall,diwali,accident,1,9,48,518,synthetic_scenarios
+Eluru Road,Auto Nagar,dussehra,under_construction,1,10,24,200,synthetic_scenarios
+Governorpet,PVP Mall,sankranti,accident,1,11,57,845,synthetic_scenarios
+Governorpet,Governorpet,normal_day,accident,0,12,25,180,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,13,30,1297,synthetic_scenarios
+MG Road,PVP Mall,normal_day,normal,0,14,55,562,synthetic_scenarios
+MG Road,Labbipet,normal_day,under_construction,0,15,41,685,synthetic_scenarios
+MG Road,PVP Mall,normal_day,accident,0,16,31,222,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,17,24,1099,synthetic_scenarios
+Eluru Road,Governorpet,diwali,rain_affected,1,18,45,517,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,accident,1,19,23,878,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,normal,1,20,31,381,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,accident,1,21,42,236,synthetic_scenarios
+Eluru Road,Labbipet,ugadi,rain_affected,1,22,28,189,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,rain_affected,1,23,26,661,synthetic_scenarios
+Governorpet,PVP Mall,christmas,rain_affected,1,0,36,762,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,rain_affected,0,1,60,385,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,normal,1,2,46,416,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,accident,1,3,42,237,synthetic_scenarios
+Governorpet,Auto Nagar,christmas,under_construction,1,4,41,397,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,accident,1,5,60,1421,synthetic_scenarios
+MG Road,PVP Mall,sankranti,normal,1,6,39,172,synthetic_scenarios
+Governorpet,Benz Circle,normal_day,normal,0,7,36,141,synthetic_scenarios
+Eluru Road,PVP Mall,diwali,rain_affected,1,8,52,526,synthetic_scenarios
+BRTS Road,Labbipet,ugadi,under_construction,1,9,51,620,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,accident,1,10,20,536,synthetic_scenarios
+BRTS Road,Governorpet,diwali,accident,1,11,37,857,synthetic_scenarios
+MG Road,PVP Mall,sankranti,under_construction,1,12,41,759,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,normal,1,13,59,639,synthetic_scenarios
+Governorpet,PVP Mall,normal_day,rain_affected,0,14,49,544,synthetic_scenarios
+Benz Circle,PVP Mall,ugadi,under_construction,1,15,51,771,synthetic_scenarios
+BRTS Road,Benz Circle,ugadi,under_construction,1,16,25,1122,synthetic_scenarios
+BRTS Road,Governorpet,diwali,rain_affected,1,17,28,350,synthetic_scenarios
+BRTS Road,PVP Mall,diwali,under_construction,1,18,50,822,synthetic_scenarios
+MG Road,PVP Mall,sankranti,normal,1,19,37,515,synthetic_scenarios
+Governorpet,Labbipet,new_year,normal,1,20,47,938,synthetic_scenarios
+Governorpet,Labbipet,dussehra,under_construction,1,21,49,307,synthetic_scenarios
+MG Road,Auto Nagar,sankranti,normal,1,22,33,637,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,accident,1,23,25,1181,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,rain_affected,1,0,39,374,synthetic_scenarios
+MG Road,PVP Mall,sankranti,normal,1,1,23,373,synthetic_scenarios
+Governorpet,Governorpet,normal_day,rain_affected,0,2,47,508,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,rain_affected,1,3,24,401,synthetic_scenarios
+Governorpet,Labbipet,sankranti,under_construction,1,4,55,203,synthetic_scenarios
+BRTS Road,Governorpet,diwali,normal,1,5,28,887,synthetic_scenarios
+Eluru Road,Governorpet,christmas,accident,1,6,21,727,synthetic_scenarios
+Benz Circle,Benz Circle,new_year,rain_affected,1,7,32,856,synthetic_scenarios
+Governorpet,Governorpet,new_year,under_construction,1,8,56,531,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,accident,1,9,48,943,synthetic_scenarios
+MG Road,PVP Mall,christmas,rain_affected,1,10,43,703,synthetic_scenarios
+Eluru Road,Governorpet,new_year,rain_affected,1,11,26,173,synthetic_scenarios
+Eluru Road,Benz Circle,sankranti,normal,1,12,57,600,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,rain_affected,1,13,36,990,synthetic_scenarios
+Governorpet,Benz Circle,ugadi,rain_affected,1,14,36,643,synthetic_scenarios
+Benz Circle,Labbipet,christmas,normal,1,15,29,732,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,rain_affected,1,16,58,510,synthetic_scenarios
+MG Road,Benz Circle,normal_day,rain_affected,0,17,41,614,synthetic_scenarios
+Eluru Road,PVP Mall,sankranti,normal,1,18,37,383,synthetic_scenarios
+MG Road,Auto Nagar,new_year,rain_affected,1,19,27,611,synthetic_scenarios
+Eluru Road,Auto Nagar,sankranti,accident,1,20,37,1217,synthetic_scenarios
+Eluru Road,Labbipet,diwali,rain_affected,1,21,26,715,synthetic_scenarios
+Benz Circle,Labbipet,sankranti,normal,1,22,30,277,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,normal,1,23,36,178,synthetic_scenarios
+BRTS Road,Benz Circle,diwali,rain_affected,1,0,53,430,synthetic_scenarios
+Benz Circle,PVP Mall,sankranti,accident,1,1,55,342,synthetic_scenarios
+Governorpet,Labbipet,dussehra,accident,1,2,54,749,synthetic_scenarios
+Benz Circle,Labbipet,ugadi,normal,1,3,58,614,synthetic_scenarios
+BRTS Road,Governorpet,sankranti,normal,1,4,42,542,synthetic_scenarios
+Benz Circle,Auto Nagar,new_year,accident,1,5,25,264,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,6,47,244,synthetic_scenarios
+MG Road,PVP Mall,ugadi,under_construction,1,7,54,700,synthetic_scenarios
+Governorpet,Labbipet,ugadi,under_construction,1,8,43,751,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,accident,1,9,52,484,synthetic_scenarios
+MG Road,PVP Mall,new_year,accident,1,10,31,1234,synthetic_scenarios
+Governorpet,Labbipet,new_year,normal,1,11,45,407,synthetic_scenarios
+Eluru Road,Auto Nagar,christmas,normal,1,12,27,371,synthetic_scenarios
+Eluru Road,Labbipet,dussehra,accident,1,13,38,372,synthetic_scenarios
+Benz Circle,Auto Nagar,sankranti,accident,1,14,37,1091,synthetic_scenarios
+Benz Circle,PVP Mall,normal_day,under_construction,0,15,40,352,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,normal,1,16,23,851,synthetic_scenarios
+MG Road,Labbipet,diwali,under_construction,1,17,37,244,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,under_construction,1,18,25,1015,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,under_construction,1,19,45,235,synthetic_scenarios
+BRTS Road,PVP Mall,dussehra,rain_affected,1,20,49,667,synthetic_scenarios
+Benz Circle,Benz Circle,diwali,accident,1,21,53,264,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,accident,1,22,53,315,synthetic_scenarios
+Benz Circle,Labbipet,diwali,accident,1,23,46,1093,synthetic_scenarios
+BRTS Road,Benz Circle,sankranti,accident,1,0,38,396,synthetic_scenarios
+BRTS Road,Auto Nagar,diwali,normal,1,1,55,205,synthetic_scenarios
+Benz Circle,Auto Nagar,diwali,normal,1,2,25,240,synthetic_scenarios
+MG Road,Governorpet,normal_day,accident,0,3,32,418,synthetic_scenarios
+MG Road,PVP Mall,sankranti,under_construction,1,4,46,500,synthetic_scenarios
+Governorpet,Governorpet,ugadi,rain_affected,1,5,46,550,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,under_construction,1,6,33,404,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,under_construction,1,7,56,368,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,under_construction,1,8,41,360,synthetic_scenarios
+Benz Circle,PVP Mall,christmas,normal,1,9,20,244,synthetic_scenarios
+Governorpet,Benz Circle,christmas,accident,1,10,46,681,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,under_construction,1,11,28,508,synthetic_scenarios
+Benz Circle,Labbipet,dussehra,under_construction,1,12,34,260,synthetic_scenarios
+MG Road,Labbipet,new_year,rain_affected,1,13,54,689,synthetic_scenarios
+Benz Circle,Auto Nagar,dussehra,rain_affected,1,14,21,817,synthetic_scenarios
+MG Road,PVP Mall,ugadi,normal,1,15,48,244,synthetic_scenarios
+Eluru Road,Governorpet,sankranti,rain_affected,1,16,42,567,synthetic_scenarios
+MG Road,Auto Nagar,diwali,accident,1,17,31,733,synthetic_scenarios
+Eluru Road,Auto Nagar,normal_day,normal,0,18,48,344,synthetic_scenarios
+Benz Circle,Labbipet,diwali,accident,1,19,23,990,synthetic_scenarios
+Eluru Road,Labbipet,diwali,rain_affected,1,20,58,471,synthetic_scenarios
+BRTS Road,Auto Nagar,sankranti,rain_affected,1,21,38,621,synthetic_scenarios
+BRTS Road,Auto Nagar,normal_day,under_construction,0,22,41,326,synthetic_scenarios
+Benz Circle,Benz Circle,ugadi,rain_affected,1,23,53,747,synthetic_scenarios
+Eluru Road,Labbipet,sankranti,normal,1,0,52,478,synthetic_scenarios
+Governorpet,PVP Mall,new_year,normal,1,1,46,642,synthetic_scenarios
+Benz Circle,Governorpet,dussehra,under_construction,1,2,20,667,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,3,20,477,synthetic_scenarios
+MG Road,Labbipet,christmas,under_construction,1,4,53,1021,synthetic_scenarios
+MG Road,Auto Nagar,dussehra,under_construction,1,5,48,639,synthetic_scenarios
+Eluru Road,Governorpet,ugadi,normal,1,6,58,697,synthetic_scenarios
+MG Road,Labbipet,diwali,under_construction,1,7,29,581,synthetic_scenarios
+MG Road,Benz Circle,ugadi,under_construction,1,8,57,491,synthetic_scenarios
+Benz Circle,PVP Mall,dussehra,accident,1,9,54,451,synthetic_scenarios
+Eluru Road,PVP Mall,ugadi,under_construction,1,10,48,881,synthetic_scenarios
+MG Road,PVP Mall,sankranti,accident,1,11,51,348,synthetic_scenarios
+Eluru Road,Governorpet,dussehra,accident,1,12,56,717,synthetic_scenarios
+BRTS Road,Labbipet,christmas,under_construction,1,13,50,919,synthetic_scenarios
+Eluru Road,Governorpet,diwali,accident,1,14,20,1040,synthetic_scenarios
+MG Road,Labbipet,christmas,normal,1,15,37,711,synthetic_scenarios
+MG Road,Labbipet,diwali,accident,1,16,47,215,synthetic_scenarios
+MG Road,Benz Circle,dussehra,accident,1,17,34,688,synthetic_scenarios
+MG Road,Auto Nagar,normal_day,accident,0,18,29,543,synthetic_scenarios
+BRTS Road,PVP Mall,new_year,rain_affected,1,19,49,760,synthetic_scenarios
+Governorpet,Labbipet,diwali,accident,1,20,52,430,synthetic_scenarios
+BRTS Road,Governorpet,ugadi,normal,1,21,45,643,synthetic_scenarios
+Eluru Road,Benz Circle,new_year,accident,1,22,52,838,synthetic_scenarios
+BRTS Road,Auto Nagar,ugadi,normal,1,23,59,326,synthetic_scenarios
